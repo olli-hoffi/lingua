@@ -1,0 +1,5415 @@
+{
+"schemaVersion": 1,
+"lang": "af",
+"band": "a1",
+"packVersion": "0.1.0",
+"license": "Demo pack: A1 seed only. Vocabulary hand-authored; example sentences authored to band (Afrikaans Tatoeba coverage is thin). The full multi-band packs are not distributed here.",
+"lexemes": [
+{
+"id": "af-lex-00001",
+"lemma": "hallo",
+"translations": [
+"hello",
+"hi"
+],
+"pos": "interj",
+"cefr": "a1",
+"freqRank": 200,
+"pronunciationHint": "roughly: hah-LOO",
+"exampleSentenceIds": [
+"af-sent-00001"
+],
+"grammarRefs": [],
+"tags": [
+"greetings"
+]
+},
+{
+"id": "af-lex-00002",
+"lemma": "dankie",
+"translations": [
+"thank you",
+"thanks"
+],
+"pos": "interj",
+"cefr": "a1",
+"freqRank": 160,
+"pronunciationHint": "roughly: DUN-kee",
+"exampleSentenceIds": [
+"af-sent-00002",
+"af-sent-00004"
+],
+"grammarRefs": [],
+"tags": [
+"greetings",
+"politeness"
+]
+},
+{
+"id": "af-lex-00003",
+"lemma": "ja",
+"translations": [
+"yes"
+],
+"pos": "interj",
+"cefr": "a1",
+"freqRank": 18,
+"pronunciationHint": "roughly: yah",
+"exampleSentenceIds": [
+"af-sent-00003"
+],
+"grammarRefs": [],
+"tags": [
+"basics"
+]
+},
+{
+"id": "af-lex-00004",
+"lemma": "nee",
+"translations": [
+"no"
+],
+"pos": "interj",
+"cefr": "a1",
+"freqRank": 33,
+"pronunciationHint": "roughly: nee-uh",
+"exampleSentenceIds": [
+"af-sent-00004"
+],
+"grammarRefs": [],
+"tags": [
+"basics"
+]
+},
+{
+"id": "af-lex-00005",
+"lemma": "asseblief",
+"translations": [
+"please"
+],
+"pos": "adv",
+"cefr": "a1",
+"freqRank": 180,
+"pronunciationHint": "roughly: AH-suh-bleef",
+"exampleSentenceIds": [
+"af-sent-00005"
+],
+"grammarRefs": [],
+"tags": [
+"politeness"
+]
+},
+{
+"id": "af-lex-00006",
+"lemma": "ek",
+"translations": [
+"I"
+],
+"pos": "pron",
+"cefr": "a1",
+"freqRank": 5,
+"exampleSentenceIds": [
+"af-sent-00001",
+"af-sent-00006"
+],
+"grammarRefs": [
+"af-gram-pronouns"
+],
+"tags": [
+"pronouns"
+]
+},
+{
+"id": "af-lex-00007",
+"lemma": "jy",
+"translations": [
+"you (informal singular)"
+],
+"altForms": [
+"jou"
+],
+"pos": "pron",
+"cefr": "a1",
+"freqRank": 10,
+"exampleSentenceIds": [
+"af-sent-00007",
+"af-sent-00018"
+],
+"grammarRefs": [
+"af-gram-pronouns"
+],
+"tags": [
+"pronouns"
+]
+},
+{
+"id": "af-lex-00008",
+"lemma": "hy",
+"translations": [
+"he"
+],
+"pos": "pron",
+"cefr": "a1",
+"freqRank": 9,
+"exampleSentenceIds": [
+"af-sent-00008",
+"af-sent-00022"
+],
+"grammarRefs": [
+"af-gram-pronouns"
+],
+"tags": [
+"pronouns"
+]
+},
+{
+"id": "af-lex-00009",
+"lemma": "sy",
+"translations": [
+"she",
+"his"
+],
+"pos": "pron",
+"cefr": "a1",
+"freqRank": 12,
+"exampleSentenceIds": [
+"af-sent-00009",
+"af-sent-00020"
+],
+"grammarRefs": [
+"af-gram-pronouns"
+],
+"tags": [
+"pronouns"
+]
+},
+{
+"id": "af-lex-00010",
+"lemma": "ons",
+"translations": [
+"we",
+"us",
+"our"
+],
+"pos": "pron",
+"cefr": "a1",
+"freqRank": 14,
+"exampleSentenceIds": [
+"af-sent-00010",
+"af-sent-00017"
+],
+"grammarRefs": [
+"af-gram-pronouns"
+],
+"tags": [
+"pronouns"
+]
+},
+{
+"id": "af-lex-00011",
+"lemma": "julle",
+"translations": [
+"you (plural)"
+],
+"pos": "pron",
+"cefr": "a1",
+"freqRank": 40,
+"exampleSentenceIds": [
+"af-sent-00011"
+],
+"grammarRefs": [
+"af-gram-pronouns"
+],
+"tags": [
+"pronouns"
+]
+},
+{
+"id": "af-lex-00012",
+"lemma": "hulle",
+"translations": [
+"they",
+"them",
+"their"
+],
+"pos": "pron",
+"cefr": "a1",
+"freqRank": 15,
+"exampleSentenceIds": [
+"af-sent-00012",
+"af-sent-00033"
+],
+"grammarRefs": [
+"af-gram-pronouns"
+],
+"tags": [
+"pronouns"
+]
+},
+{
+"id": "af-lex-00013",
+"lemma": "wees",
+"translations": [
+"to be"
+],
+"altForms": [
+"is",
+"was"
+],
+"pos": "verb",
+"cefr": "a1",
+"freqRank": 4,
+"exampleSentenceIds": [
+"af-sent-00001",
+"af-sent-00008"
+],
+"grammarRefs": [
+"af-gram-word-order-v2"
+],
+"tags": [
+"core-verbs"
+]
+},
+{
+"id": "af-lex-00014",
+"lemma": "het",
+"translations": [
+"to have",
+"(past tense helper)"
+],
+"pos": "verb",
+"cefr": "a1",
+"freqRank": 6,
+"exampleSentenceIds": [
+"af-sent-00013",
+"af-sent-00038"
+],
+"grammarRefs": [
+"af-gram-past-het-ge"
+],
+"tags": [
+"core-verbs"
+]
+},
+{
+"id": "af-lex-00015",
+"lemma": "gaan",
+"translations": [
+"to go",
+"going to (future)"
+],
+"pos": "verb",
+"cefr": "a1",
+"freqRank": 25,
+"exampleSentenceIds": [
+"af-sent-00003",
+"af-sent-00016"
+],
+"grammarRefs": [],
+"tags": [
+"core-verbs"
+]
+},
+{
+"id": "af-lex-00016",
+"lemma": "maak",
+"translations": [
+"to make",
+"to do"
+],
+"altForms": [
+"gemaak"
+],
+"pos": "verb",
+"cefr": "a1",
+"freqRank": 38,
+"exampleSentenceIds": [
+"af-sent-00018",
+"af-sent-00037"
+],
+"grammarRefs": [],
+"tags": [
+"core-verbs"
+]
+},
+{
+"id": "af-lex-00017",
+"lemma": "wil",
+"translations": [
+"to want"
+],
+"pos": "verb",
+"cefr": "a1",
+"freqRank": 30,
+"exampleSentenceIds": [
+"af-sent-00019",
+"af-sent-00032"
+],
+"grammarRefs": [],
+"tags": [
+"core-verbs"
+]
+},
+{
+"id": "af-lex-00018",
+"lemma": "kan",
+"translations": [
+"can",
+"to be able to"
+],
+"pos": "verb",
+"cefr": "a1",
+"freqRank": 28,
+"exampleSentenceIds": [
+"af-sent-00020",
+"af-sent-00036"
+],
+"grammarRefs": [],
+"tags": [
+"core-verbs"
+]
+},
+{
+"id": "af-lex-00019",
+"lemma": "weet",
+"translations": [
+"to know (a fact)"
+],
+"altForms": [
+"geweet"
+],
+"pos": "verb",
+"cefr": "a1",
+"freqRank": 42,
+"exampleSentenceIds": [
+"af-sent-00021"
+],
+"grammarRefs": [
+"af-gram-double-negative"
+],
+"tags": [
+"core-verbs"
+]
+},
+{
+"id": "af-lex-00020",
+"lemma": "praat",
+"translations": [
+"to speak",
+"to talk"
+],
+"altForms": [
+"gepraat"
+],
+"pos": "verb",
+"cefr": "a1",
+"freqRank": 60,
+"exampleSentenceIds": [
+"af-sent-00006",
+"af-sent-00007"
+],
+"grammarRefs": [],
+"tags": [
+"communication"
+]
+},
+{
+"id": "af-lex-00021",
+"lemma": "eet",
+"translations": [
+"to eat"
+],
+"altForms": [
+"geëet"
+],
+"pos": "verb",
+"cefr": "a1",
+"freqRank": 90,
+"exampleSentenceIds": [
+"af-sent-00017",
+"af-sent-00038"
+],
+"grammarRefs": [],
+"tags": [
+"food"
+]
+},
+{
+"id": "af-lex-00022",
+"lemma": "drink",
+"translations": [
+"to drink"
+],
+"altForms": [
+"gedrink"
+],
+"pos": "verb",
+"cefr": "a1",
+"freqRank": 100,
+"exampleSentenceIds": [
+"af-sent-00019",
+"af-sent-00039"
+],
+"grammarRefs": [],
+"tags": [
+"food"
+]
+},
+{
+"id": "af-lex-00023",
+"lemma": "woon",
+"translations": [
+"to live (somewhere)"
+],
+"altForms": [
+"gewoon"
+],
+"pos": "verb",
+"cefr": "a1",
+"freqRank": 110,
+"exampleSentenceIds": [
+"af-sent-00012",
+"af-sent-00023"
+],
+"grammarRefs": [],
+"tags": [
+"daily-life"
+]
+},
+{
+"id": "af-lex-00024",
+"lemma": "hou",
+"translations": [
+"to like (hou van)",
+"to hold"
+],
+"pos": "verb",
+"cefr": "a1",
+"freqRank": 95,
+"pronunciationHint": "roughly: hoh",
+"exampleSentenceIds": [
+"af-sent-00025"
+],
+"grammarRefs": [],
+"tags": [
+"feelings"
+]
+},
+{
+"id": "af-lex-00025",
+"lemma": "kom",
+"translations": [
+"to come"
+],
+"altForms": [
+"gekom"
+],
+"pos": "verb",
+"cefr": "a1",
+"freqRank": 35,
+"exampleSentenceIds": [
+"af-sent-00020",
+"af-sent-00033"
+],
+"grammarRefs": [],
+"tags": [
+"core-verbs"
+]
+},
+{
+"id": "af-lex-00026",
+"lemma": "sien",
+"translations": [
+"to see"
+],
+"altForms": [
+"gesien"
+],
+"pos": "verb",
+"cefr": "a1",
+"freqRank": 45,
+"exampleSentenceIds": [
+"af-sent-00035",
+"af-sent-00036"
+],
+"grammarRefs": [],
+"tags": [
+"core-verbs"
+]
+},
+{
+"id": "af-lex-00027",
+"lemma": "vrou",
+"translations": [
+"woman",
+"wife"
+],
+"altForms": [
+"vroue"
+],
+"pos": "noun",
+"cefr": "a1",
+"freqRank": 62,
+"pronunciationHint": "roughly: froh",
+"exampleSentenceIds": [
+"af-sent-00024"
+],
+"grammarRefs": [],
+"tags": [
+"people"
+]
+},
+{
+"id": "af-lex-00028",
+"lemma": "man",
+"translations": [
+"man",
+"husband"
+],
+"altForms": [
+"mans"
+],
+"pos": "noun",
+"cefr": "a1",
+"freqRank": 58,
+"exampleSentenceIds": [
+"af-sent-00023"
+],
+"grammarRefs": [],
+"tags": [
+"people"
+]
+},
+{
+"id": "af-lex-00029",
+"lemma": "water",
+"translations": [
+"water"
+],
+"pos": "noun",
+"cefr": "a1",
+"freqRank": 80,
+"pronunciationHint": "roughly: VAH-ter",
+"exampleSentenceIds": [
+"af-sent-00015",
+"af-sent-00019"
+],
+"grammarRefs": [],
+"tags": [
+"food"
+]
+},
+{
+"id": "af-lex-00030",
+"lemma": "brood",
+"translations": [
+"bread"
+],
+"pos": "noun",
+"cefr": "a1",
+"freqRank": 145,
+"pronunciationHint": "roughly: broo-ut",
+"exampleSentenceIds": [
+"af-sent-00017",
+"af-sent-00037"
+],
+"grammarRefs": [],
+"tags": [
+"food"
+]
+},
+{
+"id": "af-lex-00031",
+"lemma": "huis",
+"translations": [
+"house",
+"home"
+],
+"altForms": [
+"huise"
+],
+"pos": "noun",
+"cefr": "a1",
+"freqRank": 68,
+"pronunciationHint": "roughly: hays",
+"exampleSentenceIds": [
+"af-sent-00016",
+"af-sent-00027"
+],
+"grammarRefs": [],
+"tags": [
+"home"
+]
+},
+{
+"id": "af-lex-00032",
+"lemma": "dag",
+"translations": [
+"day"
+],
+"altForms": [
+"dae"
+],
+"pos": "noun",
+"cefr": "a1",
+"freqRank": 55,
+"pronunciationHint": "roughly: dahch (g like Scottish loch)",
+"exampleSentenceIds": [
+"af-sent-00028"
+],
+"grammarRefs": [],
+"tags": [
+"time"
+]
+},
+{
+"id": "af-lex-00033",
+"lemma": "tyd",
+"translations": [
+"time"
+],
+"pos": "noun",
+"cefr": "a1",
+"freqRank": 50,
+"pronunciationHint": "roughly: tayt",
+"exampleSentenceIds": [
+"af-sent-00029"
+],
+"grammarRefs": [],
+"tags": [
+"time"
+]
+},
+{
+"id": "af-lex-00034",
+"lemma": "vriend",
+"translations": [
+"friend"
+],
+"altForms": [
+"vriende",
+"vriendin"
+],
+"pos": "noun",
+"cefr": "a1",
+"freqRank": 85,
+"pronunciationHint": "roughly: freent",
+"exampleSentenceIds": [
+"af-sent-00010",
+"af-sent-00024"
+],
+"grammarRefs": [],
+"tags": [
+"people"
+]
+},
+{
+"id": "af-lex-00035",
+"lemma": "kat",
+"translations": [
+"cat"
+],
+"altForms": [
+"katte"
+],
+"pos": "noun",
+"cefr": "a1",
+"freqRank": 140,
+"exampleSentenceIds": [
+"af-sent-00014",
+"af-sent-00026"
+],
+"grammarRefs": [],
+"tags": [
+"animals"
+]
+},
+{
+"id": "af-lex-00036",
+"lemma": "hond",
+"translations": [
+"dog"
+],
+"altForms": [
+"honde"
+],
+"pos": "noun",
+"cefr": "a1",
+"freqRank": 130,
+"pronunciationHint": "roughly: hawnt",
+"exampleSentenceIds": [
+"af-sent-00013",
+"af-sent-00034"
+],
+"grammarRefs": [],
+"tags": [
+"animals"
+]
+},
+{
+"id": "af-lex-00037",
+"lemma": "stad",
+"translations": [
+"city",
+"town"
+],
+"altForms": [
+"stede"
+],
+"pos": "noun",
+"cefr": "a1",
+"freqRank": 120,
+"pronunciationHint": "roughly: stut",
+"exampleSentenceIds": [
+"af-sent-00023"
+],
+"grammarRefs": [],
+"tags": [
+"places"
+]
+},
+{
+"id": "af-lex-00038",
+"lemma": "taal",
+"translations": [
+"language"
+],
+"altForms": [
+"tale"
+],
+"pos": "noun",
+"cefr": "a1",
+"freqRank": 150,
+"pronunciationHint": "roughly: tahl",
+"exampleSentenceIds": [
+"af-sent-00030",
+"af-sent-00031"
+],
+"grammarRefs": [],
+"tags": [
+"learning"
+]
+},
+{
+"id": "af-lex-00039",
+"lemma": "goed",
+"translations": [
+"good",
+"well"
+],
+"altForms": [
+"goeie"
+],
+"pos": "adj",
+"cefr": "a1",
+"freqRank": 48,
+"pronunciationHint": "roughly: choot (g like Scottish loch)",
+"exampleSentenceIds": [
+"af-sent-00003",
+"af-sent-00028"
+],
+"grammarRefs": [],
+"tags": [
+"qualities"
+]
+},
+{
+"id": "af-lex-00040",
+"lemma": "groot",
+"translations": [
+"big",
+"large"
+],
+"pos": "adj",
+"cefr": "a1",
+"freqRank": 65,
+"pronunciationHint": "roughly: chroot",
+"exampleSentenceIds": [
+"af-sent-00008",
+"af-sent-00034"
+],
+"grammarRefs": [],
+"tags": [
+"qualities"
+]
+},
+{
+"id": "af-lex-00041",
+"lemma": "klein",
+"translations": [
+"small",
+"little"
+],
+"pos": "adj",
+"cefr": "a1",
+"freqRank": 70,
+"pronunciationHint": "roughly: klayn",
+"exampleSentenceIds": [
+"af-sent-00009",
+"af-sent-00035"
+],
+"grammarRefs": [],
+"tags": [
+"qualities"
+]
+},
+{
+"id": "af-lex-00042",
+"lemma": "mooi",
+"translations": [
+"beautiful",
+"nice"
+],
+"pos": "adj",
+"cefr": "a1",
+"freqRank": 75,
+"pronunciationHint": "roughly: moy",
+"exampleSentenceIds": [
+"af-sent-00027",
+"af-sent-00030"
+],
+"grammarRefs": [],
+"tags": [
+"qualities"
+]
+},
+{
+"id": "af-lex-00043",
+"lemma": "baie",
+"translations": [
+"very",
+"a lot",
+"many"
+],
+"pos": "adv",
+"cefr": "a1",
+"freqRank": 22,
+"pronunciationHint": "roughly: BUY-uh",
+"exampleSentenceIds": [
+"af-sent-00002",
+"af-sent-00007"
+],
+"grammarRefs": [],
+"tags": [
+"quantity"
+]
+},
+{
+"id": "af-lex-00044",
+"lemma": "ook",
+"translations": [
+"also",
+"too"
+],
+"pos": "adv",
+"cefr": "a1",
+"freqRank": 26,
+"pronunciationHint": "roughly: oo-uhk",
+"exampleSentenceIds": [
+"af-sent-00040"
+],
+"grammarRefs": [],
+"tags": [
+"basics"
+]
+},
+{
+"id": "af-lex-00045",
+"lemma": "nou",
+"translations": [
+"now"
+],
+"pos": "adv",
+"cefr": "a1",
+"freqRank": 32,
+"pronunciationHint": "roughly: noh",
+"exampleSentenceIds": [
+"af-sent-00011",
+"af-sent-00016"
+],
+"grammarRefs": [],
+"tags": [
+"time"
+]
+},
+{
+"id": "af-lex-00046",
+"lemma": "nie",
+"translations": [
+"not"
+],
+"pos": "adv",
+"cefr": "a1",
+"freqRank": 7,
+"pronunciationHint": "roughly: nee",
+"exampleSentenceIds": [
+"af-sent-00021",
+"af-sent-00022"
+],
+"grammarRefs": [
+"af-gram-double-negative"
+],
+"tags": [
+"function-words"
+]
+},
+{
+"id": "af-lex-00047",
+"lemma": "in",
+"translations": [
+"in"
+],
+"pos": "prep",
+"cefr": "a1",
+"freqRank": 8,
+"exampleSentenceIds": [
+"af-sent-00012",
+"af-sent-00023"
+],
+"grammarRefs": [],
+"tags": [
+"function-words"
+]
+},
+{
+"id": "af-lex-00048",
+"lemma": "met",
+"translations": [
+"with"
+],
+"pos": "prep",
+"cefr": "a1",
+"freqRank": 20,
+"exampleSentenceIds": [
+"af-sent-00024"
+],
+"grammarRefs": [],
+"tags": [
+"function-words"
+]
+},
+{
+"id": "af-lex-00049",
+"lemma": "die",
+"translations": [
+"the"
+],
+"pos": "det",
+"cefr": "a1",
+"freqRank": 1,
+"pronunciationHint": "roughly: dee",
+"exampleSentenceIds": [
+"af-sent-00015",
+"af-sent-00023"
+],
+"grammarRefs": [
+"af-gram-articles"
+],
+"tags": [
+"function-words"
+]
+},
+{
+"id": "af-lex-00050",
+"lemma": "'n",
+"translations": [
+"a",
+"an"
+],
+"pos": "det",
+"cefr": "a1",
+"freqRank": 3,
+"pronunciationHint": "roughly: uh (schwa)",
+"exampleSentenceIds": [
+"af-sent-00013",
+"af-sent-00028"
+],
+"grammarRefs": [
+"af-gram-articles"
+],
+"tags": [
+"function-words"
+]
+},
+{
+"id": "af-lex-00051",
+"lemma": "wat",
+"translations": [
+"what"
+],
+"pos": "pron",
+"cefr": "a1",
+"freqRank": 31,
+"exampleSentenceIds": [
+"af-sent-00041"
+],
+"grammarRefs": [
+"af-gram-questions"
+],
+"tags": [
+"question-words"
+]
+},
+{
+"id": "af-lex-00052",
+"lemma": "wie",
+"translations": [
+"who"
+],
+"pos": "pron",
+"cefr": "a1",
+"freqRank": 110,
+"exampleSentenceIds": [
+"af-sent-00042"
+],
+"grammarRefs": [
+"af-gram-questions"
+],
+"tags": [
+"question-words"
+]
+},
+{
+"id": "af-lex-00053",
+"lemma": "waar",
+"translations": [
+"where"
+],
+"pos": "adv",
+"cefr": "a1",
+"freqRank": 90,
+"pronunciationHint": "roughly: vahr",
+"exampleSentenceIds": [
+"af-sent-00043"
+],
+"grammarRefs": [
+"af-gram-questions"
+],
+"tags": [
+"question-words"
+]
+},
+{
+"id": "af-lex-00054",
+"lemma": "wanneer",
+"translations": [
+"when"
+],
+"pos": "adv",
+"cefr": "a1",
+"freqRank": 215,
+"pronunciationHint": "roughly: vun-NEER",
+"exampleSentenceIds": [
+"af-sent-00044"
+],
+"grammarRefs": [
+"af-gram-questions"
+],
+"tags": [
+"question-words"
+]
+},
+{
+"id": "af-lex-00055",
+"lemma": "hoekom",
+"translations": [
+"why"
+],
+"pos": "adv",
+"cefr": "a1",
+"freqRank": 235,
+"pronunciationHint": "roughly: HOO-kawm",
+"exampleSentenceIds": [
+"af-sent-00045"
+],
+"grammarRefs": [
+"af-gram-questions"
+],
+"tags": [
+"question-words"
+]
+},
+{
+"id": "af-lex-00056",
+"lemma": "hoe",
+"translations": [
+"how"
+],
+"pos": "adv",
+"cefr": "a1",
+"freqRank": 85,
+"pronunciationHint": "roughly: hoo",
+"exampleSentenceIds": [
+"af-sent-00046"
+],
+"grammarRefs": [
+"af-gram-questions"
+],
+"tags": [
+"question-words"
+]
+},
+{
+"id": "af-lex-00057",
+"lemma": "hoeveel",
+"translations": [
+"how much",
+"how many"
+],
+"pos": "adv",
+"cefr": "a1",
+"freqRank": 255,
+"pronunciationHint": "roughly: hoo-FEE-ul",
+"exampleSentenceIds": [
+"af-sent-00047"
+],
+"grammarRefs": [
+"af-gram-questions"
+],
+"tags": [
+"question-words",
+"quantity"
+]
+},
+{
+"id": "af-lex-00058",
+"lemma": "een",
+"translations": [
+"one"
+],
+"pos": "num",
+"cefr": "a1",
+"freqRank": 52,
+"pronunciationHint": "roughly: ee-un",
+"exampleSentenceIds": [
+"af-sent-00048"
+],
+"grammarRefs": [
+"af-gram-numbers-time"
+],
+"tags": [
+"numbers"
+]
+},
+{
+"id": "af-lex-00059",
+"lemma": "twee",
+"translations": [
+"two"
+],
+"pos": "num",
+"cefr": "a1",
+"freqRank": 105,
+"exampleSentenceIds": [
+"af-sent-00049"
+],
+"grammarRefs": [
+"af-gram-numbers-time"
+],
+"tags": [
+"numbers"
+]
+},
+{
+"id": "af-lex-00060",
+"lemma": "drie",
+"translations": [
+"three"
+],
+"pos": "num",
+"cefr": "a1",
+"freqRank": 148,
+"exampleSentenceIds": [
+"af-sent-00050"
+],
+"grammarRefs": [
+"af-gram-numbers-time"
+],
+"tags": [
+"numbers"
+]
+},
+{
+"id": "af-lex-00061",
+"lemma": "vier",
+"translations": [
+"four"
+],
+"pos": "num",
+"cefr": "a1",
+"freqRank": 205,
+"pronunciationHint": "roughly: feer",
+"exampleSentenceIds": [
+"af-sent-00051"
+],
+"grammarRefs": [
+"af-gram-numbers-time"
+],
+"tags": [
+"numbers"
+]
+},
+{
+"id": "af-lex-00062",
+"lemma": "vyf",
+"translations": [
+"five"
+],
+"pos": "num",
+"cefr": "a1",
+"freqRank": 225,
+"pronunciationHint": "roughly: fayf",
+"exampleSentenceIds": [
+"af-sent-00052"
+],
+"grammarRefs": [
+"af-gram-numbers-time"
+],
+"tags": [
+"numbers"
+]
+},
+{
+"id": "af-lex-00063",
+"lemma": "tien",
+"translations": [
+"ten"
+],
+"pos": "num",
+"cefr": "a1",
+"freqRank": 245,
+"exampleSentenceIds": [
+"af-sent-00053"
+],
+"grammarRefs": [
+"af-gram-numbers-time"
+],
+"tags": [
+"numbers"
+]
+},
+{
+"id": "af-lex-00064",
+"lemma": "Maandag",
+"translations": [
+"Monday"
+],
+"pos": "noun",
+"cefr": "a1",
+"freqRank": 350,
+"pronunciationHint": "roughly: MAHN-duch (g like Scottish loch)",
+"exampleSentenceIds": [
+"af-sent-00054"
+],
+"grammarRefs": [
+"af-gram-numbers-time"
+],
+"tags": [
+"time",
+"days"
+]
+},
+{
+"id": "af-lex-00065",
+"lemma": "week",
+"translations": [
+"week"
+],
+"altForms": [
+"weke"
+],
+"pos": "noun",
+"cefr": "a1",
+"freqRank": 210,
+"exampleSentenceIds": [
+"af-sent-00052"
+],
+"grammarRefs": [
+"af-gram-numbers-time"
+],
+"tags": [
+"time"
+]
+},
+{
+"id": "af-lex-00066",
+"lemma": "jaar",
+"translations": [
+"year"
+],
+"altForms": [
+"jare"
+],
+"pos": "noun",
+"cefr": "a1",
+"freqRank": 115,
+"pronunciationHint": "roughly: yahr",
+"exampleSentenceIds": [
+"af-sent-00051"
+],
+"grammarRefs": [
+"af-gram-numbers-time"
+],
+"tags": [
+"time"
+]
+},
+{
+"id": "af-lex-00067",
+"lemma": "uur",
+"translations": [
+"hour"
+],
+"altForms": [
+"ure"
+],
+"pos": "noun",
+"cefr": "a1",
+"freqRank": 260,
+"pronunciationHint": "roughly: eer (long uu, like German ue)",
+"exampleSentenceIds": [
+"af-sent-00053"
+],
+"grammarRefs": [
+"af-gram-numbers-time"
+],
+"tags": [
+"time"
+]
+},
+{
+"id": "af-lex-00068",
+"lemma": "môre",
+"translations": [
+"tomorrow",
+"morning"
+],
+"altForms": [
+"more"
+],
+"pos": "adv",
+"cefr": "a1",
+"freqRank": 190,
+"pronunciationHint": "roughly: MAW-ruh",
+"exampleSentenceIds": [
+"af-sent-00055"
+],
+"grammarRefs": [],
+"tags": [
+"time"
+]
+},
+{
+"id": "af-lex-00069",
+"lemma": "vandag",
+"translations": [
+"today"
+],
+"pos": "adv",
+"cefr": "a1",
+"freqRank": 155,
+"pronunciationHint": "roughly: fun-DUCH (g like Scottish loch)",
+"exampleSentenceIds": [
+"af-sent-00041"
+],
+"grammarRefs": [],
+"tags": [
+"time"
+]
+},
+{
+"id": "af-lex-00070",
+"lemma": "gister",
+"translations": [
+"yesterday"
+],
+"pos": "adv",
+"cefr": "a1",
+"freqRank": 270,
+"pronunciationHint": "roughly: CHUS-ter (g like Scottish loch)",
+"exampleSentenceIds": [
+"af-sent-00056"
+],
+"grammarRefs": [
+"af-gram-past-het-ge"
+],
+"tags": [
+"time"
+]
+},
+{
+"id": "af-lex-00071",
+"lemma": "aand",
+"translations": [
+"evening"
+],
+"altForms": [
+"aande"
+],
+"pos": "noun",
+"cefr": "a1",
+"freqRank": 240,
+"pronunciationHint": "roughly: ahnt",
+"exampleSentenceIds": [
+"af-sent-00057"
+],
+"grammarRefs": [],
+"tags": [
+"time"
+]
+},
+{
+"id": "af-lex-00072",
+"lemma": "oggend",
+"translations": [
+"morning"
+],
+"altForms": [
+"oggende"
+],
+"pos": "noun",
+"cefr": "a1",
+"freqRank": 310,
+"pronunciationHint": "roughly: AW-chunt (g like Scottish loch)",
+"exampleSentenceIds": [
+"af-sent-00058"
+],
+"grammarRefs": [],
+"tags": [
+"time"
+]
+},
+{
+"id": "af-lex-00073",
+"lemma": "ma",
+"translations": [
+"mom",
+"mother"
+],
+"altForms": [
+"ma's",
+"moeder"
+],
+"pos": "noun",
+"cefr": "a1",
+"freqRank": 230,
+"exampleSentenceIds": [
+"af-sent-00059"
+],
+"grammarRefs": [],
+"tags": [
+"family"
+]
+},
+{
+"id": "af-lex-00074",
+"lemma": "pa",
+"translations": [
+"dad",
+"father"
+],
+"altForms": [
+"pa's",
+"vader"
+],
+"pos": "noun",
+"cefr": "a1",
+"freqRank": 250,
+"exampleSentenceIds": [
+"af-sent-00059"
+],
+"grammarRefs": [],
+"tags": [
+"family"
+]
+},
+{
+"id": "af-lex-00075",
+"lemma": "broer",
+"translations": [
+"brother"
+],
+"altForms": [
+"broers"
+],
+"pos": "noun",
+"cefr": "a1",
+"freqRank": 290,
+"pronunciationHint": "roughly: broor",
+"exampleSentenceIds": [
+"af-sent-00048"
+],
+"grammarRefs": [
+"af-gram-plurals"
+],
+"tags": [
+"family"
+]
+},
+{
+"id": "af-lex-00076",
+"lemma": "suster",
+"translations": [
+"sister"
+],
+"altForms": [
+"susters"
+],
+"pos": "noun",
+"cefr": "a1",
+"freqRank": 320,
+"exampleSentenceIds": [
+"af-sent-00049"
+],
+"grammarRefs": [
+"af-gram-plurals"
+],
+"tags": [
+"family"
+]
+},
+{
+"id": "af-lex-00077",
+"lemma": "kind",
+"translations": [
+"child"
+],
+"altForms": [
+"kinders"
+],
+"pos": "noun",
+"cefr": "a1",
+"freqRank": 135,
+"pronunciationHint": "roughly: kint",
+"exampleSentenceIds": [
+"af-sent-00044",
+"af-sent-00051"
+],
+"grammarRefs": [
+"af-gram-plurals"
+],
+"tags": [
+"family"
+]
+},
+{
+"id": "af-lex-00078",
+"lemma": "seun",
+"translations": [
+"son",
+"boy"
+],
+"altForms": [
+"seuns"
+],
+"pos": "noun",
+"cefr": "a1",
+"freqRank": 265,
+"pronunciationHint": "roughly: see-un",
+"exampleSentenceIds": [
+"af-sent-00060"
+],
+"grammarRefs": [],
+"tags": [
+"family"
+]
+},
+{
+"id": "af-lex-00079",
+"lemma": "dogter",
+"translations": [
+"daughter",
+"girl"
+],
+"altForms": [
+"dogters"
+],
+"pos": "noun",
+"cefr": "a1",
+"freqRank": 330,
+"pronunciationHint": "roughly: DAWCH-ter (g like Scottish loch)",
+"exampleSentenceIds": [
+"af-sent-00060"
+],
+"grammarRefs": [],
+"tags": [
+"family"
+]
+},
+{
+"id": "af-lex-00080",
+"lemma": "familie",
+"translations": [
+"family"
+],
+"altForms": [
+"families"
+],
+"pos": "noun",
+"cefr": "a1",
+"freqRank": 340,
+"pronunciationHint": "roughly: fah-MEE-lee",
+"exampleSentenceIds": [
+"af-sent-00055"
+],
+"grammarRefs": [],
+"tags": [
+"family"
+]
+},
+{
+"id": "af-lex-00081",
+"lemma": "koffie",
+"translations": [
+"coffee"
+],
+"pos": "noun",
+"cefr": "a1",
+"freqRank": 275,
+"exampleSentenceIds": [
+"af-sent-00042",
+"af-sent-00056"
+],
+"grammarRefs": [],
+"tags": [
+"food-drink"
+]
+},
+{
+"id": "af-lex-00082",
+"lemma": "tee",
+"translations": [
+"tea"
+],
+"pos": "noun",
+"cefr": "a1",
+"freqRank": 360,
+"exampleSentenceIds": [
+"af-sent-00046",
+"af-sent-00057"
+],
+"grammarRefs": [],
+"tags": [
+"food-drink"
+]
+},
+{
+"id": "af-lex-00083",
+"lemma": "melk",
+"translations": [
+"milk"
+],
+"pos": "noun",
+"cefr": "a1",
+"freqRank": 345,
+"exampleSentenceIds": [
+"af-sent-00045",
+"af-sent-00058"
+],
+"grammarRefs": [],
+"tags": [
+"food-drink"
+]
+},
+{
+"id": "af-lex-00084",
+"lemma": "vrugte",
+"translations": [
+"fruit"
+],
+"altForms": [
+"vrug"
+],
+"pos": "noun",
+"cefr": "a1",
+"freqRank": 420,
+"pronunciationHint": "roughly: FRUCH-tuh (g like Scottish loch)",
+"exampleSentenceIds": [
+"af-sent-00050"
+],
+"grammarRefs": [
+"af-gram-plurals"
+],
+"tags": [
+"food-drink"
+]
+},
+{
+"id": "af-lex-00085",
+"lemma": "groente",
+"translations": [
+"vegetables"
+],
+"pos": "noun",
+"cefr": "a1",
+"freqRank": 430,
+"pronunciationHint": "roughly: CHROON-tuh (g like Scottish loch)",
+"exampleSentenceIds": [
+"af-sent-00062"
+],
+"grammarRefs": [],
+"tags": [
+"food-drink"
+]
+},
+{
+"id": "af-lex-00086",
+"lemma": "vleis",
+"translations": [
+"meat"
+],
+"pos": "noun",
+"cefr": "a1",
+"freqRank": 390,
+"pronunciationHint": "roughly: flays",
+"exampleSentenceIds": [
+"af-sent-00061"
+],
+"grammarRefs": [],
+"tags": [
+"food-drink"
+]
+},
+{
+"id": "af-lex-00087",
+"lemma": "vis",
+"translations": [
+"fish"
+],
+"altForms": [
+"visse"
+],
+"pos": "noun",
+"cefr": "a1",
+"freqRank": 370,
+"pronunciationHint": "roughly: fuss (v sounds like f)",
+"exampleSentenceIds": [
+"af-sent-00061"
+],
+"grammarRefs": [],
+"tags": [
+"food-drink"
+]
+},
+{
+"id": "af-lex-00088",
+"lemma": "kos",
+"translations": [
+"food"
+],
+"pos": "noun",
+"cefr": "a1",
+"freqRank": 220,
+"exampleSentenceIds": [
+"af-sent-00059",
+"af-sent-00063"
+],
+"grammarRefs": [],
+"tags": [
+"food-drink"
+]
+},
+{
+"id": "af-lex-00089",
+"lemma": "tafel",
+"translations": [
+"table"
+],
+"altForms": [
+"tafels"
+],
+"pos": "noun",
+"cefr": "a1",
+"freqRank": 380,
+"pronunciationHint": "roughly: TAH-ful",
+"exampleSentenceIds": [
+"af-sent-00050"
+],
+"grammarRefs": [],
+"tags": [
+"home"
+]
+},
+{
+"id": "af-lex-00090",
+"lemma": "loop",
+"translations": [
+"to walk"
+],
+"altForms": [
+"geloop"
+],
+"pos": "verb",
+"cefr": "a1",
+"freqRank": 285,
+"pronunciationHint": "roughly: loo-up",
+"exampleSentenceIds": [
+"af-sent-00064"
+],
+"grammarRefs": [],
+"tags": [
+"movement"
+]
+},
+{
+"id": "af-lex-00091",
+"lemma": "ry",
+"translations": [
+"to drive",
+"to ride"
+],
+"altForms": [
+"gery"
+],
+"pos": "verb",
+"cefr": "a1",
+"freqRank": 305,
+"pronunciationHint": "roughly: ray",
+"exampleSentenceIds": [
+"af-sent-00064"
+],
+"grammarRefs": [],
+"tags": [
+"movement"
+]
+},
+{
+"id": "af-lex-00092",
+"lemma": "werk",
+"translations": [
+"to work",
+"work"
+],
+"altForms": [
+"gewerk"
+],
+"pos": "verb",
+"cefr": "a1",
+"freqRank": 165,
+"pronunciationHint": "roughly: verk",
+"exampleSentenceIds": [
+"af-sent-00043",
+"af-sent-00052"
+],
+"grammarRefs": [],
+"tags": [
+"daily-life"
+]
+},
+{
+"id": "af-lex-00093",
+"lemma": "speel",
+"translations": [
+"to play"
+],
+"altForms": [
+"gespeel"
+],
+"pos": "verb",
+"cefr": "a1",
+"freqRank": 300,
+"exampleSentenceIds": [
+"af-sent-00044"
+],
+"grammarRefs": [],
+"tags": [
+"daily-life"
+]
+},
+{
+"id": "af-lex-00094",
+"lemma": "lees",
+"translations": [
+"to read"
+],
+"altForms": [
+"gelees"
+],
+"pos": "verb",
+"cefr": "a1",
+"freqRank": 335,
+"exampleSentenceIds": [
+"af-sent-00065"
+],
+"grammarRefs": [],
+"tags": [
+"learning"
+]
+},
+{
+"id": "af-lex-00095",
+"lemma": "skryf",
+"translations": [
+"to write"
+],
+"altForms": [
+"geskryf",
+"geskrywe"
+],
+"pos": "verb",
+"cefr": "a1",
+"freqRank": 355,
+"pronunciationHint": "roughly: skrayf",
+"exampleSentenceIds": [
+"af-sent-00065"
+],
+"grammarRefs": [],
+"tags": [
+"learning"
+]
+},
+{
+"id": "af-lex-00096",
+"lemma": "slaap",
+"translations": [
+"to sleep"
+],
+"altForms": [
+"geslaap"
+],
+"pos": "verb",
+"cefr": "a1",
+"freqRank": 365,
+"pronunciationHint": "roughly: slahp",
+"exampleSentenceIds": [
+"af-sent-00053"
+],
+"grammarRefs": [],
+"tags": [
+"daily-life"
+]
+},
+{
+"id": "af-lex-00097",
+"lemma": "koop",
+"translations": [
+"to buy"
+],
+"altForms": [
+"gekoop"
+],
+"pos": "verb",
+"cefr": "a1",
+"freqRank": 375,
+"pronunciationHint": "roughly: koo-up",
+"exampleSentenceIds": [
+"af-sent-00062"
+],
+"grammarRefs": [],
+"tags": [
+"shopping"
+]
+},
+{
+"id": "af-lex-00098",
+"lemma": "betaal",
+"translations": [
+"to pay"
+],
+"altForms": [
+"betaal"
+],
+"pos": "verb",
+"cefr": "a1",
+"freqRank": 440,
+"pronunciationHint": "roughly: buh-TAHL",
+"exampleSentenceIds": [
+"af-sent-00059"
+],
+"grammarRefs": [],
+"tags": [
+"shopping"
+]
+},
+{
+"id": "af-lex-00099",
+"lemma": "dink",
+"translations": [
+"to think"
+],
+"altForms": [
+"gedink"
+],
+"pos": "verb",
+"cefr": "a1",
+"freqRank": 170,
+"exampleSentenceIds": [
+"af-sent-00063"
+],
+"grammarRefs": [],
+"tags": [
+"core-verbs"
+]
+},
+{
+"id": "af-lex-00100",
+"lemma": "kry",
+"translations": [
+"to get",
+"to receive"
+],
+"altForms": [
+"gekry"
+],
+"pos": "verb",
+"cefr": "a1",
+"freqRank": 185,
+"pronunciationHint": "roughly: kray",
+"exampleSentenceIds": [
+"af-sent-00055"
+],
+"grammarRefs": [],
+"tags": [
+"core-verbs"
+]
+},
+{
+"id": "af-lex-00101",
+"lemma": "soek",
+"translations": [
+"to look for",
+"to search"
+],
+"altForms": [
+"gesoek"
+],
+"pos": "verb",
+"cefr": "a1",
+"freqRank": 385,
+"pronunciationHint": "roughly: sook",
+"exampleSentenceIds": [
+"af-sent-00066"
+],
+"grammarRefs": [],
+"tags": [
+"core-verbs"
+]
+},
+{
+"id": "af-lex-00102",
+"lemma": "wag",
+"translations": [
+"to wait"
+],
+"altForms": [
+"gewag"
+],
+"pos": "verb",
+"cefr": "a1",
+"freqRank": 395,
+"pronunciationHint": "roughly: vahch (g like Scottish loch)",
+"exampleSentenceIds": [
+"af-sent-00067"
+],
+"grammarRefs": [],
+"tags": [
+"core-verbs"
+]
+},
+{
+"id": "af-lex-00103",
+"lemma": "vra",
+"translations": [
+"to ask"
+],
+"altForms": [
+"gevra"
+],
+"pos": "verb",
+"cefr": "a1",
+"freqRank": 280,
+"pronunciationHint": "roughly: frah",
+"exampleSentenceIds": [
+"af-sent-00068"
+],
+"grammarRefs": [],
+"tags": [
+"communication"
+]
+},
+{
+"id": "af-lex-00104",
+"lemma": "help",
+"translations": [
+"to help"
+],
+"altForms": [
+"gehelp"
+],
+"pos": "verb",
+"cefr": "a1",
+"freqRank": 400,
+"exampleSentenceIds": [
+"af-sent-00069"
+],
+"grammarRefs": [],
+"tags": [
+"core-verbs"
+]
+},
+{
+"id": "af-lex-00105",
+"lemma": "leer",
+"translations": [
+"to learn",
+"to teach"
+],
+"altForms": [
+"geleer"
+],
+"pos": "verb",
+"cefr": "a1",
+"freqRank": 410,
+"exampleSentenceIds": [
+"af-sent-00070"
+],
+"grammarRefs": [],
+"tags": [
+"learning"
+]
+},
+{
+"id": "af-lex-00106",
+"lemma": "verstaan",
+"translations": [
+"to understand"
+],
+"pos": "verb",
+"cefr": "a1",
+"freqRank": 415,
+"pronunciationHint": "roughly: fer-STAHN",
+"exampleSentenceIds": [
+"af-sent-00071"
+],
+"grammarRefs": [],
+"tags": [
+"learning"
+]
+},
+{
+"id": "af-lex-00107",
+"lemma": "luister",
+"translations": [
+"to listen"
+],
+"altForms": [
+"geluister"
+],
+"pos": "verb",
+"cefr": "a1",
+"freqRank": 445,
+"exampleSentenceIds": [
+"af-sent-00071"
+],
+"grammarRefs": [],
+"tags": [
+"communication"
+]
+},
+{
+"id": "af-lex-00108",
+"lemma": "kyk",
+"translations": [
+"to look",
+"to watch"
+],
+"altForms": [
+"gekyk"
+],
+"pos": "verb",
+"cefr": "a1",
+"freqRank": 295,
+"pronunciationHint": "roughly: kayk",
+"exampleSentenceIds": [
+"af-sent-00072"
+],
+"grammarRefs": [],
+"tags": [
+"core-verbs"
+]
+},
+{
+"id": "af-lex-00109",
+"lemma": "gee",
+"translations": [
+"to give"
+],
+"altForms": [
+"gegee"
+],
+"pos": "verb",
+"cefr": "a1",
+"freqRank": 236,
+"pronunciationHint": "roughly: chee-uh (g like Scottish loch)",
+"exampleSentenceIds": [
+"af-sent-00073"
+],
+"grammarRefs": [],
+"tags": [
+"core-verbs"
+]
+},
+{
+"id": "af-lex-00110",
+"lemma": "neem",
+"translations": [
+"to take"
+],
+"altForms": [
+"geneem"
+],
+"pos": "verb",
+"cefr": "a1",
+"freqRank": 425,
+"exampleSentenceIds": [
+"af-sent-00074"
+],
+"grammarRefs": [],
+"tags": [
+"core-verbs"
+]
+},
+{
+"id": "af-lex-00111",
+"lemma": "sê",
+"translations": [
+"to say"
+],
+"altForms": [
+"gesê"
+],
+"pos": "verb",
+"cefr": "a1",
+"freqRank": 130,
+"pronunciationHint": "roughly: seh",
+"exampleSentenceIds": [
+"af-sent-00075"
+],
+"grammarRefs": [],
+"tags": [
+"communication"
+]
+},
+{
+"id": "af-lex-00112",
+"lemma": "bly",
+"translations": [
+"to stay",
+"to remain"
+],
+"altForms": [
+"gebly"
+],
+"pos": "verb",
+"cefr": "a1",
+"freqRank": 315,
+"pronunciationHint": "roughly: blay",
+"exampleSentenceIds": [
+"af-sent-00076"
+],
+"grammarRefs": [],
+"tags": [
+"daily-life"
+]
+},
+{
+"id": "af-lex-00113",
+"lemma": "staan",
+"translations": [
+"to stand"
+],
+"altForms": [
+"gestaan"
+],
+"pos": "verb",
+"cefr": "a1",
+"freqRank": 405,
+"pronunciationHint": "roughly: stahn",
+"exampleSentenceIds": [
+"af-sent-00077"
+],
+"grammarRefs": [],
+"tags": [
+"core-verbs"
+]
+},
+{
+"id": "af-lex-00114",
+"lemma": "sit",
+"translations": [
+"to sit"
+],
+"altForms": [
+"gesit"
+],
+"pos": "verb",
+"cefr": "a1",
+"freqRank": 435,
+"exampleSentenceIds": [
+"af-sent-00078"
+],
+"grammarRefs": [],
+"tags": [
+"core-verbs"
+]
+},
+{
+"id": "af-lex-00115",
+"lemma": "val",
+"translations": [
+"to fall"
+],
+"altForms": [
+"geval"
+],
+"pos": "verb",
+"cefr": "a1",
+"freqRank": 465,
+"pronunciationHint": "roughly: ful",
+"exampleSentenceIds": [
+"af-sent-00079"
+],
+"grammarRefs": [],
+"tags": [
+"core-verbs"
+]
+},
+{
+"id": "af-lex-00116",
+"lemma": "moet",
+"translations": [
+"must",
+"to have to"
+],
+"pos": "verb",
+"cefr": "a1",
+"freqRank": 125,
+"pronunciationHint": "roughly: moot",
+"exampleSentenceIds": [
+"af-sent-00080"
+],
+"grammarRefs": [
+"af-gram-modals"
+],
+"tags": [
+"modal-verbs"
+]
+},
+{
+"id": "af-lex-00117",
+"lemma": "sal",
+"translations": [
+"will",
+"shall"
+],
+"pos": "verb",
+"cefr": "a1",
+"freqRank": 120,
+"pronunciationHint": "roughly: sul",
+"exampleSentenceIds": [
+"af-sent-00081"
+],
+"grammarRefs": [
+"af-gram-future-sal"
+],
+"tags": [
+"modal-verbs"
+]
+},
+{
+"id": "af-lex-00118",
+"lemma": "straat",
+"translations": [
+"street"
+],
+"altForms": [
+"strate"
+],
+"pos": "noun",
+"cefr": "a1",
+"freqRank": 470,
+"pronunciationHint": "roughly: straht",
+"exampleSentenceIds": [
+"af-sent-00077"
+],
+"grammarRefs": [
+"af-gram-plurals"
+],
+"tags": [
+"places"
+]
+},
+{
+"id": "af-lex-00119",
+"lemma": "skool",
+"translations": [
+"school"
+],
+"altForms": [
+"skole"
+],
+"pos": "noun",
+"cefr": "a1",
+"freqRank": 450,
+"exampleSentenceIds": [
+"af-sent-00070"
+],
+"grammarRefs": [],
+"tags": [
+"places",
+"learning"
+]
+},
+{
+"id": "af-lex-00120",
+"lemma": "winkel",
+"translations": [
+"shop",
+"store"
+],
+"altForms": [
+"winkels"
+],
+"pos": "noun",
+"cefr": "a1",
+"freqRank": 480,
+"pronunciationHint": "roughly: VUNG-kul",
+"exampleSentenceIds": [
+"af-sent-00067"
+],
+"grammarRefs": [],
+"tags": [
+"places",
+"shopping"
+]
+},
+{
+"id": "af-lex-00121",
+"lemma": "land",
+"translations": [
+"country",
+"land"
+],
+"altForms": [
+"lande"
+],
+"pos": "noun",
+"cefr": "a1",
+"freqRank": 455,
+"pronunciationHint": "roughly: lunt",
+"exampleSentenceIds": [
+"af-sent-00082"
+],
+"grammarRefs": [],
+"tags": [
+"places"
+]
+},
+{
+"id": "af-lex-00122",
+"lemma": "see",
+"translations": [
+"sea"
+],
+"pos": "noun",
+"cefr": "a1",
+"freqRank": 490,
+"pronunciationHint": "roughly: see-uh",
+"exampleSentenceIds": [
+"af-sent-00072"
+],
+"grammarRefs": [],
+"tags": [
+"places",
+"nature"
+]
+},
+{
+"id": "af-lex-00123",
+"lemma": "reën",
+"translations": [
+"to rain",
+"rain"
+],
+"altForms": [
+"gereën"
+],
+"pos": "verb",
+"cefr": "a1",
+"freqRank": 520,
+"pronunciationHint": "roughly: REE-uhn",
+"exampleSentenceIds": [
+"af-sent-00083"
+],
+"grammarRefs": [],
+"tags": [
+"weather"
+]
+},
+{
+"id": "af-lex-00124",
+"lemma": "son",
+"translations": [
+"sun"
+],
+"pos": "noun",
+"cefr": "a1",
+"freqRank": 460,
+"pronunciationHint": "roughly: sawn",
+"exampleSentenceIds": [
+"af-sent-00084"
+],
+"grammarRefs": [],
+"tags": [
+"weather",
+"nature"
+]
+},
+{
+"id": "af-lex-00125",
+"lemma": "koud",
+"translations": [
+"cold"
+],
+"altForms": [
+"koue"
+],
+"pos": "adj",
+"cefr": "a1",
+"freqRank": 475,
+"pronunciationHint": "roughly: koht",
+"exampleSentenceIds": [
+"af-sent-00083"
+],
+"grammarRefs": [
+"af-gram-adjectives"
+],
+"tags": [
+"weather",
+"qualities"
+]
+},
+{
+"id": "af-lex-00126",
+"lemma": "warm",
+"translations": [
+"warm",
+"hot"
+],
+"pos": "adj",
+"cefr": "a1",
+"freqRank": 485,
+"pronunciationHint": "roughly: VUH-rum",
+"exampleSentenceIds": [
+"af-sent-00082",
+"af-sent-00084"
+],
+"grammarRefs": [
+"af-gram-adjectives"
+],
+"tags": [
+"weather",
+"qualities"
+]
+},
+{
+"id": "af-lex-00127",
+"lemma": "nuut",
+"translations": [
+"new"
+],
+"altForms": [
+"nuwe"
+],
+"pos": "adj",
+"cefr": "a1",
+"freqRank": 495,
+"pronunciationHint": "roughly: nuut (uu like German ue)",
+"exampleSentenceIds": [
+"af-sent-00076"
+],
+"grammarRefs": [
+"af-gram-adjectives"
+],
+"tags": [
+"qualities"
+]
+},
+{
+"id": "af-lex-00128",
+"lemma": "oud",
+"translations": [
+"old"
+],
+"altForms": [
+"ou",
+"ouer"
+],
+"pos": "adj",
+"cefr": "a1",
+"freqRank": 325,
+"pronunciationHint": "roughly: oht",
+"exampleSentenceIds": [
+"af-sent-00077"
+],
+"grammarRefs": [
+"af-gram-adjectives"
+],
+"tags": [
+"qualities"
+]
+},
+{
+"id": "af-lex-00129",
+"lemma": "jonk",
+"translations": [
+"young"
+],
+"altForms": [
+"jong"
+],
+"pos": "adj",
+"cefr": "a1",
+"freqRank": 540,
+"pronunciationHint": "roughly: yawnk",
+"exampleSentenceIds": [
+"af-sent-00085"
+],
+"grammarRefs": [
+"af-gram-adjectives"
+],
+"tags": [
+"qualities"
+]
+},
+{
+"id": "af-lex-00130",
+"lemma": "lekker",
+"translations": [
+"nice",
+"tasty",
+"pleasant"
+],
+"pos": "adj",
+"cefr": "a1",
+"freqRank": 500,
+"exampleSentenceIds": [
+"af-sent-00084",
+"af-sent-00088"
+],
+"grammarRefs": [
+"af-gram-adjectives"
+],
+"tags": [
+"qualities"
+]
+},
+{
+"id": "af-lex-00131",
+"lemma": "sleg",
+"translations": [
+"bad"
+],
+"altForms": [
+"slegte"
+],
+"pos": "adj",
+"cefr": "a1",
+"freqRank": 510,
+"pronunciationHint": "roughly: slech (g like Scottish loch)",
+"exampleSentenceIds": [
+"af-sent-00086"
+],
+"grammarRefs": [
+"af-gram-adjectives"
+],
+"tags": [
+"qualities"
+]
+},
+{
+"id": "af-lex-00132",
+"lemma": "maklik",
+"translations": [
+"easy"
+],
+"altForms": [
+"maklike"
+],
+"pos": "adj",
+"cefr": "a1",
+"freqRank": 560,
+"pronunciationHint": "roughly: MUCK-luk",
+"exampleSentenceIds": [
+"af-sent-00087"
+],
+"grammarRefs": [
+"af-gram-adjectives"
+],
+"tags": [
+"qualities",
+"learning"
+]
+},
+{
+"id": "af-lex-00133",
+"lemma": "moeilik",
+"translations": [
+"difficult",
+"hard"
+],
+"altForms": [
+"moeilike"
+],
+"pos": "adj",
+"cefr": "a1",
+"freqRank": 570,
+"pronunciationHint": "roughly: MOOY-luk",
+"exampleSentenceIds": [
+"af-sent-00087"
+],
+"grammarRefs": [
+"af-gram-adjectives"
+],
+"tags": [
+"qualities",
+"learning"
+]
+},
+{
+"id": "af-lex-00134",
+"lemma": "altyd",
+"translations": [
+"always"
+],
+"pos": "adv",
+"cefr": "a1",
+"freqRank": 505,
+"pronunciationHint": "roughly: UL-tayt",
+"exampleSentenceIds": [
+"af-sent-00088"
+],
+"grammarRefs": [],
+"tags": [
+"time"
+]
+},
+{
+"id": "af-lex-00135",
+"lemma": "nooit",
+"translations": [
+"never"
+],
+"pos": "adv",
+"cefr": "a1",
+"freqRank": 515,
+"pronunciationHint": "roughly: noyt",
+"exampleSentenceIds": [
+"af-sent-00089"
+],
+"grammarRefs": [
+"af-gram-double-negative"
+],
+"tags": [
+"time"
+]
+},
+{
+"id": "af-lex-00136",
+"lemma": "hier",
+"translations": [
+"here"
+],
+"pos": "adv",
+"cefr": "a1",
+"freqRank": 175,
+"pronunciationHint": "roughly: heer",
+"exampleSentenceIds": [
+"af-sent-00078"
+],
+"grammarRefs": [],
+"tags": [
+"place-words"
+]
+},
+{
+"id": "af-lex-00137",
+"lemma": "daar",
+"translations": [
+"there"
+],
+"pos": "adv",
+"cefr": "a1",
+"freqRank": 160,
+"pronunciationHint": "roughly: dahr",
+"exampleSentenceIds": [
+"af-sent-00090"
+],
+"grammarRefs": [],
+"tags": [
+"place-words"
+]
+},
+{
+"id": "af-lex-00138",
+"lemma": "miskien",
+"translations": [
+"maybe",
+"perhaps"
+],
+"pos": "adv",
+"cefr": "a1",
+"freqRank": 530,
+"pronunciationHint": "roughly: mis-KEEN",
+"exampleSentenceIds": [
+"af-sent-00090"
+],
+"grammarRefs": [],
+"tags": [
+"basics"
+]
+},
+{
+"id": "af-lex-00139",
+"lemma": "maar",
+"translations": [
+"but"
+],
+"pos": "conj",
+"cefr": "a1",
+"freqRank": 64,
+"exampleSentenceIds": [
+"af-sent-00071",
+"af-sent-00087"
+],
+"grammarRefs": [
+"af-gram-conjunctions"
+],
+"tags": [
+"function-words"
+]
+},
+{
+"id": "af-lex-00140",
+"lemma": "of",
+"translations": [
+"or"
+],
+"pos": "conj",
+"cefr": "a1",
+"freqRank": 75,
+"exampleSentenceIds": [
+"af-sent-00086",
+"af-sent-00089"
+],
+"grammarRefs": [
+"af-gram-conjunctions"
+],
+"tags": [
+"function-words"
+]
+},
+{
+"id": "af-lex-00141",
+"lemma": "en",
+"translations": [
+"and"
+],
+"pos": "conj",
+"cefr": "a1",
+"freqRank": 30,
+"exampleSentenceIds": [
+"af-sent-00083"
+],
+"grammarRefs": [
+"af-gram-conjunctions"
+],
+"tags": [
+"function-words"
+]
+},
+{
+"id": "af-lex-00142",
+"lemma": "want",
+"translations": [
+"because",
+"for"
+],
+"pos": "conj",
+"cefr": "a1",
+"freqRank": 145,
+"pronunciationHint": "roughly: vunt",
+"exampleSentenceIds": [
+"af-sent-00088"
+],
+"grammarRefs": [
+"af-gram-conjunctions"
+],
+"tags": [
+"function-words"
+]
+},
+{
+"id": "af-lex-00143",
+"lemma": "dat",
+"translations": [
+"that (conjunction)"
+],
+"pos": "conj",
+"cefr": "a1",
+"freqRank": 58,
+"pronunciationHint": "roughly: dut",
+"exampleSentenceIds": [
+"af-sent-00075"
+],
+"grammarRefs": [
+"af-gram-subordinate-dat"
+],
+"tags": [
+"function-words"
+]
+},
+{
+"id": "af-lex-00144",
+"lemma": "vir",
+"translations": [
+"for"
+],
+"pos": "prep",
+"cefr": "a1",
+"freqRank": 46,
+"pronunciationHint": "roughly: fer",
+"exampleSentenceIds": [
+"af-sent-00073",
+"af-sent-00081"
+],
+"grammarRefs": [
+"af-gram-prepositions"
+],
+"tags": [
+"function-words"
+]
+},
+{
+"id": "af-lex-00145",
+"lemma": "na",
+"translations": [
+"to",
+"towards",
+"after"
+],
+"pos": "prep",
+"cefr": "a1",
+"freqRank": 95,
+"pronunciationHint": "roughly: nah",
+"exampleSentenceIds": [
+"af-sent-00072",
+"af-sent-00074"
+],
+"grammarRefs": [
+"af-gram-prepositions"
+],
+"tags": [
+"function-words"
+]
+},
+{
+"id": "af-lex-00146",
+"lemma": "van",
+"translations": [
+"of",
+"from"
+],
+"pos": "prep",
+"cefr": "a1",
+"freqRank": 36,
+"pronunciationHint": "roughly: fun",
+"exampleSentenceIds": [
+"af-sent-00079"
+],
+"grammarRefs": [
+"af-gram-prepositions"
+],
+"tags": [
+"function-words"
+]
+},
+{
+"id": "af-lex-00147",
+"lemma": "op",
+"translations": [
+"on",
+"on top of"
+],
+"pos": "prep",
+"cefr": "a1",
+"freqRank": 55,
+"exampleSentenceIds": [
+"af-sent-00090"
+],
+"grammarRefs": [
+"af-gram-prepositions"
+],
+"tags": [
+"function-words"
+]
+},
+{
+"id": "af-lex-00148",
+"lemma": "by",
+"translations": [
+"at",
+"by",
+"near"
+],
+"pos": "prep",
+"cefr": "a1",
+"freqRank": 100,
+"pronunciationHint": "roughly: bay",
+"exampleSentenceIds": [
+"af-sent-00067",
+"af-sent-00070"
+],
+"grammarRefs": [
+"af-gram-prepositions"
+],
+"tags": [
+"function-words"
+]
+},
+{
+"id": "af-lex-00149",
+"lemma": "my",
+"translations": [
+"my",
+"me"
+],
+"pos": "det",
+"cefr": "a1",
+"freqRank": 42,
+"pronunciationHint": "roughly: may",
+"exampleSentenceIds": [
+"af-sent-00066",
+"af-sent-00085"
+],
+"grammarRefs": [
+"af-gram-possessives"
+],
+"tags": [
+"function-words"
+]
+},
+{
+"id": "af-lex-00150",
+"lemma": "jou",
+"translations": [
+"your",
+"you (object)"
+],
+"pos": "det",
+"cefr": "a1",
+"freqRank": 62,
+"pronunciationHint": "roughly: yoh",
+"exampleSentenceIds": [
+"af-sent-00068",
+"af-sent-00081"
+],
+"grammarRefs": [
+"af-gram-possessives"
+],
+"tags": [
+"function-words"
+]
+}
+],
+"sentences": [
+{
+"id": "af-sent-00001",
+"text": "Hallo, ek is Paul.",
+"translation": "Hello, I am Paul.",
+"lexemeIds": [
+"af-lex-00001",
+"af-lex-00006",
+"af-lex-00013"
+],
+"grammarIds": [
+"af-gram-pronouns"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "af-lex-00001",
+"surfaceForm": "Hallo",
+"tokenIndex": 0
+},
+{
+"lexemeId": "af-lex-00013",
+"surfaceForm": "is",
+"tokenIndex": 2
+}
+]
+},
+{
+"id": "af-sent-00002",
+"text": "Baie dankie!",
+"translation": "Thank you very much!",
+"lexemeIds": [
+"af-lex-00043",
+"af-lex-00002"
+],
+"grammarIds": [],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "af-lex-00002",
+"surfaceForm": "dankie",
+"tokenIndex": 1
+},
+{
+"lexemeId": "af-lex-00043",
+"surfaceForm": "Baie",
+"tokenIndex": 0
+}
+]
+},
+{
+"id": "af-sent-00003",
+"text": "Ja, dit gaan goed.",
+"translation": "Yes, it is going well.",
+"lexemeIds": [
+"af-lex-00003",
+"af-lex-00015",
+"af-lex-00039"
+],
+"grammarIds": [],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "af-lex-00039",
+"surfaceForm": "goed",
+"tokenIndex": 3
+},
+{
+"lexemeId": "af-lex-00015",
+"surfaceForm": "gaan",
+"tokenIndex": 2
+}
+]
+},
+{
+"id": "af-sent-00004",
+"text": "Nee, dankie.",
+"translation": "No, thank you.",
+"lexemeIds": [
+"af-lex-00004",
+"af-lex-00002"
+],
+"grammarIds": [],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "af-lex-00004",
+"surfaceForm": "Nee",
+"tokenIndex": 0
+}
+]
+},
+{
+"id": "af-sent-00005",
+"text": "Een koffie, asseblief.",
+"translation": "One coffee, please.",
+"lexemeIds": [
+"af-lex-00005"
+],
+"grammarIds": [],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "af-lex-00005",
+"surfaceForm": "asseblief",
+"tokenIndex": 2
+}
+]
+},
+{
+"id": "af-sent-00006",
+"text": "Ek praat Afrikaans.",
+"translation": "I speak Afrikaans.",
+"lexemeIds": [
+"af-lex-00006",
+"af-lex-00020"
+],
+"grammarIds": [
+"af-gram-pronouns"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "af-lex-00020",
+"surfaceForm": "praat",
+"tokenIndex": 1
+}
+]
+},
+{
+"id": "af-sent-00007",
+"text": "Jy praat baie goed.",
+"translation": "You speak very well.",
+"lexemeIds": [
+"af-lex-00007",
+"af-lex-00020",
+"af-lex-00043",
+"af-lex-00039"
+],
+"grammarIds": [],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "af-lex-00043",
+"surfaceForm": "baie",
+"tokenIndex": 2
+},
+{
+"lexemeId": "af-lex-00020",
+"surfaceForm": "praat",
+"tokenIndex": 1
+}
+]
+},
+{
+"id": "af-sent-00008",
+"text": "Hy is groot.",
+"translation": "He is big.",
+"lexemeIds": [
+"af-lex-00008",
+"af-lex-00013",
+"af-lex-00040"
+],
+"grammarIds": [],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "af-lex-00040",
+"surfaceForm": "groot",
+"tokenIndex": 2
+}
+]
+},
+{
+"id": "af-sent-00009",
+"text": "Sy is klein.",
+"translation": "She is small.",
+"lexemeIds": [
+"af-lex-00009",
+"af-lex-00013",
+"af-lex-00041"
+],
+"grammarIds": [],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "af-lex-00041",
+"surfaceForm": "klein",
+"tokenIndex": 2
+}
+]
+},
+{
+"id": "af-sent-00010",
+"text": "Ons is vriende.",
+"translation": "We are friends.",
+"lexemeIds": [
+"af-lex-00010",
+"af-lex-00013",
+"af-lex-00034"
+],
+"grammarIds": [],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "af-lex-00034",
+"surfaceForm": "vriende",
+"tokenIndex": 2
+}
+]
+},
+{
+"id": "af-sent-00011",
+"text": "Julle is nou hier.",
+"translation": "You are here now.",
+"lexemeIds": [
+"af-lex-00011",
+"af-lex-00013",
+"af-lex-00045"
+],
+"grammarIds": [],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "af-lex-00045",
+"surfaceForm": "nou",
+"tokenIndex": 2
+}
+]
+},
+{
+"id": "af-sent-00012",
+"text": "Hulle woon in Kaapstad.",
+"translation": "They live in Cape Town.",
+"lexemeIds": [
+"af-lex-00012",
+"af-lex-00023",
+"af-lex-00047"
+],
+"grammarIds": [],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "af-lex-00023",
+"surfaceForm": "woon",
+"tokenIndex": 1
+}
+]
+},
+{
+"id": "af-sent-00013",
+"text": "Ek het 'n hond.",
+"translation": "I have a dog.",
+"lexemeIds": [
+"af-lex-00006",
+"af-lex-00014",
+"af-lex-00050",
+"af-lex-00036"
+],
+"grammarIds": [
+"af-gram-articles"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "af-lex-00036",
+"surfaceForm": "hond",
+"tokenIndex": 3
+},
+{
+"lexemeId": "af-lex-00014",
+"surfaceForm": "het",
+"tokenIndex": 1
+}
+]
+},
+{
+"id": "af-sent-00014",
+"text": "Jy het 'n kat.",
+"translation": "You have a cat.",
+"lexemeIds": [
+"af-lex-00007",
+"af-lex-00014",
+"af-lex-00050",
+"af-lex-00035"
+],
+"grammarIds": [
+"af-gram-articles"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "af-lex-00035",
+"surfaceForm": "kat",
+"tokenIndex": 3
+}
+]
+},
+{
+"id": "af-sent-00015",
+"text": "Die water is koud.",
+"translation": "The water is cold.",
+"lexemeIds": [
+"af-lex-00049",
+"af-lex-00029",
+"af-lex-00013"
+],
+"grammarIds": [
+"af-gram-articles"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "af-lex-00029",
+"surfaceForm": "water",
+"tokenIndex": 1
+}
+]
+},
+{
+"id": "af-sent-00016",
+"text": "Ek gaan nou huis toe.",
+"translation": "I am going home now.",
+"lexemeIds": [
+"af-lex-00006",
+"af-lex-00015",
+"af-lex-00045",
+"af-lex-00031"
+],
+"grammarIds": [],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "af-lex-00015",
+"surfaceForm": "gaan",
+"tokenIndex": 1
+},
+{
+"lexemeId": "af-lex-00031",
+"surfaceForm": "huis",
+"tokenIndex": 3
+}
+]
+},
+{
+"id": "af-sent-00017",
+"text": "Ons eet brood.",
+"translation": "We are eating bread.",
+"lexemeIds": [
+"af-lex-00010",
+"af-lex-00021",
+"af-lex-00030"
+],
+"grammarIds": [],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "af-lex-00021",
+"surfaceForm": "eet",
+"tokenIndex": 1
+},
+{
+"lexemeId": "af-lex-00030",
+"surfaceForm": "brood",
+"tokenIndex": 2
+}
+]
+},
+{
+"id": "af-sent-00018",
+"text": "Wat maak jy nou?",
+"translation": "What are you doing now?",
+"lexemeIds": [
+"af-lex-00016",
+"af-lex-00007",
+"af-lex-00045"
+],
+"grammarIds": [
+"af-gram-word-order-v2"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "af-lex-00016",
+"surfaceForm": "maak",
+"tokenIndex": 1
+}
+]
+},
+{
+"id": "af-sent-00019",
+"text": "Ek wil water drink.",
+"translation": "I want to drink water.",
+"lexemeIds": [
+"af-lex-00006",
+"af-lex-00017",
+"af-lex-00029",
+"af-lex-00022"
+],
+"grammarIds": [],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "af-lex-00017",
+"surfaceForm": "wil",
+"tokenIndex": 1
+},
+{
+"lexemeId": "af-lex-00022",
+"surfaceForm": "drink",
+"tokenIndex": 3
+}
+]
+},
+{
+"id": "af-sent-00020",
+"text": "Sy kan môre kom.",
+"translation": "She can come tomorrow.",
+"lexemeIds": [
+"af-lex-00009",
+"af-lex-00018",
+"af-lex-00025"
+],
+"grammarIds": [],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "af-lex-00018",
+"surfaceForm": "kan",
+"tokenIndex": 1
+},
+{
+"lexemeId": "af-lex-00025",
+"surfaceForm": "kom",
+"tokenIndex": 3
+}
+]
+},
+{
+"id": "af-sent-00021",
+"text": "Ek weet nie.",
+"translation": "I do not know.",
+"lexemeIds": [
+"af-lex-00006",
+"af-lex-00019",
+"af-lex-00046"
+],
+"grammarIds": [
+"af-gram-double-negative"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "af-lex-00019",
+"surfaceForm": "weet",
+"tokenIndex": 1
+}
+]
+},
+{
+"id": "af-sent-00022",
+"text": "Hy drink nie koffie nie.",
+"translation": "He does not drink coffee.",
+"lexemeIds": [
+"af-lex-00008",
+"af-lex-00022",
+"af-lex-00046"
+],
+"grammarIds": [
+"af-gram-double-negative"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "af-lex-00046",
+"surfaceForm": "nie",
+"tokenIndex": 2
+}
+]
+},
+{
+"id": "af-sent-00023",
+"text": "Die man woon in die stad.",
+"translation": "The man lives in the city.",
+"lexemeIds": [
+"af-lex-00049",
+"af-lex-00028",
+"af-lex-00023",
+"af-lex-00047",
+"af-lex-00037"
+],
+"grammarIds": [
+"af-gram-articles"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "af-lex-00028",
+"surfaceForm": "man",
+"tokenIndex": 1
+},
+{
+"lexemeId": "af-lex-00037",
+"surfaceForm": "stad",
+"tokenIndex": 5
+}
+]
+},
+{
+"id": "af-sent-00024",
+"text": "Die vrou praat met 'n vriend.",
+"translation": "The woman is talking with a friend.",
+"lexemeIds": [
+"af-lex-00049",
+"af-lex-00027",
+"af-lex-00020",
+"af-lex-00048",
+"af-lex-00050",
+"af-lex-00034"
+],
+"grammarIds": [
+"af-gram-articles"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "af-lex-00027",
+"surfaceForm": "vrou",
+"tokenIndex": 1
+},
+{
+"lexemeId": "af-lex-00034",
+"surfaceForm": "vriend",
+"tokenIndex": 5
+}
+]
+},
+{
+"id": "af-sent-00025",
+"text": "Ek hou van my hond.",
+"translation": "I like my dog.",
+"lexemeIds": [
+"af-lex-00006",
+"af-lex-00024",
+"af-lex-00036"
+],
+"grammarIds": [],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "af-lex-00024",
+"surfaceForm": "hou",
+"tokenIndex": 1
+}
+]
+},
+{
+"id": "af-sent-00026",
+"text": "Die kat drink water.",
+"translation": "The cat is drinking water.",
+"lexemeIds": [
+"af-lex-00049",
+"af-lex-00035",
+"af-lex-00022",
+"af-lex-00029"
+],
+"grammarIds": [
+"af-gram-articles"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "af-lex-00035",
+"surfaceForm": "kat",
+"tokenIndex": 1
+}
+]
+},
+{
+"id": "af-sent-00027",
+"text": "Ons huis is mooi.",
+"translation": "Our house is beautiful.",
+"lexemeIds": [
+"af-lex-00010",
+"af-lex-00031",
+"af-lex-00013",
+"af-lex-00042"
+],
+"grammarIds": [],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "af-lex-00042",
+"surfaceForm": "mooi",
+"tokenIndex": 3
+},
+{
+"lexemeId": "af-lex-00031",
+"surfaceForm": "huis",
+"tokenIndex": 1
+}
+]
+},
+{
+"id": "af-sent-00028",
+"text": "Dit is 'n goeie dag.",
+"translation": "It is a good day.",
+"lexemeIds": [
+"af-lex-00050",
+"af-lex-00039",
+"af-lex-00032"
+],
+"grammarIds": [
+"af-gram-articles"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "af-lex-00032",
+"surfaceForm": "dag",
+"tokenIndex": 4
+},
+{
+"lexemeId": "af-lex-00039",
+"surfaceForm": "goeie",
+"tokenIndex": 3
+}
+]
+},
+{
+"id": "af-sent-00029",
+"text": "Ek het nie tyd nie.",
+"translation": "I do not have time.",
+"lexemeIds": [
+"af-lex-00006",
+"af-lex-00014",
+"af-lex-00046",
+"af-lex-00033"
+],
+"grammarIds": [
+"af-gram-double-negative"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "af-lex-00033",
+"surfaceForm": "tyd",
+"tokenIndex": 3
+}
+]
+},
+{
+"id": "af-sent-00030",
+"text": "Afrikaans is 'n mooi taal.",
+"translation": "Afrikaans is a beautiful language.",
+"lexemeIds": [
+"af-lex-00013",
+"af-lex-00050",
+"af-lex-00042",
+"af-lex-00038"
+],
+"grammarIds": [],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "af-lex-00038",
+"surfaceForm": "taal",
+"tokenIndex": 4
+}
+]
+},
+{
+"id": "af-sent-00031",
+"text": "Ons praat twee tale.",
+"translation": "We speak two languages.",
+"lexemeIds": [
+"af-lex-00010",
+"af-lex-00020",
+"af-lex-00038"
+],
+"grammarIds": [],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "af-lex-00038",
+"surfaceForm": "tale",
+"tokenIndex": 3
+}
+]
+},
+{
+"id": "af-sent-00032",
+"text": "Wil jy nou eet?",
+"translation": "Do you want to eat now?",
+"lexemeIds": [
+"af-lex-00017",
+"af-lex-00007",
+"af-lex-00045",
+"af-lex-00021"
+],
+"grammarIds": [
+"af-gram-word-order-v2"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "af-lex-00021",
+"surfaceForm": "eet",
+"tokenIndex": 3
+}
+]
+},
+{
+"id": "af-sent-00033",
+"text": "Hulle kom vandag huis toe.",
+"translation": "They are coming home today.",
+"lexemeIds": [
+"af-lex-00012",
+"af-lex-00025",
+"af-lex-00031"
+],
+"grammarIds": [],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "af-lex-00025",
+"surfaceForm": "kom",
+"tokenIndex": 1
+}
+]
+},
+{
+"id": "af-sent-00034",
+"text": "Die hond is baie groot.",
+"translation": "The dog is very big.",
+"lexemeIds": [
+"af-lex-00049",
+"af-lex-00036",
+"af-lex-00013",
+"af-lex-00043",
+"af-lex-00040"
+],
+"grammarIds": [],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "af-lex-00040",
+"surfaceForm": "groot",
+"tokenIndex": 4
+},
+{
+"lexemeId": "af-lex-00036",
+"surfaceForm": "hond",
+"tokenIndex": 1
+}
+]
+},
+{
+"id": "af-sent-00035",
+"text": "Ek sien die klein kat.",
+"translation": "I see the little cat.",
+"lexemeIds": [
+"af-lex-00006",
+"af-lex-00026",
+"af-lex-00049",
+"af-lex-00041",
+"af-lex-00035"
+],
+"grammarIds": [],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "af-lex-00026",
+"surfaceForm": "sien",
+"tokenIndex": 1
+},
+{
+"lexemeId": "af-lex-00041",
+"surfaceForm": "klein",
+"tokenIndex": 3
+}
+]
+},
+{
+"id": "af-sent-00036",
+"text": "Kan jy my sien?",
+"translation": "Can you see me?",
+"lexemeIds": [
+"af-lex-00018",
+"af-lex-00007",
+"af-lex-00026"
+],
+"grammarIds": [
+"af-gram-word-order-v2"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "af-lex-00026",
+"surfaceForm": "sien",
+"tokenIndex": 3
+}
+]
+},
+{
+"id": "af-sent-00037",
+"text": "Môre maak ek brood.",
+"translation": "Tomorrow I am making bread.",
+"lexemeIds": [
+"af-lex-00016",
+"af-lex-00006",
+"af-lex-00030"
+],
+"grammarIds": [
+"af-gram-word-order-v2"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "af-lex-00016",
+"surfaceForm": "maak",
+"tokenIndex": 1
+}
+]
+},
+{
+"id": "af-sent-00038",
+"text": "Ek het brood geëet.",
+"translation": "I ate bread.",
+"lexemeIds": [
+"af-lex-00006",
+"af-lex-00014",
+"af-lex-00030",
+"af-lex-00021"
+],
+"grammarIds": [
+"af-gram-past-het-ge"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "af-lex-00021",
+"surfaceForm": "geëet",
+"tokenIndex": 3
+}
+]
+},
+{
+"id": "af-sent-00039",
+"text": "Ons het water gedrink.",
+"translation": "We drank water.",
+"lexemeIds": [
+"af-lex-00010",
+"af-lex-00014",
+"af-lex-00029",
+"af-lex-00022"
+],
+"grammarIds": [
+"af-gram-past-het-ge"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "af-lex-00022",
+"surfaceForm": "gedrink",
+"tokenIndex": 3
+}
+]
+},
+{
+"id": "af-sent-00040",
+"text": "Jy is ook my vriend.",
+"translation": "You are also my friend.",
+"lexemeIds": [
+"af-lex-00007",
+"af-lex-00013",
+"af-lex-00044",
+"af-lex-00034"
+],
+"grammarIds": [],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "af-lex-00044",
+"surfaceForm": "ook",
+"tokenIndex": 2
+}
+]
+},
+{
+"id": "af-sent-00041",
+"text": "Wat eet jy vandag?",
+"translation": "What are you eating today?",
+"lexemeIds": [
+"af-lex-00051",
+"af-lex-00021",
+"af-lex-00007",
+"af-lex-00069"
+],
+"grammarIds": [
+"af-gram-questions",
+"af-gram-word-order-v2"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "af-lex-00051",
+"surfaceForm": "wat",
+"tokenIndex": 0
+},
+{
+"lexemeId": "af-lex-00069",
+"surfaceForm": "vandag",
+"tokenIndex": 3
+}
+]
+},
+{
+"id": "af-sent-00042",
+"text": "Wie drink koffie?",
+"translation": "Who is drinking coffee?",
+"lexemeIds": [
+"af-lex-00052",
+"af-lex-00022",
+"af-lex-00081"
+],
+"grammarIds": [
+"af-gram-questions"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "af-lex-00052",
+"surfaceForm": "wie",
+"tokenIndex": 0
+},
+{
+"lexemeId": "af-lex-00081",
+"surfaceForm": "koffie",
+"tokenIndex": 2
+}
+]
+},
+{
+"id": "af-sent-00043",
+"text": "Waar werk jy?",
+"translation": "Where do you work?",
+"lexemeIds": [
+"af-lex-00053",
+"af-lex-00092",
+"af-lex-00007"
+],
+"grammarIds": [
+"af-gram-questions",
+"af-gram-word-order-v2"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "af-lex-00053",
+"surfaceForm": "waar",
+"tokenIndex": 0
+},
+{
+"lexemeId": "af-lex-00092",
+"surfaceForm": "werk",
+"tokenIndex": 1
+}
+]
+},
+{
+"id": "af-sent-00044",
+"text": "Wanneer speel die kinders?",
+"translation": "When are the children playing?",
+"lexemeIds": [
+"af-lex-00054",
+"af-lex-00093",
+"af-lex-00049",
+"af-lex-00077"
+],
+"grammarIds": [
+"af-gram-questions",
+"af-gram-plurals"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "af-lex-00054",
+"surfaceForm": "wanneer",
+"tokenIndex": 0
+},
+{
+"lexemeId": "af-lex-00093",
+"surfaceForm": "speel",
+"tokenIndex": 1
+}
+]
+},
+{
+"id": "af-sent-00045",
+"text": "Hoekom drink jy nie melk nie?",
+"translation": "Why do you not drink milk?",
+"lexemeIds": [
+"af-lex-00055",
+"af-lex-00022",
+"af-lex-00007",
+"af-lex-00046",
+"af-lex-00083"
+],
+"grammarIds": [
+"af-gram-questions",
+"af-gram-double-negative"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "af-lex-00055",
+"surfaceForm": "hoekom",
+"tokenIndex": 0
+},
+{
+"lexemeId": "af-lex-00083",
+"surfaceForm": "melk",
+"tokenIndex": 4
+}
+]
+},
+{
+"id": "af-sent-00046",
+"text": "Hoe maak ek tee?",
+"translation": "How do I make tea?",
+"lexemeIds": [
+"af-lex-00056",
+"af-lex-00016",
+"af-lex-00006",
+"af-lex-00082"
+],
+"grammarIds": [
+"af-gram-questions"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "af-lex-00056",
+"surfaceForm": "hoe",
+"tokenIndex": 0
+},
+{
+"lexemeId": "af-lex-00082",
+"surfaceForm": "tee",
+"tokenIndex": 3
+}
+]
+},
+{
+"id": "af-sent-00047",
+"text": "Hoeveel kinders het julle?",
+"translation": "How many children do you have?",
+"lexemeIds": [
+"af-lex-00057",
+"af-lex-00077",
+"af-lex-00014",
+"af-lex-00011"
+],
+"grammarIds": [
+"af-gram-questions",
+"af-gram-plurals"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "af-lex-00057",
+"surfaceForm": "hoeveel",
+"tokenIndex": 0
+},
+{
+"lexemeId": "af-lex-00077",
+"surfaceForm": "kinders",
+"tokenIndex": 1
+}
+]
+},
+{
+"id": "af-sent-00048",
+"text": "Ek het een broer.",
+"translation": "I have one brother.",
+"lexemeIds": [
+"af-lex-00006",
+"af-lex-00014",
+"af-lex-00058",
+"af-lex-00075"
+],
+"grammarIds": [
+"af-gram-numbers-time"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "af-lex-00058",
+"surfaceForm": "een",
+"tokenIndex": 2
+},
+{
+"lexemeId": "af-lex-00075",
+"surfaceForm": "broer",
+"tokenIndex": 3
+}
+]
+},
+{
+"id": "af-sent-00049",
+"text": "Sy het twee susters.",
+"translation": "She has two sisters.",
+"lexemeIds": [
+"af-lex-00009",
+"af-lex-00014",
+"af-lex-00059",
+"af-lex-00076"
+],
+"grammarIds": [
+"af-gram-numbers-time",
+"af-gram-plurals"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "af-lex-00059",
+"surfaceForm": "twee",
+"tokenIndex": 2
+},
+{
+"lexemeId": "af-lex-00076",
+"surfaceForm": "susters",
+"tokenIndex": 3
+}
+]
+},
+{
+"id": "af-sent-00050",
+"text": "Daar is drie vrugte op die tafel.",
+"translation": "There are three fruits on the table.",
+"lexemeIds": [
+"af-lex-00060",
+"af-lex-00084",
+"af-lex-00013",
+"af-lex-00049",
+"af-lex-00089"
+],
+"grammarIds": [
+"af-gram-numbers-time",
+"af-gram-plurals"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "af-lex-00060",
+"surfaceForm": "drie",
+"tokenIndex": 2
+},
+{
+"lexemeId": "af-lex-00084",
+"surfaceForm": "vrugte",
+"tokenIndex": 3
+}
+]
+},
+{
+"id": "af-sent-00051",
+"text": "Die kind is vier jaar oud.",
+"translation": "The child is four years old.",
+"lexemeIds": [
+"af-lex-00049",
+"af-lex-00077",
+"af-lex-00013",
+"af-lex-00061",
+"af-lex-00066"
+],
+"grammarIds": [
+"af-gram-numbers-time"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "af-lex-00061",
+"surfaceForm": "vier",
+"tokenIndex": 3
+},
+{
+"lexemeId": "af-lex-00066",
+"surfaceForm": "jaar",
+"tokenIndex": 4
+}
+]
+},
+{
+"id": "af-sent-00052",
+"text": "Hy werk vyf dae 'n week.",
+"translation": "He works five days a week.",
+"lexemeIds": [
+"af-lex-00008",
+"af-lex-00092",
+"af-lex-00062",
+"af-lex-00032",
+"af-lex-00050",
+"af-lex-00065"
+],
+"grammarIds": [
+"af-gram-numbers-time",
+"af-gram-plurals"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "af-lex-00062",
+"surfaceForm": "vyf",
+"tokenIndex": 2
+},
+{
+"lexemeId": "af-lex-00065",
+"surfaceForm": "week",
+"tokenIndex": 5
+}
+]
+},
+{
+"id": "af-sent-00053",
+"text": "Ek slaap tien uur.",
+"translation": "I sleep ten hours.",
+"lexemeIds": [
+"af-lex-00006",
+"af-lex-00096",
+"af-lex-00063",
+"af-lex-00067"
+],
+"grammarIds": [
+"af-gram-numbers-time"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "af-lex-00096",
+"surfaceForm": "slaap",
+"tokenIndex": 1
+},
+{
+"lexemeId": "af-lex-00063",
+"surfaceForm": "tien",
+"tokenIndex": 2
+}
+]
+},
+{
+"id": "af-sent-00054",
+"text": "Maandag werk ek nie.",
+"translation": "On Monday I do not work.",
+"lexemeIds": [
+"af-lex-00064",
+"af-lex-00092",
+"af-lex-00006",
+"af-lex-00046"
+],
+"grammarIds": [
+"af-gram-word-order-v2",
+"af-gram-double-negative"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "af-lex-00064",
+"surfaceForm": "maandag",
+"tokenIndex": 0
+},
+{
+"lexemeId": "af-lex-00092",
+"surfaceForm": "werk",
+"tokenIndex": 1
+}
+]
+},
+{
+"id": "af-sent-00055",
+"text": "Môre kry die familie 'n hond.",
+"translation": "Tomorrow the family is getting a dog.",
+"lexemeIds": [
+"af-lex-00068",
+"af-lex-00100",
+"af-lex-00049",
+"af-lex-00080",
+"af-lex-00050",
+"af-lex-00036"
+],
+"grammarIds": [
+"af-gram-word-order-v2",
+"af-gram-articles"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "af-lex-00100",
+"surfaceForm": "kry",
+"tokenIndex": 1
+},
+{
+"lexemeId": "af-lex-00080",
+"surfaceForm": "familie",
+"tokenIndex": 3
+}
+]
+},
+{
+"id": "af-sent-00056",
+"text": "Gister het ek koffie gedrink.",
+"translation": "Yesterday I drank coffee.",
+"lexemeIds": [
+"af-lex-00070",
+"af-lex-00014",
+"af-lex-00006",
+"af-lex-00081",
+"af-lex-00022"
+],
+"grammarIds": [
+"af-gram-past-het-ge",
+"af-gram-word-order-v2"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "af-lex-00070",
+"surfaceForm": "gister",
+"tokenIndex": 0
+},
+{
+"lexemeId": "af-lex-00022",
+"surfaceForm": "gedrink",
+"tokenIndex": 4
+}
+]
+},
+{
+"id": "af-sent-00057",
+"text": "In die aand drink ons tee.",
+"translation": "In the evening we drink tea.",
+"lexemeIds": [
+"af-lex-00047",
+"af-lex-00049",
+"af-lex-00071",
+"af-lex-00022",
+"af-lex-00010",
+"af-lex-00082"
+],
+"grammarIds": [
+"af-gram-word-order-v2",
+"af-gram-prepositions"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "af-lex-00071",
+"surfaceForm": "aand",
+"tokenIndex": 2
+},
+{
+"lexemeId": "af-lex-00082",
+"surfaceForm": "tee",
+"tokenIndex": 5
+}
+]
+},
+{
+"id": "af-sent-00058",
+"text": "In die oggend drink die kind melk.",
+"translation": "In the morning the child drinks milk.",
+"lexemeIds": [
+"af-lex-00047",
+"af-lex-00049",
+"af-lex-00072",
+"af-lex-00022",
+"af-lex-00077",
+"af-lex-00083"
+],
+"grammarIds": [
+"af-gram-word-order-v2",
+"af-gram-prepositions"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "af-lex-00072",
+"surfaceForm": "oggend",
+"tokenIndex": 2
+},
+{
+"lexemeId": "af-lex-00083",
+"surfaceForm": "melk",
+"tokenIndex": 6
+}
+]
+},
+{
+"id": "af-sent-00059",
+"text": "Ma en pa betaal vir die kos.",
+"translation": "Mom and dad pay for the food.",
+"lexemeIds": [
+"af-lex-00073",
+"af-lex-00074",
+"af-lex-00098",
+"af-lex-00049",
+"af-lex-00088"
+],
+"grammarIds": [],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "af-lex-00073",
+"surfaceForm": "ma",
+"tokenIndex": 0
+},
+{
+"lexemeId": "af-lex-00098",
+"surfaceForm": "betaal",
+"tokenIndex": 3
+}
+]
+},
+{
+"id": "af-sent-00060",
+"text": "Die seun en die dogter speel.",
+"translation": "The boy and the girl are playing.",
+"lexemeIds": [
+"af-lex-00049",
+"af-lex-00078",
+"af-lex-00079",
+"af-lex-00093"
+],
+"grammarIds": [
+"af-gram-articles"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "af-lex-00078",
+"surfaceForm": "seun",
+"tokenIndex": 1
+},
+{
+"lexemeId": "af-lex-00079",
+"surfaceForm": "dogter",
+"tokenIndex": 4
+}
+]
+},
+{
+"id": "af-sent-00061",
+"text": "Ek eet nie vleis nie, ek eet vis.",
+"translation": "I do not eat meat, I eat fish.",
+"lexemeIds": [
+"af-lex-00006",
+"af-lex-00021",
+"af-lex-00046",
+"af-lex-00086",
+"af-lex-00087"
+],
+"grammarIds": [
+"af-gram-double-negative"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "af-lex-00086",
+"surfaceForm": "vleis",
+"tokenIndex": 3
+},
+{
+"lexemeId": "af-lex-00087",
+"surfaceForm": "vis",
+"tokenIndex": 7
+}
+]
+},
+{
+"id": "af-sent-00062",
+"text": "Ek koop groente en melk.",
+"translation": "I am buying vegetables and milk.",
+"lexemeIds": [
+"af-lex-00006",
+"af-lex-00097",
+"af-lex-00085",
+"af-lex-00083"
+],
+"grammarIds": [],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "af-lex-00097",
+"surfaceForm": "koop",
+"tokenIndex": 1
+},
+{
+"lexemeId": "af-lex-00085",
+"surfaceForm": "groente",
+"tokenIndex": 2
+}
+]
+},
+{
+"id": "af-sent-00063",
+"text": "Ek dink die kos is goed.",
+"translation": "I think the food is good.",
+"lexemeIds": [
+"af-lex-00006",
+"af-lex-00099",
+"af-lex-00049",
+"af-lex-00088",
+"af-lex-00013",
+"af-lex-00039"
+],
+"grammarIds": [],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "af-lex-00099",
+"surfaceForm": "dink",
+"tokenIndex": 1
+},
+{
+"lexemeId": "af-lex-00088",
+"surfaceForm": "kos",
+"tokenIndex": 3
+}
+]
+},
+{
+"id": "af-sent-00064",
+"text": "Ek loop baie en ek ry nie.",
+"translation": "I walk a lot and I do not drive.",
+"lexemeIds": [
+"af-lex-00006",
+"af-lex-00090",
+"af-lex-00043",
+"af-lex-00091",
+"af-lex-00046"
+],
+"grammarIds": [
+"af-gram-double-negative"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "af-lex-00090",
+"surfaceForm": "loop",
+"tokenIndex": 1
+},
+{
+"lexemeId": "af-lex-00091",
+"surfaceForm": "ry",
+"tokenIndex": 5
+}
+]
+},
+{
+"id": "af-sent-00065",
+"text": "Sy lees en hy skryf.",
+"translation": "She reads and he writes.",
+"lexemeIds": [
+"af-lex-00009",
+"af-lex-00094",
+"af-lex-00008",
+"af-lex-00095"
+],
+"grammarIds": [],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "af-lex-00094",
+"surfaceForm": "lees",
+"tokenIndex": 1
+},
+{
+"lexemeId": "af-lex-00095",
+"surfaceForm": "skryf",
+"tokenIndex": 4
+}
+]
+},
+{
+"id": "af-sent-00066",
+"text": "Ek soek my kat.",
+"translation": "I am looking for my cat.",
+"lexemeIds": [
+"af-lex-00006",
+"af-lex-00101",
+"af-lex-00149",
+"af-lex-00035"
+],
+"grammarIds": [
+"af-gram-possessives"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "af-lex-00101",
+"surfaceForm": "soek",
+"tokenIndex": 1
+},
+{
+"lexemeId": "af-lex-00035",
+"surfaceForm": "kat",
+"tokenIndex": 3
+}
+]
+},
+{
+"id": "af-sent-00067",
+"text": "Ons wag by die winkel.",
+"translation": "We are waiting at the shop.",
+"lexemeIds": [
+"af-lex-00010",
+"af-lex-00102",
+"af-lex-00148",
+"af-lex-00049",
+"af-lex-00120"
+],
+"grammarIds": [
+"af-gram-prepositions"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "af-lex-00102",
+"surfaceForm": "wag",
+"tokenIndex": 1
+},
+{
+"lexemeId": "af-lex-00120",
+"surfaceForm": "winkel",
+"tokenIndex": 4
+}
+]
+},
+{
+"id": "af-sent-00068",
+"text": "Ek wil jou iets vra.",
+"translation": "I want to ask you something.",
+"lexemeIds": [
+"af-lex-00006",
+"af-lex-00017",
+"af-lex-00150",
+"af-lex-00103"
+],
+"grammarIds": [
+"af-gram-pronouns"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "af-lex-00103",
+"surfaceForm": "vra",
+"tokenIndex": 4
+}
+]
+},
+{
+"id": "af-sent-00069",
+"text": "Kan jy my help, asseblief?",
+"translation": "Can you help me, please?",
+"lexemeIds": [
+"af-lex-00018",
+"af-lex-00007",
+"af-lex-00149",
+"af-lex-00104",
+"af-lex-00005"
+],
+"grammarIds": [
+"af-gram-questions",
+"af-gram-modals"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "af-lex-00104",
+"surfaceForm": "help",
+"tokenIndex": 3
+}
+]
+},
+{
+"id": "af-sent-00070",
+"text": "Ek leer Afrikaans by die skool.",
+"translation": "I am learning Afrikaans at school.",
+"lexemeIds": [
+"af-lex-00006",
+"af-lex-00105",
+"af-lex-00148",
+"af-lex-00049",
+"af-lex-00119"
+],
+"grammarIds": [
+"af-gram-prepositions"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "af-lex-00105",
+"surfaceForm": "leer",
+"tokenIndex": 1
+},
+{
+"lexemeId": "af-lex-00119",
+"surfaceForm": "skool",
+"tokenIndex": 5
+}
+]
+},
+{
+"id": "af-sent-00071",
+"text": "Ek luister, maar ek verstaan nie.",
+"translation": "I am listening, but I do not understand.",
+"lexemeIds": [
+"af-lex-00006",
+"af-lex-00107",
+"af-lex-00139",
+"af-lex-00106",
+"af-lex-00046"
+],
+"grammarIds": [
+"af-gram-conjunctions",
+"af-gram-double-negative"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "af-lex-00107",
+"surfaceForm": "luister",
+"tokenIndex": 1
+},
+{
+"lexemeId": "af-lex-00106",
+"surfaceForm": "verstaan",
+"tokenIndex": 4
+}
+]
+},
+{
+"id": "af-sent-00072",
+"text": "Ons kyk na die see.",
+"translation": "We are looking at the sea.",
+"lexemeIds": [
+"af-lex-00010",
+"af-lex-00108",
+"af-lex-00145",
+"af-lex-00049",
+"af-lex-00122"
+],
+"grammarIds": [
+"af-gram-prepositions"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "af-lex-00108",
+"surfaceForm": "kyk",
+"tokenIndex": 1
+},
+{
+"lexemeId": "af-lex-00122",
+"surfaceForm": "see",
+"tokenIndex": 4
+}
+]
+},
+{
+"id": "af-sent-00073",
+"text": "Sy gee kos vir die hond.",
+"translation": "She gives food to the dog.",
+"lexemeIds": [
+"af-lex-00009",
+"af-lex-00109",
+"af-lex-00088",
+"af-lex-00144",
+"af-lex-00049",
+"af-lex-00036"
+],
+"grammarIds": [
+"af-gram-prepositions"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "af-lex-00109",
+"surfaceForm": "gee",
+"tokenIndex": 1
+},
+{
+"lexemeId": "af-lex-00088",
+"surfaceForm": "kos",
+"tokenIndex": 2
+}
+]
+},
+{
+"id": "af-sent-00074",
+"text": "Hy neem die trein na die stad.",
+"translation": "He takes the train to the city.",
+"lexemeIds": [
+"af-lex-00008",
+"af-lex-00110",
+"af-lex-00049",
+"af-lex-00145",
+"af-lex-00037"
+],
+"grammarIds": [
+"af-gram-prepositions"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "af-lex-00110",
+"surfaceForm": "neem",
+"tokenIndex": 1
+},
+{
+"lexemeId": "af-lex-00037",
+"surfaceForm": "stad",
+"tokenIndex": 6
+}
+]
+},
+{
+"id": "af-sent-00075",
+"text": "Sy sê dat sy môre kom.",
+"translation": "She says that she is coming tomorrow.",
+"lexemeIds": [
+"af-lex-00009",
+"af-lex-00111",
+"af-lex-00143",
+"af-lex-00068",
+"af-lex-00025"
+],
+"grammarIds": [
+"af-gram-subordinate-dat"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "af-lex-00111",
+"surfaceForm": "sê",
+"tokenIndex": 1
+},
+{
+"lexemeId": "af-lex-00068",
+"surfaceForm": "môre",
+"tokenIndex": 4
+}
+]
+},
+{
+"id": "af-sent-00076",
+"text": "Hulle bly in 'n nuwe huis.",
+"translation": "They live in a new house.",
+"lexemeIds": [
+"af-lex-00012",
+"af-lex-00112",
+"af-lex-00047",
+"af-lex-00050",
+"af-lex-00127",
+"af-lex-00031"
+],
+"grammarIds": [
+"af-gram-adjectives",
+"af-gram-articles"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "af-lex-00112",
+"surfaceForm": "bly",
+"tokenIndex": 1
+},
+{
+"lexemeId": "af-lex-00127",
+"surfaceForm": "nuwe",
+"tokenIndex": 4
+}
+]
+},
+{
+"id": "af-sent-00077",
+"text": "Die ou man staan in die straat.",
+"translation": "The old man is standing in the street.",
+"lexemeIds": [
+"af-lex-00049",
+"af-lex-00128",
+"af-lex-00028",
+"af-lex-00113",
+"af-lex-00047",
+"af-lex-00118"
+],
+"grammarIds": [
+"af-gram-adjectives",
+"af-gram-articles"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "af-lex-00113",
+"surfaceForm": "staan",
+"tokenIndex": 3
+},
+{
+"lexemeId": "af-lex-00118",
+"surfaceForm": "straat",
+"tokenIndex": 6
+}
+]
+},
+{
+"id": "af-sent-00078",
+"text": "Kom sit hier by my.",
+"translation": "Come sit here next to me.",
+"lexemeIds": [
+"af-lex-00025",
+"af-lex-00114",
+"af-lex-00136",
+"af-lex-00148",
+"af-lex-00149"
+],
+"grammarIds": [
+"af-gram-prepositions"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "af-lex-00114",
+"surfaceForm": "sit",
+"tokenIndex": 1
+},
+{
+"lexemeId": "af-lex-00136",
+"surfaceForm": "hier",
+"tokenIndex": 2
+}
+]
+},
+{
+"id": "af-sent-00079",
+"text": "Die kat val van die tafel.",
+"translation": "The cat falls off the table.",
+"lexemeIds": [
+"af-lex-00049",
+"af-lex-00035",
+"af-lex-00115",
+"af-lex-00146",
+"af-lex-00089"
+],
+"grammarIds": [
+"af-gram-prepositions"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "af-lex-00115",
+"surfaceForm": "val",
+"tokenIndex": 2
+},
+{
+"lexemeId": "af-lex-00089",
+"surfaceForm": "tafel",
+"tokenIndex": 5
+}
+]
+},
+{
+"id": "af-sent-00080",
+"text": "Ek moet nou werk.",
+"translation": "I have to work now.",
+"lexemeIds": [
+"af-lex-00006",
+"af-lex-00116",
+"af-lex-00045",
+"af-lex-00092"
+],
+"grammarIds": [
+"af-gram-modals"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "af-lex-00116",
+"surfaceForm": "moet",
+"tokenIndex": 1
+},
+{
+"lexemeId": "af-lex-00092",
+"surfaceForm": "werk",
+"tokenIndex": 3
+}
+]
+},
+{
+"id": "af-sent-00081",
+"text": "Ek sal môre vir jou skryf.",
+"translation": "I will write to you tomorrow.",
+"lexemeIds": [
+"af-lex-00006",
+"af-lex-00117",
+"af-lex-00068",
+"af-lex-00144",
+"af-lex-00150",
+"af-lex-00095"
+],
+"grammarIds": [
+"af-gram-future-sal"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "af-lex-00117",
+"surfaceForm": "sal",
+"tokenIndex": 1
+},
+{
+"lexemeId": "af-lex-00095",
+"surfaceForm": "skryf",
+"tokenIndex": 5
+}
+]
+},
+{
+"id": "af-sent-00082",
+"text": "Suid-Afrika is 'n warm land.",
+"translation": "South Africa is a warm country.",
+"lexemeIds": [
+"af-lex-00013",
+"af-lex-00050",
+"af-lex-00126",
+"af-lex-00121"
+],
+"grammarIds": [
+"af-gram-articles",
+"af-gram-adjectives"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "af-lex-00126",
+"surfaceForm": "warm",
+"tokenIndex": 3
+},
+{
+"lexemeId": "af-lex-00121",
+"surfaceForm": "land",
+"tokenIndex": 4
+}
+]
+},
+{
+"id": "af-sent-00083",
+"text": "Dit reën vandag en dit is koud.",
+"translation": "It is raining today and it is cold.",
+"lexemeIds": [
+"af-lex-00123",
+"af-lex-00069",
+"af-lex-00141",
+"af-lex-00013",
+"af-lex-00125"
+],
+"grammarIds": [
+"af-gram-conjunctions"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "af-lex-00123",
+"surfaceForm": "reën",
+"tokenIndex": 1
+},
+{
+"lexemeId": "af-lex-00125",
+"surfaceForm": "koud",
+"tokenIndex": 6
+}
+]
+},
+{
+"id": "af-sent-00084",
+"text": "Die son is lekker warm.",
+"translation": "The sun is nice and warm.",
+"lexemeIds": [
+"af-lex-00049",
+"af-lex-00124",
+"af-lex-00013",
+"af-lex-00130",
+"af-lex-00126"
+],
+"grammarIds": [
+"af-gram-adjectives"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "af-lex-00124",
+"surfaceForm": "son",
+"tokenIndex": 1
+},
+{
+"lexemeId": "af-lex-00130",
+"surfaceForm": "lekker",
+"tokenIndex": 3
+}
+]
+},
+{
+"id": "af-sent-00085",
+"text": "My suster is nog jonk.",
+"translation": "My sister is still young.",
+"lexemeIds": [
+"af-lex-00149",
+"af-lex-00076",
+"af-lex-00013",
+"af-lex-00129"
+],
+"grammarIds": [
+"af-gram-possessives",
+"af-gram-adjectives"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "af-lex-00076",
+"surfaceForm": "suster",
+"tokenIndex": 1
+},
+{
+"lexemeId": "af-lex-00129",
+"surfaceForm": "jonk",
+"tokenIndex": 4
+}
+]
+},
+{
+"id": "af-sent-00086",
+"text": "Is die kos goed of sleg?",
+"translation": "Is the food good or bad?",
+"lexemeIds": [
+"af-lex-00013",
+"af-lex-00049",
+"af-lex-00088",
+"af-lex-00039",
+"af-lex-00140",
+"af-lex-00131"
+],
+"grammarIds": [
+"af-gram-questions",
+"af-gram-conjunctions"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "af-lex-00039",
+"surfaceForm": "goed",
+"tokenIndex": 3
+},
+{
+"lexemeId": "af-lex-00131",
+"surfaceForm": "sleg",
+"tokenIndex": 5
+}
+]
+},
+{
+"id": "af-sent-00087",
+"text": "Afrikaans is maklik, maar Frans is moeilik.",
+"translation": "Afrikaans is easy, but French is difficult.",
+"lexemeIds": [
+"af-lex-00013",
+"af-lex-00132",
+"af-lex-00139",
+"af-lex-00133"
+],
+"grammarIds": [
+"af-gram-conjunctions",
+"af-gram-adjectives"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "af-lex-00132",
+"surfaceForm": "maklik",
+"tokenIndex": 2
+},
+{
+"lexemeId": "af-lex-00133",
+"surfaceForm": "moeilik",
+"tokenIndex": 6
+}
+]
+},
+{
+"id": "af-sent-00088",
+"text": "Ek drink altyd tee, want dit is lekker.",
+"translation": "I always drink tea, because it is tasty.",
+"lexemeIds": [
+"af-lex-00006",
+"af-lex-00022",
+"af-lex-00134",
+"af-lex-00082",
+"af-lex-00142",
+"af-lex-00013",
+"af-lex-00130"
+],
+"grammarIds": [
+"af-gram-conjunctions"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "af-lex-00134",
+"surfaceForm": "altyd",
+"tokenIndex": 2
+},
+{
+"lexemeId": "af-lex-00082",
+"surfaceForm": "tee",
+"tokenIndex": 3
+}
+]
+},
+{
+"id": "af-sent-00089",
+"text": "Hy eet nooit vis of vleis nie.",
+"translation": "He never eats fish or meat.",
+"lexemeIds": [
+"af-lex-00008",
+"af-lex-00021",
+"af-lex-00135",
+"af-lex-00087",
+"af-lex-00140",
+"af-lex-00086",
+"af-lex-00046"
+],
+"grammarIds": [
+"af-gram-double-negative",
+"af-gram-conjunctions"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "af-lex-00135",
+"surfaceForm": "nooit",
+"tokenIndex": 2
+},
+{
+"lexemeId": "af-lex-00087",
+"surfaceForm": "vis",
+"tokenIndex": 3
+}
+]
+},
+{
+"id": "af-sent-00090",
+"text": "Miskien is die kat daar op die tafel.",
+"translation": "Maybe the cat is there on the table.",
+"lexemeIds": [
+"af-lex-00138",
+"af-lex-00013",
+"af-lex-00049",
+"af-lex-00035",
+"af-lex-00137",
+"af-lex-00147",
+"af-lex-00089"
+],
+"grammarIds": [
+"af-gram-word-order-v2",
+"af-gram-prepositions"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "af-lex-00138",
+"surfaceForm": "miskien",
+"tokenIndex": 0
+},
+{
+"lexemeId": "af-lex-00137",
+"surfaceForm": "daar",
+"tokenIndex": 4
+}
+]
+}
+]
+}

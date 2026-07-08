@@ -1,0 +1,5846 @@
+{
+"schemaVersion": 1,
+"lang": "fr",
+"band": "a1",
+"packVersion": "0.1.0",
+"license": "Demo pack: A1 seed only. Vocabulary hand-authored; example sentences from Tatoeba (CC BY 2.0 FR) or authored to band. The full multi-band packs are not distributed here.",
+"lexemes": [
+{
+"id": "fr-lex-00001",
+"lemma": "bonjour",
+"translations": [
+"hello",
+"good morning"
+],
+"pos": "interj",
+"cefr": "a1",
+"freqRank": 80,
+"ipa": "bɔ̃ʒuʁ",
+"pronunciationHint": "roughly: bohn-ZHOOR",
+"exampleSentenceIds": [
+"fr-sent-00001"
+],
+"grammarRefs": [],
+"tags": [
+"greetings"
+]
+},
+{
+"id": "fr-lex-00002",
+"lemma": "merci",
+"translations": [
+"thank you",
+"thanks"
+],
+"pos": "interj",
+"cefr": "a1",
+"freqRank": 75,
+"ipa": "mɛʁsi",
+"pronunciationHint": "roughly: mehr-SEE",
+"exampleSentenceIds": [
+"fr-sent-00002",
+"fr-sent-00040"
+],
+"grammarRefs": [],
+"tags": [
+"greetings",
+"politeness"
+]
+},
+{
+"id": "fr-lex-00003",
+"lemma": "oui",
+"translations": [
+"yes"
+],
+"pos": "adv",
+"cefr": "a1",
+"freqRank": 30,
+"ipa": "wi",
+"pronunciationHint": "roughly: wee",
+"exampleSentenceIds": [
+"fr-sent-00003"
+],
+"grammarRefs": [],
+"tags": [
+"basics"
+]
+},
+{
+"id": "fr-lex-00004",
+"lemma": "non",
+"translations": [
+"no"
+],
+"pos": "adv",
+"cefr": "a1",
+"freqRank": 32,
+"ipa": "nɔ̃",
+"pronunciationHint": "roughly: nohn (nasal)",
+"exampleSentenceIds": [
+"fr-sent-00004"
+],
+"grammarRefs": [],
+"tags": [
+"basics"
+]
+},
+{
+"id": "fr-lex-00005",
+"lemma": "au revoir",
+"translations": [
+"goodbye"
+],
+"pos": "phrase",
+"cefr": "a1",
+"freqRank": 210,
+"ipa": "o ʁəvwaʁ",
+"pronunciationHint": "roughly: oh ruh-VWAR",
+"exampleSentenceIds": [
+"fr-sent-00005",
+"fr-sent-00040"
+],
+"grammarRefs": [],
+"tags": [
+"greetings"
+]
+},
+{
+"id": "fr-lex-00006",
+"lemma": "s'il vous plaît",
+"translations": [
+"please"
+],
+"pos": "phrase",
+"cefr": "a1",
+"freqRank": 220,
+"ipa": "sil vu plɛ",
+"pronunciationHint": "roughly: seel voo PLEH",
+"exampleSentenceIds": [
+"fr-sent-00006"
+],
+"grammarRefs": [],
+"tags": [
+"politeness"
+]
+},
+{
+"id": "fr-lex-00007",
+"lemma": "je",
+"translations": [
+"I"
+],
+"altForms": [
+"j'"
+],
+"pos": "pron",
+"cefr": "a1",
+"freqRank": 7,
+"ipa": "ʒə",
+"exampleSentenceIds": [
+"fr-sent-00001",
+"fr-sent-00007"
+],
+"grammarRefs": [
+"fr-gram-subject-pronouns"
+],
+"tags": [
+"pronouns"
+]
+},
+{
+"id": "fr-lex-00008",
+"lemma": "tu",
+"translations": [
+"you (informal singular)"
+],
+"pos": "pron",
+"cefr": "a1",
+"freqRank": 16,
+"ipa": "ty",
+"exampleSentenceIds": [
+"fr-sent-00008",
+"fr-sent-00014"
+],
+"grammarRefs": [
+"fr-gram-subject-pronouns"
+],
+"tags": [
+"pronouns"
+]
+},
+{
+"id": "fr-lex-00009",
+"lemma": "il",
+"translations": [
+"he",
+"it"
+],
+"altForms": [
+"ils"
+],
+"pos": "pron",
+"cefr": "a1",
+"freqRank": 8,
+"ipa": "il",
+"exampleSentenceIds": [
+"fr-sent-00009",
+"fr-sent-00035"
+],
+"grammarRefs": [
+"fr-gram-subject-pronouns"
+],
+"tags": [
+"pronouns"
+]
+},
+{
+"id": "fr-lex-00010",
+"lemma": "elle",
+"translations": [
+"she",
+"it"
+],
+"altForms": [
+"elles"
+],
+"pos": "pron",
+"cefr": "a1",
+"freqRank": 14,
+"ipa": "ɛl",
+"exampleSentenceIds": [
+"fr-sent-00010",
+"fr-sent-00020"
+],
+"grammarRefs": [
+"fr-gram-subject-pronouns"
+],
+"tags": [
+"pronouns"
+]
+},
+{
+"id": "fr-lex-00011",
+"lemma": "nous",
+"translations": [
+"we",
+"us"
+],
+"pos": "pron",
+"cefr": "a1",
+"freqRank": 18,
+"ipa": "nu",
+"exampleSentenceIds": [
+"fr-sent-00011",
+"fr-sent-00017"
+],
+"grammarRefs": [
+"fr-gram-subject-pronouns"
+],
+"tags": [
+"pronouns"
+]
+},
+{
+"id": "fr-lex-00012",
+"lemma": "vous",
+"translations": [
+"you (formal or plural)"
+],
+"pos": "pron",
+"cefr": "a1",
+"freqRank": 15,
+"ipa": "vu",
+"exampleSentenceIds": [
+"fr-sent-00012",
+"fr-sent-00036"
+],
+"grammarRefs": [
+"fr-gram-subject-pronouns"
+],
+"tags": [
+"pronouns"
+]
+},
+{
+"id": "fr-lex-00013",
+"lemma": "être",
+"translations": [
+"to be"
+],
+"altForms": [
+"suis",
+"es",
+"est",
+"sommes",
+"êtes",
+"sont"
+],
+"pos": "verb",
+"cefr": "a1",
+"freqRank": 4,
+"ipa": "ɛtʁ",
+"exampleSentenceIds": [
+"fr-sent-00001",
+"fr-sent-00009"
+],
+"grammarRefs": [
+"fr-gram-etre-avoir"
+],
+"tags": [
+"core-verbs"
+]
+},
+{
+"id": "fr-lex-00014",
+"lemma": "avoir",
+"translations": [
+"to have"
+],
+"altForms": [
+"ai",
+"as",
+"a",
+"avons",
+"avez",
+"ont"
+],
+"pos": "verb",
+"cefr": "a1",
+"freqRank": 6,
+"ipa": "avwaʁ",
+"exampleSentenceIds": [
+"fr-sent-00013",
+"fr-sent-00029"
+],
+"grammarRefs": [
+"fr-gram-etre-avoir"
+],
+"tags": [
+"core-verbs"
+]
+},
+{
+"id": "fr-lex-00015",
+"lemma": "aller",
+"translations": [
+"to go"
+],
+"altForms": [
+"vais",
+"vas",
+"va",
+"allons",
+"allez",
+"vont"
+],
+"pos": "verb",
+"cefr": "a1",
+"freqRank": 20,
+"ipa": "ale",
+"exampleSentenceIds": [
+"fr-sent-00016",
+"fr-sent-00017"
+],
+"grammarRefs": [],
+"tags": [
+"core-verbs"
+]
+},
+{
+"id": "fr-lex-00016",
+"lemma": "faire",
+"translations": [
+"to do",
+"to make"
+],
+"altForms": [
+"fais",
+"fait",
+"faisons",
+"faites",
+"font"
+],
+"pos": "verb",
+"cefr": "a1",
+"freqRank": 22,
+"ipa": "fɛʁ",
+"exampleSentenceIds": [
+"fr-sent-00018",
+"fr-sent-00035"
+],
+"grammarRefs": [],
+"tags": [
+"core-verbs"
+]
+},
+{
+"id": "fr-lex-00017",
+"lemma": "vouloir",
+"translations": [
+"to want"
+],
+"altForms": [
+"veux",
+"veut",
+"voulons",
+"voulez",
+"veulent"
+],
+"pos": "verb",
+"cefr": "a1",
+"freqRank": 35,
+"ipa": "vulwaʁ",
+"exampleSentenceIds": [
+"fr-sent-00019",
+"fr-sent-00031"
+],
+"grammarRefs": [],
+"tags": [
+"core-verbs"
+]
+},
+{
+"id": "fr-lex-00018",
+"lemma": "pouvoir",
+"translations": [
+"to be able to",
+"can"
+],
+"altForms": [
+"peux",
+"peut",
+"pouvons",
+"pouvez",
+"peuvent"
+],
+"pos": "verb",
+"cefr": "a1",
+"freqRank": 40,
+"ipa": "puvwaʁ",
+"exampleSentenceIds": [
+"fr-sent-00020",
+"fr-sent-00037"
+],
+"grammarRefs": [],
+"tags": [
+"core-verbs"
+]
+},
+{
+"id": "fr-lex-00019",
+"lemma": "savoir",
+"translations": [
+"to know (a fact)",
+"to know how"
+],
+"altForms": [
+"sais",
+"sait",
+"savons",
+"savez",
+"savent"
+],
+"pos": "verb",
+"cefr": "a1",
+"freqRank": 38,
+"ipa": "savwaʁ",
+"exampleSentenceIds": [
+"fr-sent-00021"
+],
+"grammarRefs": [
+"fr-gram-negation"
+],
+"tags": [
+"core-verbs"
+]
+},
+{
+"id": "fr-lex-00020",
+"lemma": "parler",
+"translations": [
+"to speak",
+"to talk"
+],
+"altForms": [
+"parle",
+"parles",
+"parlons",
+"parlez",
+"parlent"
+],
+"pos": "verb",
+"cefr": "a1",
+"freqRank": 95,
+"ipa": "paʁle",
+"exampleSentenceIds": [
+"fr-sent-00007",
+"fr-sent-00008"
+],
+"grammarRefs": [
+"fr-gram-er-verbs"
+],
+"tags": [
+"communication"
+]
+},
+{
+"id": "fr-lex-00021",
+"lemma": "manger",
+"translations": [
+"to eat"
+],
+"altForms": [
+"mange",
+"manges",
+"mangeons",
+"mangez",
+"mangent"
+],
+"pos": "verb",
+"cefr": "a1",
+"freqRank": 130,
+"ipa": "mɑ̃ʒe",
+"exampleSentenceIds": [
+"fr-sent-00022",
+"fr-sent-00038"
+],
+"grammarRefs": [
+"fr-gram-er-verbs"
+],
+"tags": [
+"food"
+]
+},
+{
+"id": "fr-lex-00022",
+"lemma": "boire",
+"translations": [
+"to drink"
+],
+"altForms": [
+"bois",
+"boit",
+"buvons",
+"buvez",
+"boivent"
+],
+"pos": "verb",
+"cefr": "a1",
+"freqRank": 160,
+"ipa": "bwaʁ",
+"exampleSentenceIds": [
+"fr-sent-00023",
+"fr-sent-00030"
+],
+"grammarRefs": [],
+"tags": [
+"food"
+]
+},
+{
+"id": "fr-lex-00023",
+"lemma": "habiter",
+"translations": [
+"to live (somewhere)"
+],
+"altForms": [
+"habite",
+"habites",
+"habitons",
+"habitez",
+"habitent"
+],
+"pos": "verb",
+"cefr": "a1",
+"freqRank": 150,
+"ipa": "abite",
+"exampleSentenceIds": [
+"fr-sent-00024",
+"fr-sent-00032"
+],
+"grammarRefs": [
+"fr-gram-er-verbs"
+],
+"tags": [
+"daily-life"
+]
+},
+{
+"id": "fr-lex-00024",
+"lemma": "aimer",
+"translations": [
+"to like",
+"to love"
+],
+"altForms": [
+"aime",
+"aimes",
+"aimons",
+"aimez",
+"aiment"
+],
+"pos": "verb",
+"cefr": "a1",
+"freqRank": 100,
+"ipa": "eme",
+"exampleSentenceIds": [
+"fr-sent-00025"
+],
+"grammarRefs": [
+"fr-gram-er-verbs"
+],
+"tags": [
+"feelings"
+]
+},
+{
+"id": "fr-lex-00025",
+"lemma": "femme",
+"translations": [
+"woman",
+"wife"
+],
+"pos": "noun",
+"gender": "f",
+"cefr": "a1",
+"freqRank": 55,
+"ipa": "fam",
+"pronunciationHint": "roughly: fam",
+"exampleSentenceIds": [
+"fr-sent-00026"
+],
+"grammarRefs": [],
+"tags": [
+"people"
+]
+},
+{
+"id": "fr-lex-00026",
+"lemma": "homme",
+"translations": [
+"man"
+],
+"pos": "noun",
+"gender": "m",
+"cefr": "a1",
+"freqRank": 60,
+"ipa": "ɔm",
+"exampleSentenceIds": [
+"fr-sent-00027"
+],
+"grammarRefs": [],
+"tags": [
+"people"
+]
+},
+{
+"id": "fr-lex-00027",
+"lemma": "eau",
+"translations": [
+"water"
+],
+"pos": "noun",
+"gender": "f",
+"cefr": "a1",
+"freqRank": 120,
+"ipa": "o",
+"pronunciationHint": "roughly: oh",
+"exampleSentenceIds": [
+"fr-sent-00015",
+"fr-sent-00030"
+],
+"grammarRefs": [],
+"tags": [
+"food"
+]
+},
+{
+"id": "fr-lex-00028",
+"lemma": "pain",
+"translations": [
+"bread"
+],
+"pos": "noun",
+"gender": "m",
+"cefr": "a1",
+"freqRank": 170,
+"ipa": "pɛ̃",
+"pronunciationHint": "roughly: pan (nasal)",
+"exampleSentenceIds": [
+"fr-sent-00019",
+"fr-sent-00022"
+],
+"grammarRefs": [],
+"tags": [
+"food"
+]
+},
+{
+"id": "fr-lex-00029",
+"lemma": "maison",
+"translations": [
+"house",
+"home"
+],
+"pos": "noun",
+"gender": "f",
+"cefr": "a1",
+"freqRank": 90,
+"ipa": "mɛzɔ̃",
+"exampleSentenceIds": [
+"fr-sent-00016",
+"fr-sent-00027"
+],
+"grammarRefs": [],
+"tags": [
+"home"
+]
+},
+{
+"id": "fr-lex-00030",
+"lemma": "jour",
+"translations": [
+"day"
+],
+"pos": "noun",
+"gender": "m",
+"cefr": "a1",
+"freqRank": 58,
+"ipa": "ʒuʁ",
+"exampleSentenceIds": [
+"fr-sent-00028"
+],
+"grammarRefs": [],
+"tags": [
+"time"
+]
+},
+{
+"id": "fr-lex-00031",
+"lemma": "temps",
+"translations": [
+"time",
+"weather"
+],
+"pos": "noun",
+"gender": "m",
+"cefr": "a1",
+"freqRank": 45,
+"ipa": "tɑ̃",
+"exampleSentenceIds": [
+"fr-sent-00029"
+],
+"grammarRefs": [],
+"tags": [
+"time"
+]
+},
+{
+"id": "fr-lex-00032",
+"lemma": "ami",
+"translations": [
+"friend"
+],
+"altForms": [
+"amie",
+"amis"
+],
+"pos": "noun",
+"gender": "m",
+"cefr": "a1",
+"freqRank": 110,
+"ipa": "ami",
+"exampleSentenceIds": [
+"fr-sent-00026",
+"fr-sent-00032"
+],
+"grammarRefs": [],
+"tags": [
+"people"
+]
+},
+{
+"id": "fr-lex-00033",
+"lemma": "chat",
+"translations": [
+"cat"
+],
+"pos": "noun",
+"gender": "m",
+"cefr": "a1",
+"freqRank": 190,
+"ipa": "ʃa",
+"pronunciationHint": "roughly: shah",
+"exampleSentenceIds": [
+"fr-sent-00014",
+"fr-sent-00030"
+],
+"grammarRefs": [],
+"tags": [
+"animals"
+]
+},
+{
+"id": "fr-lex-00034",
+"lemma": "chien",
+"translations": [
+"dog"
+],
+"pos": "noun",
+"gender": "m",
+"cefr": "a1",
+"freqRank": 180,
+"ipa": "ʃjɛ̃",
+"pronunciationHint": "roughly: shyan (nasal)",
+"exampleSentenceIds": [
+"fr-sent-00013",
+"fr-sent-00038"
+],
+"grammarRefs": [],
+"tags": [
+"animals"
+]
+},
+{
+"id": "fr-lex-00035",
+"lemma": "ville",
+"translations": [
+"city",
+"town"
+],
+"pos": "noun",
+"gender": "f",
+"cefr": "a1",
+"freqRank": 140,
+"ipa": "vil",
+"exampleSentenceIds": [
+"fr-sent-00024"
+],
+"grammarRefs": [],
+"tags": [
+"places"
+]
+},
+{
+"id": "fr-lex-00036",
+"lemma": "langue",
+"translations": [
+"language",
+"tongue"
+],
+"pos": "noun",
+"gender": "f",
+"cefr": "a1",
+"freqRank": 200,
+"ipa": "lɑ̃ɡ",
+"exampleSentenceIds": [
+"fr-sent-00033",
+"fr-sent-00034"
+],
+"grammarRefs": [],
+"tags": [
+"learning"
+]
+},
+{
+"id": "fr-lex-00037",
+"lemma": "bon",
+"translations": [
+"good"
+],
+"altForms": [
+"bonne",
+"bons",
+"bonnes"
+],
+"pos": "adj",
+"cefr": "a1",
+"freqRank": 78,
+"ipa": "bɔ̃",
+"exampleSentenceIds": [
+"fr-sent-00028",
+"fr-sent-00039"
+],
+"grammarRefs": [],
+"tags": [
+"qualities"
+]
+},
+{
+"id": "fr-lex-00038",
+"lemma": "grand",
+"translations": [
+"big",
+"tall"
+],
+"altForms": [
+"grande",
+"grands",
+"grandes"
+],
+"pos": "adj",
+"cefr": "a1",
+"freqRank": 82,
+"ipa": "ɡʁɑ̃",
+"exampleSentenceIds": [
+"fr-sent-00009",
+"fr-sent-00024"
+],
+"grammarRefs": [],
+"tags": [
+"qualities"
+]
+},
+{
+"id": "fr-lex-00039",
+"lemma": "petit",
+"translations": [
+"small",
+"little"
+],
+"altForms": [
+"petite",
+"petits",
+"petites"
+],
+"pos": "adj",
+"cefr": "a1",
+"freqRank": 85,
+"ipa": "pəti",
+"exampleSentenceIds": [
+"fr-sent-00010",
+"fr-sent-00038"
+],
+"grammarRefs": [],
+"tags": [
+"qualities"
+]
+},
+{
+"id": "fr-lex-00040",
+"lemma": "bien",
+"translations": [
+"well",
+"good"
+],
+"pos": "adv",
+"cefr": "a1",
+"freqRank": 28,
+"ipa": "bjɛ̃",
+"exampleSentenceIds": [
+"fr-sent-00003",
+"fr-sent-00008"
+],
+"grammarRefs": [],
+"tags": [
+"basics"
+]
+},
+{
+"id": "fr-lex-00041",
+"lemma": "très",
+"translations": [
+"very"
+],
+"pos": "adv",
+"cefr": "a1",
+"freqRank": 48,
+"ipa": "tʁɛ",
+"exampleSentenceIds": [
+"fr-sent-00008",
+"fr-sent-00039"
+],
+"grammarRefs": [],
+"tags": [
+"basics"
+]
+},
+{
+"id": "fr-lex-00042",
+"lemma": "aussi",
+"translations": [
+"also",
+"too"
+],
+"pos": "adv",
+"cefr": "a1",
+"freqRank": 50,
+"ipa": "osi",
+"exampleSentenceIds": [
+"fr-sent-00037"
+],
+"grammarRefs": [],
+"tags": [
+"basics"
+]
+},
+{
+"id": "fr-lex-00043",
+"lemma": "beaucoup",
+"translations": [
+"a lot",
+"much",
+"many"
+],
+"pos": "adv",
+"cefr": "a1",
+"freqRank": 65,
+"ipa": "boku",
+"exampleSentenceIds": [
+"fr-sent-00002",
+"fr-sent-00015"
+],
+"grammarRefs": [],
+"tags": [
+"quantity"
+]
+},
+{
+"id": "fr-lex-00044",
+"lemma": "maintenant",
+"translations": [
+"now"
+],
+"pos": "adv",
+"cefr": "a1",
+"freqRank": 70,
+"ipa": "mɛ̃tnɑ̃",
+"exampleSentenceIds": [
+"fr-sent-00017",
+"fr-sent-00031"
+],
+"grammarRefs": [],
+"tags": [
+"time"
+]
+},
+{
+"id": "fr-lex-00045",
+"lemma": "à",
+"translations": [
+"to",
+"at",
+"in"
+],
+"pos": "prep",
+"cefr": "a1",
+"freqRank": 5,
+"ipa": "a",
+"exampleSentenceIds": [
+"fr-sent-00016",
+"fr-sent-00017"
+],
+"grammarRefs": [],
+"tags": [
+"function-words"
+]
+},
+{
+"id": "fr-lex-00046",
+"lemma": "de",
+"translations": [
+"of",
+"from"
+],
+"altForms": [
+"d'"
+],
+"pos": "prep",
+"cefr": "a1",
+"freqRank": 2,
+"ipa": "də",
+"exampleSentenceIds": [
+"fr-sent-00023",
+"fr-sent-00030"
+],
+"grammarRefs": [],
+"tags": [
+"function-words"
+]
+},
+{
+"id": "fr-lex-00047",
+"lemma": "dans",
+"translations": [
+"in",
+"inside"
+],
+"pos": "prep",
+"cefr": "a1",
+"freqRank": 12,
+"ipa": "dɑ̃",
+"exampleSentenceIds": [
+"fr-sent-00024",
+"fr-sent-00027"
+],
+"grammarRefs": [],
+"tags": [
+"function-words"
+]
+},
+{
+"id": "fr-lex-00048",
+"lemma": "avec",
+"translations": [
+"with"
+],
+"pos": "prep",
+"cefr": "a1",
+"freqRank": 24,
+"ipa": "avɛk",
+"exampleSentenceIds": [
+"fr-sent-00026",
+"fr-sent-00032"
+],
+"grammarRefs": [],
+"tags": [
+"function-words"
+]
+},
+{
+"id": "fr-lex-00049",
+"lemma": "le",
+"translations": [
+"the (masculine)"
+],
+"altForms": [
+"la",
+"les",
+"l'"
+],
+"pos": "det",
+"cefr": "a1",
+"freqRank": 1,
+"ipa": "lə",
+"exampleSentenceIds": [
+"fr-sent-00029",
+"fr-sent-00030"
+],
+"grammarRefs": [
+"fr-gram-articles"
+],
+"tags": [
+"function-words"
+]
+},
+{
+"id": "fr-lex-00050",
+"lemma": "un",
+"translations": [
+"a",
+"one"
+],
+"altForms": [
+"une",
+"des"
+],
+"pos": "det",
+"cefr": "a1",
+"freqRank": 3,
+"ipa": "œ̃",
+"exampleSentenceIds": [
+"fr-sent-00006",
+"fr-sent-00013"
+],
+"grammarRefs": [
+"fr-gram-articles"
+],
+"tags": [
+"function-words"
+]
+},
+{
+"id": "fr-lex-00051",
+"lemma": "et",
+"translations": [
+"and"
+],
+"pos": "conj",
+"cefr": "a1",
+"freqRank": 30,
+"ipa": "e",
+"exampleSentenceIds": [
+"fr-sent-00042",
+"fr-sent-00066"
+],
+"grammarRefs": [],
+"tags": [
+"function-words"
+]
+},
+{
+"id": "fr-lex-00052",
+"lemma": "ce",
+"translations": [
+"this",
+"that"
+],
+"altForms": [
+"cet",
+"cette",
+"ces"
+],
+"pos": "det",
+"cefr": "a1",
+"freqRank": 33,
+"ipa": "sə",
+"exampleSentenceIds": [
+"fr-sent-00047",
+"fr-sent-00050"
+],
+"grammarRefs": [],
+"tags": [
+"function-words"
+]
+},
+{
+"id": "fr-lex-00053",
+"lemma": "que",
+"translations": [
+"that",
+"what"
+],
+"altForms": [
+"qu'"
+],
+"pos": "conj",
+"cefr": "a1",
+"freqRank": 36,
+"ipa": "kə",
+"exampleSentenceIds": [
+"fr-sent-00048",
+"fr-sent-00077"
+],
+"grammarRefs": [],
+"tags": [
+"function-words"
+]
+},
+{
+"id": "fr-lex-00054",
+"lemma": "qui",
+"translations": [
+"who",
+"which"
+],
+"pos": "pron",
+"cefr": "a1",
+"freqRank": 40,
+"ipa": "ki",
+"exampleSentenceIds": [
+"fr-sent-00047"
+],
+"grammarRefs": [
+"fr-gram-questions"
+],
+"tags": [
+"question-words"
+]
+},
+{
+"id": "fr-lex-00055",
+"lemma": "mais",
+"translations": [
+"but"
+],
+"pos": "conj",
+"cefr": "a1",
+"freqRank": 44,
+"ipa": "mɛ",
+"pronunciationHint": "roughly: meh",
+"exampleSentenceIds": [
+"fr-sent-00049",
+"fr-sent-00078"
+],
+"grammarRefs": [],
+"tags": [
+"function-words"
+]
+},
+{
+"id": "fr-lex-00056",
+"lemma": "pour",
+"translations": [
+"for",
+"in order to"
+],
+"pos": "prep",
+"cefr": "a1",
+"freqRank": 48,
+"ipa": "puʁ",
+"exampleSentenceIds": [
+"fr-sent-00050"
+],
+"grammarRefs": [],
+"tags": [
+"function-words"
+]
+},
+{
+"id": "fr-lex-00057",
+"lemma": "si",
+"translations": [
+"if"
+],
+"pos": "conj",
+"cefr": "a1",
+"freqRank": 52,
+"ipa": "si",
+"exampleSentenceIds": [
+"fr-sent-00051"
+],
+"grammarRefs": [],
+"tags": [
+"function-words"
+]
+},
+{
+"id": "fr-lex-00058",
+"lemma": "sur",
+"translations": [
+"on",
+"on top of"
+],
+"pos": "prep",
+"cefr": "a1",
+"freqRank": 56,
+"ipa": "syʁ",
+"exampleSentenceIds": [
+"fr-sent-00052",
+"fr-sent-00057"
+],
+"grammarRefs": [
+"fr-gram-prepositions-places"
+],
+"tags": [
+"function-words"
+]
+},
+{
+"id": "fr-lex-00059",
+"lemma": "mon",
+"translations": [
+"my"
+],
+"altForms": [
+"ma",
+"mes"
+],
+"pos": "det",
+"cefr": "a1",
+"freqRank": 60,
+"ipa": "mɔ̃",
+"exampleSentenceIds": [
+"fr-sent-00042",
+"fr-sent-00043"
+],
+"grammarRefs": [
+"fr-gram-possessives"
+],
+"tags": [
+"possessives"
+]
+},
+{
+"id": "fr-lex-00060",
+"lemma": "ton",
+"translations": [
+"your (informal)"
+],
+"altForms": [
+"ta",
+"tes"
+],
+"pos": "det",
+"cefr": "a1",
+"freqRank": 64,
+"ipa": "tɔ̃",
+"exampleSentenceIds": [
+"fr-sent-00041",
+"fr-sent-00046"
+],
+"grammarRefs": [
+"fr-gram-possessives"
+],
+"tags": [
+"possessives"
+]
+},
+{
+"id": "fr-lex-00061",
+"lemma": "son",
+"translations": [
+"his",
+"her",
+"its"
+],
+"altForms": [
+"sa",
+"ses"
+],
+"pos": "det",
+"cefr": "a1",
+"freqRank": 68,
+"ipa": "sɔ̃",
+"exampleSentenceIds": [
+"fr-sent-00055",
+"fr-sent-00064"
+],
+"grammarRefs": [
+"fr-gram-possessives"
+],
+"tags": [
+"possessives"
+]
+},
+{
+"id": "fr-lex-00062",
+"lemma": "où",
+"translations": [
+"where"
+],
+"pos": "adv",
+"cefr": "a1",
+"freqRank": 72,
+"ipa": "u",
+"pronunciationHint": "roughly: oo",
+"exampleSentenceIds": [
+"fr-sent-00041"
+],
+"grammarRefs": [
+"fr-gram-questions"
+],
+"tags": [
+"question-words"
+]
+},
+{
+"id": "fr-lex-00063",
+"lemma": "quand",
+"translations": [
+"when"
+],
+"pos": "adv",
+"cefr": "a1",
+"freqRank": 76,
+"ipa": "kɑ̃",
+"pronunciationHint": "roughly: kahn (nasal)",
+"exampleSentenceIds": [
+"fr-sent-00045"
+],
+"grammarRefs": [
+"fr-gram-questions"
+],
+"tags": [
+"question-words"
+]
+},
+{
+"id": "fr-lex-00064",
+"lemma": "comment",
+"translations": [
+"how"
+],
+"pos": "adv",
+"cefr": "a1",
+"freqRank": 80,
+"ipa": "kɔmɑ̃",
+"pronunciationHint": "roughly: koh-MAHN",
+"exampleSentenceIds": [
+"fr-sent-00044"
+],
+"grammarRefs": [
+"fr-gram-questions"
+],
+"tags": [
+"question-words"
+]
+},
+{
+"id": "fr-lex-00065",
+"lemma": "pourquoi",
+"translations": [
+"why"
+],
+"pos": "adv",
+"cefr": "a1",
+"freqRank": 84,
+"ipa": "puʁkwa",
+"pronunciationHint": "roughly: poor-KWAH",
+"exampleSentenceIds": [
+"fr-sent-00046"
+],
+"grammarRefs": [
+"fr-gram-questions"
+],
+"tags": [
+"question-words"
+]
+},
+{
+"id": "fr-lex-00066",
+"lemma": "venir",
+"translations": [
+"to come"
+],
+"altForms": [
+"viens",
+"vient",
+"venons",
+"venez",
+"viennent",
+"venu"
+],
+"pos": "verb",
+"cefr": "a1",
+"freqRank": 88,
+"ipa": "vəniʁ",
+"exampleSentenceIds": [
+"fr-sent-00045",
+"fr-sent-00051"
+],
+"grammarRefs": [
+"fr-gram-ir-verbs"
+],
+"tags": [
+"core-verbs",
+"movement"
+]
+},
+{
+"id": "fr-lex-00067",
+"lemma": "voir",
+"translations": [
+"to see"
+],
+"altForms": [
+"vois",
+"voit",
+"voyons",
+"voyez",
+"voient",
+"vu"
+],
+"pos": "verb",
+"cefr": "a1",
+"freqRank": 92,
+"ipa": "vwaʁ",
+"exampleSentenceIds": [
+"fr-sent-00053"
+],
+"grammarRefs": [],
+"tags": [
+"core-verbs"
+]
+},
+{
+"id": "fr-lex-00068",
+"lemma": "prendre",
+"translations": [
+"to take",
+"to have (food)"
+],
+"altForms": [
+"prends",
+"prend",
+"prenons",
+"prenez",
+"prennent",
+"pris"
+],
+"pos": "verb",
+"cefr": "a1",
+"freqRank": 96,
+"ipa": "pʁɑ̃dʁ",
+"exampleSentenceIds": [
+"fr-sent-00054"
+],
+"grammarRefs": [],
+"tags": [
+"core-verbs"
+]
+},
+{
+"id": "fr-lex-00069",
+"lemma": "donner",
+"translations": [
+"to give"
+],
+"altForms": [
+"donne",
+"donnes",
+"donnons",
+"donnez",
+"donnent",
+"donné"
+],
+"pos": "verb",
+"cefr": "a1",
+"freqRank": 100,
+"ipa": "dɔne",
+"exampleSentenceIds": [
+"fr-sent-00055",
+"fr-sent-00065"
+],
+"grammarRefs": [
+"fr-gram-er-verbs"
+],
+"tags": [
+"core-verbs"
+]
+},
+{
+"id": "fr-lex-00070",
+"lemma": "dire",
+"translations": [
+"to say",
+"to tell"
+],
+"altForms": [
+"dis",
+"dit",
+"disons",
+"dites",
+"disent"
+],
+"pos": "verb",
+"cefr": "a1",
+"freqRank": 104,
+"ipa": "diʁ",
+"exampleSentenceIds": [
+"fr-sent-00056"
+],
+"grammarRefs": [],
+"tags": [
+"core-verbs",
+"communication"
+]
+},
+{
+"id": "fr-lex-00071",
+"lemma": "mettre",
+"translations": [
+"to put",
+"to put on"
+],
+"altForms": [
+"mets",
+"met",
+"mettons",
+"mettez",
+"mettent",
+"mis"
+],
+"pos": "verb",
+"cefr": "a1",
+"freqRank": 110,
+"ipa": "mɛtʁ",
+"exampleSentenceIds": [
+"fr-sent-00057"
+],
+"grammarRefs": [],
+"tags": [
+"core-verbs"
+]
+},
+{
+"id": "fr-lex-00072",
+"lemma": "deux",
+"translations": [
+"two"
+],
+"pos": "num",
+"cefr": "a1",
+"freqRank": 115,
+"ipa": "dø",
+"pronunciationHint": "roughly: duh",
+"exampleSentenceIds": [
+"fr-sent-00043"
+],
+"grammarRefs": [
+"fr-gram-numbers-time"
+],
+"tags": [
+"numbers"
+]
+},
+{
+"id": "fr-lex-00073",
+"lemma": "trois",
+"translations": [
+"three"
+],
+"pos": "num",
+"cefr": "a1",
+"freqRank": 120,
+"ipa": "tʁwa",
+"pronunciationHint": "roughly: trwah",
+"exampleSentenceIds": [
+"fr-sent-00053"
+],
+"grammarRefs": [
+"fr-gram-numbers-time"
+],
+"tags": [
+"numbers"
+]
+},
+{
+"id": "fr-lex-00074",
+"lemma": "quatre",
+"translations": [
+"four"
+],
+"pos": "num",
+"cefr": "a1",
+"freqRank": 126,
+"ipa": "katʁ",
+"exampleSentenceIds": [
+"fr-sent-00054"
+],
+"grammarRefs": [
+"fr-gram-numbers-time"
+],
+"tags": [
+"numbers"
+]
+},
+{
+"id": "fr-lex-00075",
+"lemma": "cinq",
+"translations": [
+"five"
+],
+"pos": "num",
+"cefr": "a1",
+"freqRank": 132,
+"ipa": "sɛ̃k",
+"pronunciationHint": "roughly: sank",
+"exampleSentenceIds": [
+"fr-sent-00056",
+"fr-sent-00079"
+],
+"grammarRefs": [
+"fr-gram-numbers-time"
+],
+"tags": [
+"numbers"
+]
+},
+{
+"id": "fr-lex-00076",
+"lemma": "dix",
+"translations": [
+"ten"
+],
+"pos": "num",
+"cefr": "a1",
+"freqRank": 140,
+"ipa": "dis",
+"pronunciationHint": "roughly: deess",
+"exampleSentenceIds": [
+"fr-sent-00058"
+],
+"grammarRefs": [
+"fr-gram-numbers-time"
+],
+"tags": [
+"numbers"
+]
+},
+{
+"id": "fr-lex-00077",
+"lemma": "table",
+"translations": [
+"table"
+],
+"pos": "noun",
+"gender": "f",
+"cefr": "a1",
+"freqRank": 150,
+"ipa": "tabl",
+"exampleSentenceIds": [
+"fr-sent-00052",
+"fr-sent-00057"
+],
+"grammarRefs": [],
+"tags": [
+"home"
+]
+},
+{
+"id": "fr-lex-00078",
+"lemma": "aujourd'hui",
+"translations": [
+"today"
+],
+"pos": "adv",
+"cefr": "a1",
+"freqRank": 158,
+"ipa": "oʒuʁdɥi",
+"pronunciationHint": "roughly: oh-zhoor-DWEE",
+"exampleSentenceIds": [
+"fr-sent-00044",
+"fr-sent-00085"
+],
+"grammarRefs": [],
+"tags": [
+"time"
+]
+},
+{
+"id": "fr-lex-00079",
+"lemma": "demain",
+"translations": [
+"tomorrow"
+],
+"pos": "adv",
+"cefr": "a1",
+"freqRank": 165,
+"ipa": "dəmɛ̃",
+"pronunciationHint": "roughly: duh-MAN (nasal)",
+"exampleSentenceIds": [
+"fr-sent-00051"
+],
+"grammarRefs": [],
+"tags": [
+"time"
+]
+},
+{
+"id": "fr-lex-00080",
+"lemma": "hier",
+"translations": [
+"yesterday"
+],
+"pos": "adv",
+"cefr": "a1",
+"freqRank": 172,
+"ipa": "jɛʁ",
+"pronunciationHint": "roughly: yehr",
+"exampleSentenceIds": [
+"fr-sent-00057"
+],
+"grammarRefs": [],
+"tags": [
+"time"
+]
+},
+{
+"id": "fr-lex-00081",
+"lemma": "matin",
+"translations": [
+"morning"
+],
+"pos": "noun",
+"gender": "m",
+"cefr": "a1",
+"freqRank": 180,
+"ipa": "matɛ̃",
+"exampleSentenceIds": [
+"fr-sent-00059",
+"fr-sent-00064"
+],
+"grammarRefs": [],
+"tags": [
+"time"
+]
+},
+{
+"id": "fr-lex-00082",
+"lemma": "soir",
+"translations": [
+"evening"
+],
+"pos": "noun",
+"gender": "m",
+"cefr": "a1",
+"freqRank": 188,
+"ipa": "swaʁ",
+"exampleSentenceIds": [
+"fr-sent-00060",
+"fr-sent-00073"
+],
+"grammarRefs": [],
+"tags": [
+"time"
+]
+},
+{
+"id": "fr-lex-00083",
+"lemma": "heure",
+"translations": [
+"hour",
+"o'clock"
+],
+"pos": "noun",
+"gender": "f",
+"cefr": "a1",
+"freqRank": 195,
+"ipa": "œʁ",
+"pronunciationHint": "roughly: err",
+"exampleSentenceIds": [
+"fr-sent-00054",
+"fr-sent-00079"
+],
+"grammarRefs": [
+"fr-gram-numbers-time"
+],
+"tags": [
+"time"
+]
+},
+{
+"id": "fr-lex-00084",
+"lemma": "semaine",
+"translations": [
+"week"
+],
+"pos": "noun",
+"gender": "f",
+"cefr": "a1",
+"freqRank": 205,
+"ipa": "səmɛn",
+"exampleSentenceIds": [
+"fr-sent-00061"
+],
+"grammarRefs": [],
+"tags": [
+"time"
+]
+},
+{
+"id": "fr-lex-00085",
+"lemma": "année",
+"translations": [
+"year"
+],
+"pos": "noun",
+"gender": "f",
+"cefr": "a1",
+"freqRank": 215,
+"ipa": "ane",
+"exampleSentenceIds": [
+"fr-sent-00062"
+],
+"grammarRefs": [],
+"tags": [
+"time"
+]
+},
+{
+"id": "fr-lex-00086",
+"lemma": "lundi",
+"translations": [
+"Monday"
+],
+"pos": "noun",
+"gender": "m",
+"cefr": "a1",
+"freqRank": 225,
+"ipa": "lœ̃di",
+"exampleSentenceIds": [
+"fr-sent-00059"
+],
+"grammarRefs": [
+"fr-gram-numbers-time"
+],
+"tags": [
+"time",
+"days"
+]
+},
+{
+"id": "fr-lex-00087",
+"lemma": "mère",
+"translations": [
+"mother"
+],
+"pos": "noun",
+"gender": "f",
+"cefr": "a1",
+"freqRank": 235,
+"ipa": "mɛʁ",
+"exampleSentenceIds": [
+"fr-sent-00041"
+],
+"grammarRefs": [],
+"tags": [
+"family"
+]
+},
+{
+"id": "fr-lex-00088",
+"lemma": "père",
+"translations": [
+"father"
+],
+"pos": "noun",
+"gender": "m",
+"cefr": "a1",
+"freqRank": 245,
+"ipa": "pɛʁ",
+"exampleSentenceIds": [
+"fr-sent-00042"
+],
+"grammarRefs": [],
+"tags": [
+"family"
+]
+},
+{
+"id": "fr-lex-00089",
+"lemma": "frère",
+"translations": [
+"brother"
+],
+"pos": "noun",
+"gender": "m",
+"cefr": "a1",
+"freqRank": 255,
+"ipa": "fʁɛʁ",
+"exampleSentenceIds": [
+"fr-sent-00042"
+],
+"grammarRefs": [],
+"tags": [
+"family"
+]
+},
+{
+"id": "fr-lex-00090",
+"lemma": "sœur",
+"translations": [
+"sister"
+],
+"pos": "noun",
+"gender": "f",
+"cefr": "a1",
+"freqRank": 265,
+"ipa": "sœʁ",
+"pronunciationHint": "roughly: sur",
+"exampleSentenceIds": [
+"fr-sent-00043"
+],
+"grammarRefs": [],
+"tags": [
+"family"
+]
+},
+{
+"id": "fr-lex-00091",
+"lemma": "enfant",
+"translations": [
+"child"
+],
+"pos": "noun",
+"gender": "m",
+"cefr": "a1",
+"freqRank": 275,
+"ipa": "ɑ̃fɑ̃",
+"pronunciationHint": "roughly: ahn-FAHN (nasal)",
+"exampleSentenceIds": [
+"fr-sent-00043",
+"fr-sent-00056"
+],
+"grammarRefs": [],
+"tags": [
+"family",
+"people"
+]
+},
+{
+"id": "fr-lex-00092",
+"lemma": "fille",
+"translations": [
+"girl",
+"daughter"
+],
+"pos": "noun",
+"gender": "f",
+"cefr": "a1",
+"freqRank": 285,
+"ipa": "fij",
+"pronunciationHint": "roughly: feey",
+"exampleSentenceIds": [
+"fr-sent-00061",
+"fr-sent-00069"
+],
+"grammarRefs": [],
+"tags": [
+"family",
+"people"
+]
+},
+{
+"id": "fr-lex-00093",
+"lemma": "fils",
+"translations": [
+"son"
+],
+"pos": "noun",
+"gender": "m",
+"cefr": "a1",
+"freqRank": 295,
+"ipa": "fis",
+"pronunciationHint": "roughly: feess (the l is silent)",
+"exampleSentenceIds": [
+"fr-sent-00050"
+],
+"grammarRefs": [],
+"tags": [
+"family"
+]
+},
+{
+"id": "fr-lex-00094",
+"lemma": "famille",
+"translations": [
+"family"
+],
+"pos": "noun",
+"gender": "f",
+"cefr": "a1",
+"freqRank": 305,
+"ipa": "famij",
+"pronunciationHint": "roughly: fah-MEE-y",
+"exampleSentenceIds": [
+"fr-sent-00048"
+],
+"grammarRefs": [],
+"tags": [
+"family"
+]
+},
+{
+"id": "fr-lex-00095",
+"lemma": "café",
+"translations": [
+"coffee",
+"café"
+],
+"pos": "noun",
+"gender": "m",
+"cefr": "a1",
+"freqRank": 315,
+"ipa": "kafe",
+"exampleSentenceIds": [
+"fr-sent-00046",
+"fr-sent-00054"
+],
+"grammarRefs": [],
+"tags": [
+"food",
+"drinks"
+]
+},
+{
+"id": "fr-lex-00096",
+"lemma": "thé",
+"translations": [
+"tea"
+],
+"pos": "noun",
+"gender": "m",
+"cefr": "a1",
+"freqRank": 325,
+"ipa": "te",
+"exampleSentenceIds": [
+"fr-sent-00049",
+"fr-sent-00063"
+],
+"grammarRefs": [],
+"tags": [
+"food",
+"drinks"
+]
+},
+{
+"id": "fr-lex-00097",
+"lemma": "lait",
+"translations": [
+"milk"
+],
+"pos": "noun",
+"gender": "m",
+"cefr": "a1",
+"freqRank": 335,
+"ipa": "lɛ",
+"pronunciationHint": "roughly: leh",
+"exampleSentenceIds": [
+"fr-sent-00049",
+"fr-sent-00055"
+],
+"grammarRefs": [],
+"tags": [
+"food",
+"drinks"
+]
+},
+{
+"id": "fr-lex-00098",
+"lemma": "fromage",
+"translations": [
+"cheese"
+],
+"pos": "noun",
+"gender": "m",
+"cefr": "a1",
+"freqRank": 345,
+"ipa": "fʁɔmaʒ",
+"exampleSentenceIds": [
+"fr-sent-00050",
+"fr-sent-00070"
+],
+"grammarRefs": [],
+"tags": [
+"food"
+]
+},
+{
+"id": "fr-lex-00099",
+"lemma": "fruit",
+"translations": [
+"fruit"
+],
+"pos": "noun",
+"gender": "m",
+"cefr": "a1",
+"freqRank": 355,
+"ipa": "fʁɥi",
+"pronunciationHint": "roughly: frwee",
+"exampleSentenceIds": [
+"fr-sent-00058",
+"fr-sent-00065"
+],
+"grammarRefs": [],
+"tags": [
+"food"
+]
+},
+{
+"id": "fr-lex-00100",
+"lemma": "légume",
+"translations": [
+"vegetable"
+],
+"pos": "noun",
+"gender": "m",
+"cefr": "a1",
+"freqRank": 365,
+"ipa": "leɡym",
+"exampleSentenceIds": [
+"fr-sent-00060"
+],
+"grammarRefs": [],
+"tags": [
+"food"
+]
+},
+{
+"id": "fr-lex-00101",
+"lemma": "viande",
+"translations": [
+"meat"
+],
+"pos": "noun",
+"gender": "f",
+"cefr": "a1",
+"freqRank": 375,
+"ipa": "vjɑ̃d",
+"exampleSentenceIds": [
+"fr-sent-00066"
+],
+"grammarRefs": [],
+"tags": [
+"food"
+]
+},
+{
+"id": "fr-lex-00102",
+"lemma": "poisson",
+"translations": [
+"fish"
+],
+"pos": "noun",
+"gender": "m",
+"cefr": "a1",
+"freqRank": 385,
+"ipa": "pwasɔ̃",
+"exampleSentenceIds": [
+"fr-sent-00066"
+],
+"grammarRefs": [],
+"tags": [
+"food",
+"animals"
+]
+},
+{
+"id": "fr-lex-00103",
+"lemma": "cent",
+"translations": [
+"hundred"
+],
+"pos": "num",
+"cefr": "a1",
+"freqRank": 395,
+"ipa": "sɑ̃",
+"pronunciationHint": "roughly: sahn (nasal)",
+"exampleSentenceIds": [
+"fr-sent-00068"
+],
+"grammarRefs": [
+"fr-gram-numbers-time"
+],
+"tags": [
+"numbers"
+]
+},
+{
+"id": "fr-lex-00104",
+"lemma": "restaurant",
+"translations": [
+"restaurant"
+],
+"pos": "noun",
+"gender": "m",
+"cefr": "a1",
+"freqRank": 405,
+"ipa": "ʁɛstoʁɑ̃",
+"exampleSentenceIds": [
+"fr-sent-00067",
+"fr-sent-00082"
+],
+"grammarRefs": [],
+"tags": [
+"places",
+"food"
+]
+},
+{
+"id": "fr-lex-00105",
+"lemma": "rue",
+"translations": [
+"street"
+],
+"pos": "noun",
+"gender": "f",
+"cefr": "a1",
+"freqRank": 415,
+"ipa": "ʁy",
+"exampleSentenceIds": [
+"fr-sent-00067",
+"fr-sent-00081"
+],
+"grammarRefs": [],
+"tags": [
+"places"
+]
+},
+{
+"id": "fr-lex-00106",
+"lemma": "école",
+"translations": [
+"school"
+],
+"pos": "noun",
+"gender": "f",
+"cefr": "a1",
+"freqRank": 425,
+"ipa": "ekɔl",
+"exampleSentenceIds": [
+"fr-sent-00069"
+],
+"grammarRefs": [],
+"tags": [
+"places",
+"learning"
+]
+},
+{
+"id": "fr-lex-00107",
+"lemma": "magasin",
+"translations": [
+"shop",
+"store"
+],
+"pos": "noun",
+"gender": "m",
+"cefr": "a1",
+"freqRank": 435,
+"ipa": "maɡazɛ̃",
+"exampleSentenceIds": [
+"fr-sent-00070",
+"fr-sent-00076"
+],
+"grammarRefs": [],
+"tags": [
+"places",
+"shopping"
+]
+},
+{
+"id": "fr-lex-00108",
+"lemma": "gare",
+"translations": [
+"train station"
+],
+"pos": "noun",
+"gender": "f",
+"cefr": "a1",
+"freqRank": 445,
+"ipa": "ɡaʁ",
+"exampleSentenceIds": [
+"fr-sent-00068"
+],
+"grammarRefs": [],
+"tags": [
+"places",
+"travel"
+]
+},
+{
+"id": "fr-lex-00109",
+"lemma": "pays",
+"translations": [
+"country"
+],
+"pos": "noun",
+"gender": "m",
+"cefr": "a1",
+"freqRank": 455,
+"ipa": "pei",
+"pronunciationHint": "roughly: pay-EE",
+"exampleSentenceIds": [
+"fr-sent-00071"
+],
+"grammarRefs": [],
+"tags": [
+"places"
+]
+},
+{
+"id": "fr-lex-00110",
+"lemma": "France",
+"translations": [
+"France"
+],
+"pos": "noun",
+"gender": "f",
+"cefr": "a1",
+"freqRank": 465,
+"ipa": "fʁɑ̃s",
+"exampleSentenceIds": [
+"fr-sent-00071"
+],
+"grammarRefs": [],
+"tags": [
+"places",
+"countries"
+]
+},
+{
+"id": "fr-lex-00111",
+"lemma": "travailler",
+"translations": [
+"to work"
+],
+"altForms": [
+"travaille",
+"travailles",
+"travaillons",
+"travaillez",
+"travaillent",
+"travaillé"
+],
+"pos": "verb",
+"cefr": "a1",
+"freqRank": 475,
+"ipa": "tʁavaje",
+"pronunciationHint": "roughly: trah-vah-YAY",
+"exampleSentenceIds": [
+"fr-sent-00069"
+],
+"grammarRefs": [
+"fr-gram-er-verbs"
+],
+"tags": [
+"daily-verbs",
+"work"
+]
+},
+{
+"id": "fr-lex-00112",
+"lemma": "écouter",
+"translations": [
+"to listen",
+"to listen to"
+],
+"altForms": [
+"écoute",
+"écoutes",
+"écoutons",
+"écoutez",
+"écoutent",
+"écouté"
+],
+"pos": "verb",
+"cefr": "a1",
+"freqRank": 485,
+"ipa": "ekute",
+"exampleSentenceIds": [
+"fr-sent-00072"
+],
+"grammarRefs": [
+"fr-gram-er-verbs"
+],
+"tags": [
+"daily-verbs"
+]
+},
+{
+"id": "fr-lex-00113",
+"lemma": "regarder",
+"translations": [
+"to watch",
+"to look at"
+],
+"altForms": [
+"regarde",
+"regardes",
+"regardons",
+"regardez",
+"regardent",
+"regardé"
+],
+"pos": "verb",
+"cefr": "a1",
+"freqRank": 495,
+"ipa": "ʁəɡaʁde",
+"exampleSentenceIds": [
+"fr-sent-00072"
+],
+"grammarRefs": [
+"fr-gram-er-verbs"
+],
+"tags": [
+"daily-verbs"
+]
+},
+{
+"id": "fr-lex-00114",
+"lemma": "lire",
+"translations": [
+"to read"
+],
+"altForms": [
+"lis",
+"lit",
+"lisons",
+"lisez",
+"lisent",
+"lu"
+],
+"pos": "verb",
+"cefr": "a1",
+"freqRank": 505,
+"ipa": "liʁ",
+"exampleSentenceIds": [
+"fr-sent-00073"
+],
+"grammarRefs": [],
+"tags": [
+"daily-verbs",
+"learning"
+]
+},
+{
+"id": "fr-lex-00115",
+"lemma": "écrire",
+"translations": [
+"to write"
+],
+"altForms": [
+"écris",
+"écrit",
+"écrivons",
+"écrivez",
+"écrivent"
+],
+"pos": "verb",
+"cefr": "a1",
+"freqRank": 515,
+"ipa": "ekʁiʁ",
+"exampleSentenceIds": [
+"fr-sent-00073"
+],
+"grammarRefs": [],
+"tags": [
+"daily-verbs",
+"learning"
+]
+},
+{
+"id": "fr-lex-00116",
+"lemma": "dormir",
+"translations": [
+"to sleep"
+],
+"altForms": [
+"dors",
+"dort",
+"dormons",
+"dormez",
+"dorment",
+"dormi"
+],
+"pos": "verb",
+"cefr": "a1",
+"freqRank": 525,
+"ipa": "dɔʁmiʁ",
+"exampleSentenceIds": [
+"fr-sent-00074"
+],
+"grammarRefs": [],
+"tags": [
+"daily-verbs"
+]
+},
+{
+"id": "fr-lex-00117",
+"lemma": "acheter",
+"translations": [
+"to buy"
+],
+"altForms": [
+"achète",
+"achètes",
+"achetons",
+"achetez",
+"achètent",
+"acheté"
+],
+"pos": "verb",
+"cefr": "a1",
+"freqRank": 535,
+"ipa": "aʃte",
+"exampleSentenceIds": [
+"fr-sent-00070"
+],
+"grammarRefs": [
+"fr-gram-er-verbs"
+],
+"tags": [
+"daily-verbs",
+"shopping"
+]
+},
+{
+"id": "fr-lex-00118",
+"lemma": "payer",
+"translations": [
+"to pay"
+],
+"altForms": [
+"paie",
+"paies",
+"payons",
+"payez",
+"paient",
+"payé"
+],
+"pos": "verb",
+"cefr": "a1",
+"freqRank": 545,
+"ipa": "peje",
+"exampleSentenceIds": [
+"fr-sent-00075"
+],
+"grammarRefs": [
+"fr-gram-er-verbs"
+],
+"tags": [
+"daily-verbs",
+"shopping"
+]
+},
+{
+"id": "fr-lex-00119",
+"lemma": "ouvrir",
+"translations": [
+"to open"
+],
+"altForms": [
+"ouvre",
+"ouvres",
+"ouvrons",
+"ouvrez",
+"ouvrent",
+"ouvert"
+],
+"pos": "verb",
+"cefr": "a1",
+"freqRank": 555,
+"ipa": "uvʁiʁ",
+"exampleSentenceIds": [
+"fr-sent-00076"
+],
+"grammarRefs": [],
+"tags": [
+"daily-verbs"
+]
+},
+{
+"id": "fr-lex-00120",
+"lemma": "fermer",
+"translations": [
+"to close"
+],
+"altForms": [
+"ferme",
+"fermes",
+"fermons",
+"fermez",
+"ferment",
+"fermé"
+],
+"pos": "verb",
+"cefr": "a1",
+"freqRank": 565,
+"ipa": "fɛʁme",
+"exampleSentenceIds": [
+"fr-sent-00076"
+],
+"grammarRefs": [
+"fr-gram-er-verbs"
+],
+"tags": [
+"daily-verbs"
+]
+},
+{
+"id": "fr-lex-00121",
+"lemma": "penser",
+"translations": [
+"to think"
+],
+"altForms": [
+"pense",
+"penses",
+"pensons",
+"pensez",
+"pensent",
+"pensé"
+],
+"pos": "verb",
+"cefr": "a1",
+"freqRank": 575,
+"ipa": "pɑ̃se",
+"exampleSentenceIds": [
+"fr-sent-00077"
+],
+"grammarRefs": [
+"fr-gram-er-verbs"
+],
+"tags": [
+"daily-verbs"
+]
+},
+{
+"id": "fr-lex-00122",
+"lemma": "trouver",
+"translations": [
+"to find"
+],
+"altForms": [
+"trouve",
+"trouves",
+"trouvons",
+"trouvez",
+"trouvent",
+"trouvé"
+],
+"pos": "verb",
+"cefr": "a1",
+"freqRank": 585,
+"ipa": "tʁuve",
+"exampleSentenceIds": [
+"fr-sent-00078"
+],
+"grammarRefs": [
+"fr-gram-er-verbs"
+],
+"tags": [
+"daily-verbs"
+]
+},
+{
+"id": "fr-lex-00123",
+"lemma": "chercher",
+"translations": [
+"to look for",
+"to search"
+],
+"altForms": [
+"cherche",
+"cherches",
+"cherchons",
+"cherchez",
+"cherchent",
+"cherché"
+],
+"pos": "verb",
+"cefr": "a1",
+"freqRank": 595,
+"ipa": "ʃɛʁʃe",
+"exampleSentenceIds": [
+"fr-sent-00078"
+],
+"grammarRefs": [
+"fr-gram-er-verbs"
+],
+"tags": [
+"daily-verbs"
+]
+},
+{
+"id": "fr-lex-00124",
+"lemma": "attendre",
+"translations": [
+"to wait",
+"to wait for"
+],
+"altForms": [
+"attends",
+"attend",
+"attendons",
+"attendez",
+"attendent",
+"attendu"
+],
+"pos": "verb",
+"cefr": "a1",
+"freqRank": 605,
+"ipa": "atɑ̃dʁ",
+"exampleSentenceIds": [
+"fr-sent-00068"
+],
+"grammarRefs": [],
+"tags": [
+"daily-verbs"
+]
+},
+{
+"id": "fr-lex-00125",
+"lemma": "arriver",
+"translations": [
+"to arrive"
+],
+"altForms": [
+"arrive",
+"arrives",
+"arrivons",
+"arrivez",
+"arrivent",
+"arrivé"
+],
+"pos": "verb",
+"cefr": "a1",
+"freqRank": 615,
+"ipa": "aʁive",
+"exampleSentenceIds": [
+"fr-sent-00079"
+],
+"grammarRefs": [
+"fr-gram-er-verbs"
+],
+"tags": [
+"daily-verbs",
+"movement"
+]
+},
+{
+"id": "fr-lex-00126",
+"lemma": "partir",
+"translations": [
+"to leave",
+"to depart"
+],
+"altForms": [
+"pars",
+"part",
+"partons",
+"partez",
+"partent",
+"parti"
+],
+"pos": "verb",
+"cefr": "a1",
+"freqRank": 625,
+"ipa": "paʁtiʁ",
+"exampleSentenceIds": [
+"fr-sent-00075"
+],
+"grammarRefs": [
+"fr-gram-ir-verbs"
+],
+"tags": [
+"daily-verbs",
+"movement"
+]
+},
+{
+"id": "fr-lex-00127",
+"lemma": "rester",
+"translations": [
+"to stay",
+"to remain"
+],
+"altForms": [
+"reste",
+"restes",
+"restons",
+"restez",
+"restent",
+"resté"
+],
+"pos": "verb",
+"cefr": "a1",
+"freqRank": 635,
+"ipa": "ʁɛste",
+"exampleSentenceIds": [
+"fr-sent-00080"
+],
+"grammarRefs": [
+"fr-gram-er-verbs"
+],
+"tags": [
+"daily-verbs"
+]
+},
+{
+"id": "fr-lex-00128",
+"lemma": "jouer",
+"translations": [
+"to play"
+],
+"altForms": [
+"joue",
+"joues",
+"jouons",
+"jouez",
+"jouent",
+"joué"
+],
+"pos": "verb",
+"cefr": "a1",
+"freqRank": 645,
+"ipa": "ʒwe",
+"exampleSentenceIds": [
+"fr-sent-00081"
+],
+"grammarRefs": [
+"fr-gram-er-verbs"
+],
+"tags": [
+"daily-verbs",
+"leisure"
+]
+},
+{
+"id": "fr-lex-00129",
+"lemma": "finir",
+"translations": [
+"to finish"
+],
+"altForms": [
+"finis",
+"finit",
+"finissons",
+"finissez",
+"finissent",
+"fini"
+],
+"pos": "verb",
+"cefr": "a1",
+"freqRank": 655,
+"ipa": "finiʁ",
+"exampleSentenceIds": [
+"fr-sent-00082"
+],
+"grammarRefs": [
+"fr-gram-ir-verbs"
+],
+"tags": [
+"daily-verbs"
+]
+},
+{
+"id": "fr-lex-00130",
+"lemma": "choisir",
+"translations": [
+"to choose"
+],
+"altForms": [
+"choisis",
+"choisit",
+"choisissons",
+"choisissez",
+"choisissent",
+"choisi"
+],
+"pos": "verb",
+"cefr": "a1",
+"freqRank": 665,
+"ipa": "ʃwaziʁ",
+"exampleSentenceIds": [
+"fr-sent-00082"
+],
+"grammarRefs": [
+"fr-gram-ir-verbs"
+],
+"tags": [
+"daily-verbs"
+]
+},
+{
+"id": "fr-lex-00131",
+"lemma": "se lever",
+"translations": [
+"to get up"
+],
+"altForms": [
+"me lève",
+"te lèves",
+"se lève",
+"nous levons",
+"vous levez",
+"se lèvent",
+"levé"
+],
+"pos": "verb",
+"cefr": "a1",
+"freqRank": 675,
+"ipa": "sə ləve",
+"pronunciationHint": "roughly: suh luh-VAY",
+"exampleSentenceIds": [
+"fr-sent-00083"
+],
+"grammarRefs": [
+"fr-gram-reflexive-verbs"
+],
+"tags": [
+"daily-verbs",
+"routine"
+]
+},
+{
+"id": "fr-lex-00132",
+"lemma": "pluie",
+"translations": [
+"rain"
+],
+"pos": "noun",
+"gender": "f",
+"cefr": "a1",
+"freqRank": 685,
+"ipa": "plɥi",
+"pronunciationHint": "roughly: plwee",
+"exampleSentenceIds": [
+"fr-sent-00084"
+],
+"grammarRefs": [],
+"tags": [
+"weather"
+]
+},
+{
+"id": "fr-lex-00133",
+"lemma": "soleil",
+"translations": [
+"sun"
+],
+"pos": "noun",
+"gender": "m",
+"cefr": "a1",
+"freqRank": 695,
+"ipa": "sɔlɛj",
+"pronunciationHint": "roughly: soh-LAY",
+"exampleSentenceIds": [
+"fr-sent-00085"
+],
+"grammarRefs": [],
+"tags": [
+"weather"
+]
+},
+{
+"id": "fr-lex-00134",
+"lemma": "froid",
+"translations": [
+"cold"
+],
+"altForms": [
+"froide",
+"froids",
+"froides"
+],
+"pos": "adj",
+"cefr": "a1",
+"freqRank": 705,
+"ipa": "fʁwa",
+"pronunciationHint": "roughly: frwah",
+"exampleSentenceIds": [
+"fr-sent-00084"
+],
+"grammarRefs": [
+"fr-gram-adjective-agreement"
+],
+"tags": [
+"weather",
+"qualities"
+]
+},
+{
+"id": "fr-lex-00135",
+"lemma": "chaud",
+"translations": [
+"hot",
+"warm"
+],
+"altForms": [
+"chaude",
+"chauds",
+"chaudes"
+],
+"pos": "adj",
+"cefr": "a1",
+"freqRank": 715,
+"ipa": "ʃo",
+"pronunciationHint": "roughly: show",
+"exampleSentenceIds": [
+"fr-sent-00085"
+],
+"grammarRefs": [
+"fr-gram-adjective-agreement"
+],
+"tags": [
+"weather",
+"qualities"
+]
+},
+{
+"id": "fr-lex-00136",
+"lemma": "nouveau",
+"translations": [
+"new"
+],
+"altForms": [
+"nouvelle",
+"nouveaux",
+"nouvelles",
+"nouvel"
+],
+"pos": "adj",
+"cefr": "a1",
+"freqRank": 725,
+"ipa": "nuvo",
+"exampleSentenceIds": [
+"fr-sent-00086"
+],
+"grammarRefs": [
+"fr-gram-adjective-agreement"
+],
+"tags": [
+"qualities"
+]
+},
+{
+"id": "fr-lex-00137",
+"lemma": "vieux",
+"translations": [
+"old"
+],
+"altForms": [
+"vieille",
+"vieilles",
+"vieil"
+],
+"pos": "adj",
+"cefr": "a1",
+"freqRank": 735,
+"ipa": "vjø",
+"pronunciationHint": "roughly: vyuh",
+"exampleSentenceIds": [
+"fr-sent-00074"
+],
+"grammarRefs": [
+"fr-gram-adjective-agreement"
+],
+"tags": [
+"qualities"
+]
+},
+{
+"id": "fr-lex-00138",
+"lemma": "jeune",
+"translations": [
+"young"
+],
+"altForms": [
+"jeunes"
+],
+"pos": "adj",
+"cefr": "a1",
+"freqRank": 745,
+"ipa": "ʒœn",
+"exampleSentenceIds": [
+"fr-sent-00086"
+],
+"grammarRefs": [
+"fr-gram-adjective-agreement"
+],
+"tags": [
+"qualities"
+]
+},
+{
+"id": "fr-lex-00139",
+"lemma": "beau",
+"translations": [
+"beautiful",
+"handsome"
+],
+"altForms": [
+"belle",
+"beaux",
+"belles",
+"bel"
+],
+"pos": "adj",
+"cefr": "a1",
+"freqRank": 755,
+"ipa": "bo",
+"exampleSentenceIds": [
+"fr-sent-00071"
+],
+"grammarRefs": [
+"fr-gram-adjective-agreement"
+],
+"tags": [
+"qualities"
+]
+},
+{
+"id": "fr-lex-00140",
+"lemma": "mauvais",
+"translations": [
+"bad"
+],
+"altForms": [
+"mauvaise",
+"mauvaises"
+],
+"pos": "adj",
+"cefr": "a1",
+"freqRank": 765,
+"ipa": "mɔvɛ",
+"exampleSentenceIds": [
+"fr-sent-00087"
+],
+"grammarRefs": [
+"fr-gram-adjective-agreement"
+],
+"tags": [
+"qualities"
+]
+},
+{
+"id": "fr-lex-00141",
+"lemma": "facile",
+"translations": [
+"easy"
+],
+"altForms": [
+"faciles"
+],
+"pos": "adj",
+"cefr": "a1",
+"freqRank": 775,
+"ipa": "fasil",
+"exampleSentenceIds": [
+"fr-sent-00077"
+],
+"grammarRefs": [
+"fr-gram-adjective-agreement"
+],
+"tags": [
+"qualities"
+]
+},
+{
+"id": "fr-lex-00142",
+"lemma": "difficile",
+"translations": [
+"difficult",
+"hard"
+],
+"altForms": [
+"difficiles"
+],
+"pos": "adj",
+"cefr": "a1",
+"freqRank": 785,
+"ipa": "difisil",
+"exampleSentenceIds": [
+"fr-sent-00088"
+],
+"grammarRefs": [
+"fr-gram-adjective-agreement"
+],
+"tags": [
+"qualities"
+]
+},
+{
+"id": "fr-lex-00143",
+"lemma": "content",
+"translations": [
+"happy",
+"glad"
+],
+"altForms": [
+"contente",
+"contents",
+"contentes"
+],
+"pos": "adj",
+"cefr": "a1",
+"freqRank": 795,
+"ipa": "kɔ̃tɑ̃",
+"pronunciationHint": "roughly: kohn-TAHN (nasal)",
+"exampleSentenceIds": [
+"fr-sent-00087"
+],
+"grammarRefs": [
+"fr-gram-adjective-agreement"
+],
+"tags": [
+"qualities",
+"feelings"
+]
+},
+{
+"id": "fr-lex-00144",
+"lemma": "toujours",
+"translations": [
+"always"
+],
+"pos": "adv",
+"cefr": "a1",
+"freqRank": 805,
+"ipa": "tuʒuʁ",
+"pronunciationHint": "roughly: too-ZHOOR",
+"exampleSentenceIds": [
+"fr-sent-00079"
+],
+"grammarRefs": [],
+"tags": [
+"frequency"
+]
+},
+{
+"id": "fr-lex-00145",
+"lemma": "souvent",
+"translations": [
+"often"
+],
+"pos": "adv",
+"cefr": "a1",
+"freqRank": 815,
+"ipa": "suvɑ̃",
+"exampleSentenceIds": [
+"fr-sent-00081"
+],
+"grammarRefs": [],
+"tags": [
+"frequency"
+]
+},
+{
+"id": "fr-lex-00146",
+"lemma": "jamais",
+"translations": [
+"never"
+],
+"pos": "adv",
+"cefr": "a1",
+"freqRank": 825,
+"ipa": "ʒamɛ",
+"exampleSentenceIds": [
+"fr-sent-00083"
+],
+"grammarRefs": [
+"fr-gram-negation"
+],
+"tags": [
+"frequency"
+]
+},
+{
+"id": "fr-lex-00147",
+"lemma": "ici",
+"translations": [
+"here"
+],
+"pos": "adv",
+"cefr": "a1",
+"freqRank": 835,
+"ipa": "isi",
+"exampleSentenceIds": [
+"fr-sent-00080"
+],
+"grammarRefs": [],
+"tags": [
+"place-words"
+]
+},
+{
+"id": "fr-lex-00148",
+"lemma": "là",
+"translations": [
+"there"
+],
+"pos": "adv",
+"cefr": "a1",
+"freqRank": 845,
+"ipa": "la",
+"exampleSentenceIds": [
+"fr-sent-00089"
+],
+"grammarRefs": [],
+"tags": [
+"place-words"
+]
+},
+{
+"id": "fr-lex-00149",
+"lemma": "encore",
+"translations": [
+"still",
+"again"
+],
+"pos": "adv",
+"cefr": "a1",
+"freqRank": 855,
+"ipa": "ɑ̃kɔʁ",
+"exampleSentenceIds": [
+"fr-sent-00088"
+],
+"grammarRefs": [],
+"tags": [
+"basics"
+]
+},
+{
+"id": "fr-lex-00150",
+"lemma": "peut-être",
+"translations": [
+"maybe",
+"perhaps"
+],
+"pos": "adv",
+"cefr": "a1",
+"freqRank": 865,
+"ipa": "pøtɛtʁ",
+"pronunciationHint": "roughly: puh-TETR",
+"exampleSentenceIds": [
+"fr-sent-00089"
+],
+"grammarRefs": [],
+"tags": [
+"basics"
+]
+}
+],
+"sentences": [
+{
+"id": "fr-sent-00001",
+"text": "Bonjour, je suis Paul.",
+"translation": "Hello, I am Paul.",
+"lexemeIds": [
+"fr-lex-00001",
+"fr-lex-00007",
+"fr-lex-00013"
+],
+"grammarIds": [
+"fr-gram-subject-pronouns",
+"fr-gram-etre-avoir"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "fr-lex-00001",
+"surfaceForm": "Bonjour",
+"tokenIndex": 0
+},
+{
+"lexemeId": "fr-lex-00013",
+"surfaceForm": "suis",
+"tokenIndex": 2
+}
+]
+},
+{
+"id": "fr-sent-00002",
+"text": "Merci beaucoup !",
+"translation": "Thank you very much!",
+"lexemeIds": [
+"fr-lex-00002",
+"fr-lex-00043"
+],
+"grammarIds": [],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "fr-lex-00002",
+"surfaceForm": "Merci",
+"tokenIndex": 0
+},
+{
+"lexemeId": "fr-lex-00043",
+"surfaceForm": "beaucoup",
+"tokenIndex": 1
+}
+]
+},
+{
+"id": "fr-sent-00003",
+"text": "Oui, ça va bien.",
+"translation": "Yes, it is going well.",
+"lexemeIds": [
+"fr-lex-00003",
+"fr-lex-00040"
+],
+"grammarIds": [],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "fr-lex-00003",
+"surfaceForm": "Oui",
+"tokenIndex": 0
+},
+{
+"lexemeId": "fr-lex-00040",
+"surfaceForm": "bien",
+"tokenIndex": 3
+}
+]
+},
+{
+"id": "fr-sent-00004",
+"text": "Non, merci.",
+"translation": "No, thank you.",
+"lexemeIds": [
+"fr-lex-00004",
+"fr-lex-00002"
+],
+"grammarIds": [],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "fr-lex-00004",
+"surfaceForm": "Non",
+"tokenIndex": 0
+}
+]
+},
+{
+"id": "fr-sent-00005",
+"text": "Au revoir, madame.",
+"translation": "Goodbye, madam.",
+"lexemeIds": [
+"fr-lex-00005"
+],
+"grammarIds": [],
+"cefr": "a1"
+},
+{
+"id": "fr-sent-00006",
+"text": "Un café, s'il vous plaît.",
+"translation": "A coffee, please.",
+"lexemeIds": [
+"fr-lex-00050",
+"fr-lex-00006"
+],
+"grammarIds": [
+"fr-gram-articles"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "fr-lex-00050",
+"surfaceForm": "Un",
+"tokenIndex": 0
+}
+]
+},
+{
+"id": "fr-sent-00007",
+"text": "Je parle français.",
+"translation": "I speak French.",
+"lexemeIds": [
+"fr-lex-00007",
+"fr-lex-00020"
+],
+"grammarIds": [
+"fr-gram-er-verbs",
+"fr-gram-subject-pronouns"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "fr-lex-00020",
+"surfaceForm": "parle",
+"tokenIndex": 1
+}
+]
+},
+{
+"id": "fr-sent-00008",
+"text": "Tu parles très bien.",
+"translation": "You speak very well.",
+"lexemeIds": [
+"fr-lex-00008",
+"fr-lex-00020",
+"fr-lex-00041",
+"fr-lex-00040"
+],
+"grammarIds": [
+"fr-gram-er-verbs"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "fr-lex-00020",
+"surfaceForm": "parles",
+"tokenIndex": 1
+},
+{
+"lexemeId": "fr-lex-00041",
+"surfaceForm": "très",
+"tokenIndex": 2
+}
+]
+},
+{
+"id": "fr-sent-00009",
+"text": "Il est grand.",
+"translation": "He is tall.",
+"lexemeIds": [
+"fr-lex-00009",
+"fr-lex-00013",
+"fr-lex-00038"
+],
+"grammarIds": [
+"fr-gram-etre-avoir"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "fr-lex-00038",
+"surfaceForm": "grand",
+"tokenIndex": 2
+},
+{
+"lexemeId": "fr-lex-00013",
+"surfaceForm": "est",
+"tokenIndex": 1
+}
+]
+},
+{
+"id": "fr-sent-00010",
+"text": "Elle est petite.",
+"translation": "She is small.",
+"lexemeIds": [
+"fr-lex-00010",
+"fr-lex-00013",
+"fr-lex-00039"
+],
+"grammarIds": [
+"fr-gram-etre-avoir"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "fr-lex-00039",
+"surfaceForm": "petite",
+"tokenIndex": 2
+}
+]
+},
+{
+"id": "fr-sent-00011",
+"text": "Nous sommes amis.",
+"translation": "We are friends.",
+"lexemeIds": [
+"fr-lex-00011",
+"fr-lex-00013",
+"fr-lex-00032"
+],
+"grammarIds": [
+"fr-gram-etre-avoir"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "fr-lex-00013",
+"surfaceForm": "sommes",
+"tokenIndex": 1
+}
+]
+},
+{
+"id": "fr-sent-00012",
+"text": "Vous êtes le professeur.",
+"translation": "You are the teacher.",
+"lexemeIds": [
+"fr-lex-00012",
+"fr-lex-00013",
+"fr-lex-00049"
+],
+"grammarIds": [
+"fr-gram-etre-avoir",
+"fr-gram-articles"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "fr-lex-00013",
+"surfaceForm": "êtes",
+"tokenIndex": 1
+}
+]
+},
+{
+"id": "fr-sent-00013",
+"text": "J'ai un chien.",
+"translation": "I have a dog.",
+"lexemeIds": [
+"fr-lex-00007",
+"fr-lex-00014",
+"fr-lex-00050",
+"fr-lex-00034"
+],
+"grammarIds": [
+"fr-gram-etre-avoir",
+"fr-gram-articles"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "fr-lex-00034",
+"surfaceForm": "chien",
+"tokenIndex": 2
+}
+]
+},
+{
+"id": "fr-sent-00014",
+"text": "Tu as un chat.",
+"translation": "You have a cat.",
+"lexemeIds": [
+"fr-lex-00008",
+"fr-lex-00014",
+"fr-lex-00050",
+"fr-lex-00033"
+],
+"grammarIds": [
+"fr-gram-etre-avoir"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "fr-lex-00033",
+"surfaceForm": "chat",
+"tokenIndex": 3
+},
+{
+"lexemeId": "fr-lex-00014",
+"surfaceForm": "as",
+"tokenIndex": 1
+}
+]
+},
+{
+"id": "fr-sent-00015",
+"text": "Il y a beaucoup d'eau.",
+"translation": "There is a lot of water.",
+"lexemeIds": [
+"fr-lex-00009",
+"fr-lex-00014",
+"fr-lex-00043",
+"fr-lex-00027"
+],
+"grammarIds": [],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "fr-lex-00043",
+"surfaceForm": "beaucoup",
+"tokenIndex": 3
+},
+{
+"lexemeId": "fr-lex-00027",
+"surfaceForm": "eau",
+"tokenIndex": 4
+}
+]
+},
+{
+"id": "fr-sent-00016",
+"text": "Je vais à la maison.",
+"translation": "I am going home.",
+"lexemeIds": [
+"fr-lex-00007",
+"fr-lex-00015",
+"fr-lex-00045",
+"fr-lex-00029"
+],
+"grammarIds": [],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "fr-lex-00015",
+"surfaceForm": "vais",
+"tokenIndex": 1
+},
+{
+"lexemeId": "fr-lex-00029",
+"surfaceForm": "maison",
+"tokenIndex": 4
+}
+]
+},
+{
+"id": "fr-sent-00017",
+"text": "Nous allons à Paris maintenant.",
+"translation": "We are going to Paris now.",
+"lexemeIds": [
+"fr-lex-00011",
+"fr-lex-00015",
+"fr-lex-00045",
+"fr-lex-00044"
+],
+"grammarIds": [],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "fr-lex-00015",
+"surfaceForm": "allons",
+"tokenIndex": 1
+},
+{
+"lexemeId": "fr-lex-00044",
+"surfaceForm": "maintenant",
+"tokenIndex": 4
+}
+]
+},
+{
+"id": "fr-sent-00018",
+"text": "Qu'est-ce que tu fais ?",
+"translation": "What are you doing?",
+"lexemeIds": [
+"fr-lex-00008",
+"fr-lex-00016"
+],
+"grammarIds": [],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "fr-lex-00016",
+"surfaceForm": "fais",
+"tokenIndex": 3
+}
+]
+},
+{
+"id": "fr-sent-00019",
+"text": "Je veux du pain.",
+"translation": "I want some bread.",
+"lexemeIds": [
+"fr-lex-00007",
+"fr-lex-00017",
+"fr-lex-00028"
+],
+"grammarIds": [],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "fr-lex-00017",
+"surfaceForm": "veux",
+"tokenIndex": 1
+},
+{
+"lexemeId": "fr-lex-00028",
+"surfaceForm": "pain",
+"tokenIndex": 3
+}
+]
+},
+{
+"id": "fr-sent-00020",
+"text": "Elle peut venir demain.",
+"translation": "She can come tomorrow.",
+"lexemeIds": [
+"fr-lex-00010",
+"fr-lex-00018"
+],
+"grammarIds": [],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "fr-lex-00018",
+"surfaceForm": "peut",
+"tokenIndex": 1
+}
+]
+},
+{
+"id": "fr-sent-00021",
+"text": "Je ne sais pas.",
+"translation": "I do not know.",
+"lexemeIds": [
+"fr-lex-00007",
+"fr-lex-00019"
+],
+"grammarIds": [
+"fr-gram-negation"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "fr-lex-00019",
+"surfaceForm": "sais",
+"tokenIndex": 2
+}
+]
+},
+{
+"id": "fr-sent-00022",
+"text": "Nous mangeons du pain.",
+"translation": "We are eating some bread.",
+"lexemeIds": [
+"fr-lex-00011",
+"fr-lex-00021",
+"fr-lex-00028"
+],
+"grammarIds": [
+"fr-gram-er-verbs"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "fr-lex-00021",
+"surfaceForm": "mangeons",
+"tokenIndex": 1
+}
+]
+},
+{
+"id": "fr-sent-00023",
+"text": "Ils boivent de l'eau.",
+"translation": "They are drinking water.",
+"lexemeIds": [
+"fr-lex-00009",
+"fr-lex-00022",
+"fr-lex-00046",
+"fr-lex-00027"
+],
+"grammarIds": [],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "fr-lex-00022",
+"surfaceForm": "boivent",
+"tokenIndex": 1
+}
+]
+},
+{
+"id": "fr-sent-00024",
+"text": "J'habite dans une grande ville.",
+"translation": "I live in a big city.",
+"lexemeIds": [
+"fr-lex-00007",
+"fr-lex-00023",
+"fr-lex-00047",
+"fr-lex-00038",
+"fr-lex-00035"
+],
+"grammarIds": [
+"fr-gram-er-verbs"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "fr-lex-00023",
+"surfaceForm": "habite",
+"tokenIndex": 0
+},
+{
+"lexemeId": "fr-lex-00035",
+"surfaceForm": "ville",
+"tokenIndex": 4
+}
+]
+},
+{
+"id": "fr-sent-00025",
+"text": "J'aime mon chien.",
+"translation": "I love my dog.",
+"lexemeIds": [
+"fr-lex-00007",
+"fr-lex-00024",
+"fr-lex-00034"
+],
+"grammarIds": [
+"fr-gram-er-verbs"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "fr-lex-00024",
+"surfaceForm": "aime",
+"tokenIndex": 0
+}
+]
+},
+{
+"id": "fr-sent-00026",
+"text": "La femme parle avec un ami.",
+"translation": "The woman is talking with a friend.",
+"lexemeIds": [
+"fr-lex-00049",
+"fr-lex-00025",
+"fr-lex-00020",
+"fr-lex-00048",
+"fr-lex-00050",
+"fr-lex-00032"
+],
+"grammarIds": [
+"fr-gram-articles"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "fr-lex-00025",
+"surfaceForm": "femme",
+"tokenIndex": 1
+},
+{
+"lexemeId": "fr-lex-00032",
+"surfaceForm": "ami",
+"tokenIndex": 5
+}
+]
+},
+{
+"id": "fr-sent-00027",
+"text": "L'homme est dans la maison.",
+"translation": "The man is in the house.",
+"lexemeIds": [
+"fr-lex-00026",
+"fr-lex-00013",
+"fr-lex-00047",
+"fr-lex-00029"
+],
+"grammarIds": [
+"fr-gram-etre-avoir"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "fr-lex-00026",
+"surfaceForm": "homme",
+"tokenIndex": 0
+},
+{
+"lexemeId": "fr-lex-00047",
+"surfaceForm": "dans",
+"tokenIndex": 2
+}
+]
+},
+{
+"id": "fr-sent-00028",
+"text": "C'est un bon jour.",
+"translation": "It is a good day.",
+"lexemeIds": [
+"fr-lex-00050",
+"fr-lex-00037",
+"fr-lex-00030"
+],
+"grammarIds": [
+"fr-gram-articles"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "fr-lex-00037",
+"surfaceForm": "bon",
+"tokenIndex": 2
+},
+{
+"lexemeId": "fr-lex-00030",
+"surfaceForm": "jour",
+"tokenIndex": 3
+}
+]
+},
+{
+"id": "fr-sent-00029",
+"text": "Je n'ai pas le temps.",
+"translation": "I do not have time.",
+"lexemeIds": [
+"fr-lex-00007",
+"fr-lex-00014",
+"fr-lex-00049",
+"fr-lex-00031"
+],
+"grammarIds": [
+"fr-gram-negation"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "fr-lex-00031",
+"surfaceForm": "temps",
+"tokenIndex": 4
+}
+]
+},
+{
+"id": "fr-sent-00030",
+"text": "Le chat boit de l'eau.",
+"translation": "The cat is drinking water.",
+"lexemeIds": [
+"fr-lex-00049",
+"fr-lex-00033",
+"fr-lex-00022",
+"fr-lex-00046",
+"fr-lex-00027"
+],
+"grammarIds": [
+"fr-gram-articles"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "fr-lex-00033",
+"surfaceForm": "chat",
+"tokenIndex": 1
+},
+{
+"lexemeId": "fr-lex-00022",
+"surfaceForm": "boit",
+"tokenIndex": 2
+}
+]
+},
+{
+"id": "fr-sent-00031",
+"text": "Tu veux manger maintenant ?",
+"translation": "Do you want to eat now?",
+"lexemeIds": [
+"fr-lex-00008",
+"fr-lex-00017",
+"fr-lex-00021",
+"fr-lex-00044"
+],
+"grammarIds": [],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "fr-lex-00021",
+"surfaceForm": "manger",
+"tokenIndex": 2
+}
+]
+},
+{
+"id": "fr-sent-00032",
+"text": "Elle habite avec une amie.",
+"translation": "She lives with a friend.",
+"lexemeIds": [
+"fr-lex-00010",
+"fr-lex-00023",
+"fr-lex-00048",
+"fr-lex-00032"
+],
+"grammarIds": [
+"fr-gram-er-verbs"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "fr-lex-00023",
+"surfaceForm": "habite",
+"tokenIndex": 1
+}
+]
+},
+{
+"id": "fr-sent-00033",
+"text": "Le français est une belle langue.",
+"translation": "French is a beautiful language.",
+"lexemeIds": [
+"fr-lex-00049",
+"fr-lex-00013",
+"fr-lex-00036"
+],
+"grammarIds": [
+"fr-gram-articles"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "fr-lex-00036",
+"surfaceForm": "langue",
+"tokenIndex": 5
+}
+]
+},
+{
+"id": "fr-sent-00034",
+"text": "Nous parlons deux langues.",
+"translation": "We speak two languages.",
+"lexemeIds": [
+"fr-lex-00011",
+"fr-lex-00020",
+"fr-lex-00036"
+],
+"grammarIds": [
+"fr-gram-er-verbs"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "fr-lex-00020",
+"surfaceForm": "parlons",
+"tokenIndex": 1
+},
+{
+"lexemeId": "fr-lex-00036",
+"surfaceForm": "langues",
+"tokenIndex": 3
+}
+]
+},
+{
+"id": "fr-sent-00035",
+"text": "Il fait beau aujourd'hui.",
+"translation": "The weather is nice today.",
+"lexemeIds": [
+"fr-lex-00009",
+"fr-lex-00016"
+],
+"grammarIds": [],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "fr-lex-00016",
+"surfaceForm": "fait",
+"tokenIndex": 1
+}
+]
+},
+{
+"id": "fr-sent-00036",
+"text": "Vous voulez du café ?",
+"translation": "Do you want some coffee?",
+"lexemeIds": [
+"fr-lex-00012",
+"fr-lex-00017"
+],
+"grammarIds": [],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "fr-lex-00017",
+"surfaceForm": "voulez",
+"tokenIndex": 1
+}
+]
+},
+{
+"id": "fr-sent-00037",
+"text": "Je peux aussi parler maintenant.",
+"translation": "I can also speak now.",
+"lexemeIds": [
+"fr-lex-00007",
+"fr-lex-00018",
+"fr-lex-00042",
+"fr-lex-00020",
+"fr-lex-00044"
+],
+"grammarIds": [],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "fr-lex-00018",
+"surfaceForm": "peux",
+"tokenIndex": 1
+},
+{
+"lexemeId": "fr-lex-00042",
+"surfaceForm": "aussi",
+"tokenIndex": 2
+}
+]
+},
+{
+"id": "fr-sent-00038",
+"text": "Le petit chien mange.",
+"translation": "The little dog is eating.",
+"lexemeIds": [
+"fr-lex-00049",
+"fr-lex-00039",
+"fr-lex-00034",
+"fr-lex-00021"
+],
+"grammarIds": [
+"fr-gram-articles",
+"fr-gram-er-verbs"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "fr-lex-00039",
+"surfaceForm": "petit",
+"tokenIndex": 1
+},
+{
+"lexemeId": "fr-lex-00021",
+"surfaceForm": "mange",
+"tokenIndex": 3
+}
+]
+},
+{
+"id": "fr-sent-00039",
+"text": "C'est très bon !",
+"translation": "It is very good!",
+"lexemeIds": [
+"fr-lex-00041",
+"fr-lex-00037"
+],
+"grammarIds": [],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "fr-lex-00041",
+"surfaceForm": "très",
+"tokenIndex": 1
+},
+{
+"lexemeId": "fr-lex-00037",
+"surfaceForm": "bon",
+"tokenIndex": 2
+}
+]
+},
+{
+"id": "fr-sent-00040",
+"text": "Au revoir et merci !",
+"translation": "Goodbye and thank you!",
+"lexemeIds": [
+"fr-lex-00005",
+"fr-lex-00002"
+],
+"grammarIds": [],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "fr-lex-00002",
+"surfaceForm": "merci",
+"tokenIndex": 3
+}
+]
+},
+{
+"id": "fr-sent-00041",
+"text": "Où est ta mère ?",
+"translation": "Where is your mother?",
+"lexemeIds": [
+"fr-lex-00062",
+"fr-lex-00013",
+"fr-lex-00060",
+"fr-lex-00087"
+],
+"grammarIds": [
+"fr-gram-questions",
+"fr-gram-etre-avoir",
+"fr-gram-possessives"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "fr-lex-00062",
+"surfaceForm": "Où",
+"tokenIndex": 0
+},
+{
+"lexemeId": "fr-lex-00087",
+"surfaceForm": "mère",
+"tokenIndex": 3
+}
+]
+},
+{
+"id": "fr-sent-00042",
+"text": "Mon père et mon frère sont à la maison.",
+"translation": "My father and my brother are at home.",
+"lexemeIds": [
+"fr-lex-00059",
+"fr-lex-00088",
+"fr-lex-00051",
+"fr-lex-00089",
+"fr-lex-00013",
+"fr-lex-00045",
+"fr-lex-00049",
+"fr-lex-00029"
+],
+"grammarIds": [
+"fr-gram-possessives",
+"fr-gram-etre-avoir"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "fr-lex-00088",
+"surfaceForm": "père",
+"tokenIndex": 1
+},
+{
+"lexemeId": "fr-lex-00089",
+"surfaceForm": "frère",
+"tokenIndex": 4
+}
+]
+},
+{
+"id": "fr-sent-00043",
+"text": "Ma sœur a deux enfants.",
+"translation": "My sister has two children.",
+"lexemeIds": [
+"fr-lex-00059",
+"fr-lex-00090",
+"fr-lex-00014",
+"fr-lex-00072",
+"fr-lex-00091"
+],
+"grammarIds": [
+"fr-gram-possessives",
+"fr-gram-etre-avoir",
+"fr-gram-numbers-time"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "fr-lex-00090",
+"surfaceForm": "sœur",
+"tokenIndex": 1
+},
+{
+"lexemeId": "fr-lex-00072",
+"surfaceForm": "deux",
+"tokenIndex": 3
+}
+]
+},
+{
+"id": "fr-sent-00044",
+"text": "Comment ça va aujourd'hui ?",
+"translation": "How is it going today?",
+"lexemeIds": [
+"fr-lex-00064",
+"fr-lex-00015",
+"fr-lex-00078"
+],
+"grammarIds": [
+"fr-gram-questions"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "fr-lex-00064",
+"surfaceForm": "Comment",
+"tokenIndex": 0
+},
+{
+"lexemeId": "fr-lex-00078",
+"surfaceForm": "aujourd'hui",
+"tokenIndex": 3
+}
+]
+},
+{
+"id": "fr-sent-00045",
+"text": "Quand viens-tu à la maison ?",
+"translation": "When are you coming home?",
+"lexemeIds": [
+"fr-lex-00063",
+"fr-lex-00066",
+"fr-lex-00008",
+"fr-lex-00045",
+"fr-lex-00049",
+"fr-lex-00029"
+],
+"grammarIds": [
+"fr-gram-questions"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "fr-lex-00063",
+"surfaceForm": "Quand",
+"tokenIndex": 0
+},
+{
+"lexemeId": "fr-lex-00066",
+"surfaceForm": "viens",
+"tokenIndex": 1
+}
+]
+},
+{
+"id": "fr-sent-00046",
+"text": "Pourquoi tu ne bois pas ton café ?",
+"translation": "Why are you not drinking your coffee?",
+"lexemeIds": [
+"fr-lex-00065",
+"fr-lex-00008",
+"fr-lex-00022",
+"fr-lex-00060",
+"fr-lex-00095"
+],
+"grammarIds": [
+"fr-gram-questions",
+"fr-gram-negation"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "fr-lex-00065",
+"surfaceForm": "Pourquoi",
+"tokenIndex": 0
+},
+{
+"lexemeId": "fr-lex-00095",
+"surfaceForm": "café",
+"tokenIndex": 6
+}
+]
+},
+{
+"id": "fr-sent-00047",
+"text": "Qui est cet homme ?",
+"translation": "Who is that man?",
+"lexemeIds": [
+"fr-lex-00054",
+"fr-lex-00013",
+"fr-lex-00052",
+"fr-lex-00026"
+],
+"grammarIds": [
+"fr-gram-questions",
+"fr-gram-etre-avoir"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "fr-lex-00054",
+"surfaceForm": "Qui",
+"tokenIndex": 0
+},
+{
+"lexemeId": "fr-lex-00026",
+"surfaceForm": "homme",
+"tokenIndex": 3
+}
+]
+},
+{
+"id": "fr-sent-00048",
+"text": "Je sais que ta famille est grande.",
+"translation": "I know that your family is big.",
+"lexemeIds": [
+"fr-lex-00007",
+"fr-lex-00019",
+"fr-lex-00053",
+"fr-lex-00060",
+"fr-lex-00094",
+"fr-lex-00013",
+"fr-lex-00038"
+],
+"grammarIds": [
+"fr-gram-possessives",
+"fr-gram-adjective-agreement"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "fr-lex-00094",
+"surfaceForm": "famille",
+"tokenIndex": 4
+},
+{
+"lexemeId": "fr-lex-00038",
+"surfaceForm": "grande",
+"tokenIndex": 6
+}
+]
+},
+{
+"id": "fr-sent-00049",
+"text": "Je veux du thé, mais elle veut du lait.",
+"translation": "I want tea, but she wants milk.",
+"lexemeIds": [
+"fr-lex-00007",
+"fr-lex-00017",
+"fr-lex-00096",
+"fr-lex-00055",
+"fr-lex-00010",
+"fr-lex-00097"
+],
+"grammarIds": [
+"fr-gram-de-partitif"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "fr-lex-00096",
+"surfaceForm": "thé",
+"tokenIndex": 3
+},
+{
+"lexemeId": "fr-lex-00097",
+"surfaceForm": "lait",
+"tokenIndex": 8
+}
+]
+},
+{
+"id": "fr-sent-00050",
+"text": "Ce fromage est pour mon fils.",
+"translation": "This cheese is for my son.",
+"lexemeIds": [
+"fr-lex-00052",
+"fr-lex-00098",
+"fr-lex-00013",
+"fr-lex-00056",
+"fr-lex-00059",
+"fr-lex-00093"
+],
+"grammarIds": [
+"fr-gram-possessives",
+"fr-gram-etre-avoir"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "fr-lex-00098",
+"surfaceForm": "fromage",
+"tokenIndex": 1
+},
+{
+"lexemeId": "fr-lex-00093",
+"surfaceForm": "fils",
+"tokenIndex": 5
+}
+]
+},
+{
+"id": "fr-sent-00051",
+"text": "Si tu veux, nous pouvons venir demain.",
+"translation": "If you want, we can come tomorrow.",
+"lexemeIds": [
+"fr-lex-00057",
+"fr-lex-00008",
+"fr-lex-00017",
+"fr-lex-00011",
+"fr-lex-00018",
+"fr-lex-00066",
+"fr-lex-00079"
+],
+"grammarIds": [],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "fr-lex-00066",
+"surfaceForm": "venir",
+"tokenIndex": 5
+},
+{
+"lexemeId": "fr-lex-00079",
+"surfaceForm": "demain",
+"tokenIndex": 6
+}
+]
+},
+{
+"id": "fr-sent-00052",
+"text": "Le chat est sur la table.",
+"translation": "The cat is on the table.",
+"lexemeIds": [
+"fr-lex-00049",
+"fr-lex-00033",
+"fr-lex-00013",
+"fr-lex-00058",
+"fr-lex-00077"
+],
+"grammarIds": [
+"fr-gram-prepositions-places",
+"fr-gram-articles",
+"fr-gram-etre-avoir"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "fr-lex-00058",
+"surfaceForm": "sur",
+"tokenIndex": 3
+},
+{
+"lexemeId": "fr-lex-00077",
+"surfaceForm": "table",
+"tokenIndex": 5
+}
+]
+},
+{
+"id": "fr-sent-00053",
+"text": "Il voit trois chiens dans la ville.",
+"translation": "He sees three dogs in the city.",
+"lexemeIds": [
+"fr-lex-00009",
+"fr-lex-00067",
+"fr-lex-00073",
+"fr-lex-00034",
+"fr-lex-00047",
+"fr-lex-00049",
+"fr-lex-00035"
+],
+"grammarIds": [
+"fr-gram-numbers-time"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "fr-lex-00067",
+"surfaceForm": "voit",
+"tokenIndex": 1
+},
+{
+"lexemeId": "fr-lex-00073",
+"surfaceForm": "trois",
+"tokenIndex": 2
+}
+]
+},
+{
+"id": "fr-sent-00054",
+"text": "Je prends un café avec mon amie à quatre heures.",
+"translation": "I am having a coffee with my friend at four o'clock.",
+"lexemeIds": [
+"fr-lex-00007",
+"fr-lex-00068",
+"fr-lex-00050",
+"fr-lex-00095",
+"fr-lex-00048",
+"fr-lex-00059",
+"fr-lex-00032",
+"fr-lex-00045",
+"fr-lex-00074",
+"fr-lex-00083"
+],
+"grammarIds": [
+"fr-gram-numbers-time",
+"fr-gram-possessives"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "fr-lex-00068",
+"surfaceForm": "prends",
+"tokenIndex": 1
+},
+{
+"lexemeId": "fr-lex-00074",
+"surfaceForm": "quatre",
+"tokenIndex": 8
+}
+]
+},
+{
+"id": "fr-sent-00055",
+"text": "Elle donne du lait à son chat.",
+"translation": "She gives milk to her cat.",
+"lexemeIds": [
+"fr-lex-00010",
+"fr-lex-00069",
+"fr-lex-00097",
+"fr-lex-00045",
+"fr-lex-00061",
+"fr-lex-00033"
+],
+"grammarIds": [
+"fr-gram-er-verbs",
+"fr-gram-possessives",
+"fr-gram-de-partitif"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "fr-lex-00069",
+"surfaceForm": "donne",
+"tokenIndex": 1
+},
+{
+"lexemeId": "fr-lex-00061",
+"surfaceForm": "son",
+"tokenIndex": 5
+}
+]
+},
+{
+"id": "fr-sent-00056",
+"text": "Les cinq enfants disent bonjour.",
+"translation": "The five children say hello.",
+"lexemeIds": [
+"fr-lex-00049",
+"fr-lex-00075",
+"fr-lex-00091",
+"fr-lex-00070",
+"fr-lex-00001"
+],
+"grammarIds": [
+"fr-gram-articles",
+"fr-gram-numbers-time"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "fr-lex-00075",
+"surfaceForm": "cinq",
+"tokenIndex": 1
+},
+{
+"lexemeId": "fr-lex-00070",
+"surfaceForm": "disent",
+"tokenIndex": 3
+}
+]
+},
+{
+"id": "fr-sent-00057",
+"text": "Hier, j'ai mis le pain sur la table.",
+"translation": "Yesterday, I put the bread on the table.",
+"lexemeIds": [
+"fr-lex-00080",
+"fr-lex-00007",
+"fr-lex-00014",
+"fr-lex-00071",
+"fr-lex-00049",
+"fr-lex-00028",
+"fr-lex-00058",
+"fr-lex-00077"
+],
+"grammarIds": [
+"fr-gram-passe-compose-avoir",
+"fr-gram-prepositions-places"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "fr-lex-00080",
+"surfaceForm": "Hier",
+"tokenIndex": 0
+},
+{
+"lexemeId": "fr-lex-00071",
+"surfaceForm": "mis",
+"tokenIndex": 2
+}
+]
+},
+{
+"id": "fr-sent-00058",
+"text": "Il y a dix fruits sur la table.",
+"translation": "There are ten fruits on the table.",
+"lexemeIds": [
+"fr-lex-00009",
+"fr-lex-00014",
+"fr-lex-00076",
+"fr-lex-00099",
+"fr-lex-00058",
+"fr-lex-00049",
+"fr-lex-00077"
+],
+"grammarIds": [
+"fr-gram-numbers-time",
+"fr-gram-prepositions-places"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "fr-lex-00076",
+"surfaceForm": "dix",
+"tokenIndex": 3
+},
+{
+"lexemeId": "fr-lex-00099",
+"surfaceForm": "fruits",
+"tokenIndex": 4
+}
+]
+},
+{
+"id": "fr-sent-00059",
+"text": "Lundi matin, je vais à Paris.",
+"translation": "Monday morning, I am going to Paris.",
+"lexemeIds": [
+"fr-lex-00086",
+"fr-lex-00081",
+"fr-lex-00007",
+"fr-lex-00015",
+"fr-lex-00045"
+],
+"grammarIds": [
+"fr-gram-numbers-time"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "fr-lex-00086",
+"surfaceForm": "Lundi",
+"tokenIndex": 0
+},
+{
+"lexemeId": "fr-lex-00081",
+"surfaceForm": "matin",
+"tokenIndex": 1
+}
+]
+},
+{
+"id": "fr-sent-00060",
+"text": "Le soir, nous mangeons des légumes.",
+"translation": "In the evening, we eat vegetables.",
+"lexemeIds": [
+"fr-lex-00049",
+"fr-lex-00082",
+"fr-lex-00011",
+"fr-lex-00021",
+"fr-lex-00050",
+"fr-lex-00100"
+],
+"grammarIds": [
+"fr-gram-er-verbs",
+"fr-gram-articles"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "fr-lex-00082",
+"surfaceForm": "soir",
+"tokenIndex": 1
+},
+{
+"lexemeId": "fr-lex-00100",
+"surfaceForm": "légumes",
+"tokenIndex": 5
+}
+]
+},
+{
+"id": "fr-sent-00061",
+"text": "Ma fille vient dans une semaine.",
+"translation": "My daughter is coming in a week.",
+"lexemeIds": [
+"fr-lex-00059",
+"fr-lex-00092",
+"fr-lex-00066",
+"fr-lex-00047",
+"fr-lex-00050",
+"fr-lex-00084"
+],
+"grammarIds": [
+"fr-gram-possessives"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "fr-lex-00092",
+"surfaceForm": "fille",
+"tokenIndex": 1
+},
+{
+"lexemeId": "fr-lex-00084",
+"surfaceForm": "semaine",
+"tokenIndex": 5
+}
+]
+},
+{
+"id": "fr-sent-00062",
+"text": "Cette année, nous habitons dans une grande ville.",
+"translation": "This year, we live in a big city.",
+"lexemeIds": [
+"fr-lex-00052",
+"fr-lex-00085",
+"fr-lex-00011",
+"fr-lex-00023",
+"fr-lex-00047",
+"fr-lex-00050",
+"fr-lex-00038",
+"fr-lex-00035"
+],
+"grammarIds": [
+"fr-gram-er-verbs",
+"fr-gram-adjective-agreement"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "fr-lex-00085",
+"surfaceForm": "année",
+"tokenIndex": 1
+},
+{
+"lexemeId": "fr-lex-00023",
+"surfaceForm": "habitons",
+"tokenIndex": 3
+}
+]
+},
+{
+"id": "fr-sent-00063",
+"text": "Tu veux du thé ou du café ?",
+"translation": "Do you want tea or coffee?",
+"lexemeIds": [
+"fr-lex-00008",
+"fr-lex-00017",
+"fr-lex-00096",
+"fr-lex-00095"
+],
+"grammarIds": [
+"fr-gram-questions",
+"fr-gram-de-partitif"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "fr-lex-00096",
+"surfaceForm": "thé",
+"tokenIndex": 3
+},
+{
+"lexemeId": "fr-lex-00095",
+"surfaceForm": "café",
+"tokenIndex": 6
+}
+]
+},
+{
+"id": "fr-sent-00064",
+"text": "Le matin, il boit son thé.",
+"translation": "In the morning, he drinks his tea.",
+"lexemeIds": [
+"fr-lex-00049",
+"fr-lex-00081",
+"fr-lex-00009",
+"fr-lex-00022",
+"fr-lex-00061",
+"fr-lex-00096"
+],
+"grammarIds": [
+"fr-gram-possessives"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "fr-lex-00081",
+"surfaceForm": "matin",
+"tokenIndex": 1
+},
+{
+"lexemeId": "fr-lex-00022",
+"surfaceForm": "boit",
+"tokenIndex": 3
+}
+]
+},
+{
+"id": "fr-sent-00065",
+"text": "Elle donne un fruit à son enfant.",
+"translation": "She gives a fruit to her child.",
+"lexemeIds": [
+"fr-lex-00010",
+"fr-lex-00069",
+"fr-lex-00050",
+"fr-lex-00099",
+"fr-lex-00045",
+"fr-lex-00061",
+"fr-lex-00091"
+],
+"grammarIds": [
+"fr-gram-er-verbs",
+"fr-gram-possessives",
+"fr-gram-articles"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "fr-lex-00099",
+"surfaceForm": "fruit",
+"tokenIndex": 3
+},
+{
+"lexemeId": "fr-lex-00091",
+"surfaceForm": "enfant",
+"tokenIndex": 6
+}
+]
+},
+{
+"id": "fr-sent-00066",
+"text": "Je mange de la viande et du poisson.",
+"translation": "I eat meat and fish.",
+"lexemeIds": [
+"fr-lex-00007",
+"fr-lex-00021",
+"fr-lex-00046",
+"fr-lex-00049",
+"fr-lex-00101",
+"fr-lex-00051",
+"fr-lex-00102"
+],
+"grammarIds": [
+"fr-gram-de-partitif",
+"fr-gram-er-verbs"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "fr-lex-00101",
+"surfaceForm": "viande",
+"tokenIndex": 4
+},
+{
+"lexemeId": "fr-lex-00102",
+"surfaceForm": "poisson",
+"tokenIndex": 7
+}
+]
+},
+{
+"id": "fr-sent-00067",
+"text": "Il y a un bon restaurant dans cette rue.",
+"translation": "There is a good restaurant in this street.",
+"lexemeIds": [
+"fr-lex-00009",
+"fr-lex-00014",
+"fr-lex-00050",
+"fr-lex-00037",
+"fr-lex-00104",
+"fr-lex-00047",
+"fr-lex-00052",
+"fr-lex-00105"
+],
+"grammarIds": [
+"fr-gram-articles",
+"fr-gram-prepositions-places"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "fr-lex-00104",
+"surfaceForm": "restaurant",
+"tokenIndex": 5
+},
+{
+"lexemeId": "fr-lex-00105",
+"surfaceForm": "rue",
+"tokenIndex": 8
+}
+]
+},
+{
+"id": "fr-sent-00068",
+"text": "Cent personnes attendent à la gare.",
+"translation": "A hundred people are waiting at the station.",
+"lexemeIds": [
+"fr-lex-00103",
+"fr-lex-00124",
+"fr-lex-00045",
+"fr-lex-00049",
+"fr-lex-00108"
+],
+"grammarIds": [
+"fr-gram-prepositions-places",
+"fr-gram-numbers-time"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "fr-lex-00103",
+"surfaceForm": "Cent",
+"tokenIndex": 0
+},
+{
+"lexemeId": "fr-lex-00108",
+"surfaceForm": "gare",
+"tokenIndex": 5
+}
+]
+},
+{
+"id": "fr-sent-00069",
+"text": "Le matin, je travaille et ma fille va à l'école.",
+"translation": "In the morning, I work and my daughter goes to school.",
+"lexemeIds": [
+"fr-lex-00049",
+"fr-lex-00081",
+"fr-lex-00007",
+"fr-lex-00111",
+"fr-lex-00051",
+"fr-lex-00059",
+"fr-lex-00092",
+"fr-lex-00015",
+"fr-lex-00045",
+"fr-lex-00106"
+],
+"grammarIds": [
+"fr-gram-er-verbs",
+"fr-gram-prepositions-places"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "fr-lex-00111",
+"surfaceForm": "travaille",
+"tokenIndex": 3
+},
+{
+"lexemeId": "fr-lex-00106",
+"surfaceForm": "école",
+"tokenIndex": 9
+}
+]
+},
+{
+"id": "fr-sent-00070",
+"text": "J'achète du fromage au magasin.",
+"translation": "I buy cheese at the shop.",
+"lexemeIds": [
+"fr-lex-00007",
+"fr-lex-00117",
+"fr-lex-00098",
+"fr-lex-00045",
+"fr-lex-00107"
+],
+"grammarIds": [
+"fr-gram-er-verbs",
+"fr-gram-de-partitif",
+"fr-gram-prepositions-places"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "fr-lex-00117",
+"surfaceForm": "achète",
+"tokenIndex": 0
+},
+{
+"lexemeId": "fr-lex-00107",
+"surfaceForm": "magasin",
+"tokenIndex": 4
+}
+]
+},
+{
+"id": "fr-sent-00071",
+"text": "La France est un beau pays.",
+"translation": "France is a beautiful country.",
+"lexemeIds": [
+"fr-lex-00049",
+"fr-lex-00110",
+"fr-lex-00013",
+"fr-lex-00050",
+"fr-lex-00139",
+"fr-lex-00109"
+],
+"grammarIds": [
+"fr-gram-articles",
+"fr-gram-etre-avoir",
+"fr-gram-adjective-agreement"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "fr-lex-00139",
+"surfaceForm": "beau",
+"tokenIndex": 4
+},
+{
+"lexemeId": "fr-lex-00109",
+"surfaceForm": "pays",
+"tokenIndex": 5
+}
+]
+},
+{
+"id": "fr-sent-00072",
+"text": "J'écoute la radio et je regarde la télévision.",
+"translation": "I listen to the radio and I watch television.",
+"lexemeIds": [
+"fr-lex-00007",
+"fr-lex-00112",
+"fr-lex-00049",
+"fr-lex-00051",
+"fr-lex-00113"
+],
+"grammarIds": [
+"fr-gram-er-verbs"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "fr-lex-00112",
+"surfaceForm": "écoute",
+"tokenIndex": 0
+},
+{
+"lexemeId": "fr-lex-00113",
+"surfaceForm": "regarde",
+"tokenIndex": 5
+}
+]
+},
+{
+"id": "fr-sent-00073",
+"text": "Le soir, je lis et j'écris.",
+"translation": "In the evening, I read and I write.",
+"lexemeIds": [
+"fr-lex-00049",
+"fr-lex-00082",
+"fr-lex-00007",
+"fr-lex-00114",
+"fr-lex-00051",
+"fr-lex-00115"
+],
+"grammarIds": [],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "fr-lex-00114",
+"surfaceForm": "lis",
+"tokenIndex": 3
+},
+{
+"lexemeId": "fr-lex-00115",
+"surfaceForm": "écris",
+"tokenIndex": 5
+}
+]
+},
+{
+"id": "fr-sent-00074",
+"text": "Le vieux chat dort sur la table.",
+"translation": "The old cat sleeps on the table.",
+"lexemeIds": [
+"fr-lex-00049",
+"fr-lex-00137",
+"fr-lex-00033",
+"fr-lex-00116",
+"fr-lex-00058",
+"fr-lex-00077"
+],
+"grammarIds": [
+"fr-gram-adjective-agreement",
+"fr-gram-prepositions-places"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "fr-lex-00137",
+"surfaceForm": "vieux",
+"tokenIndex": 1
+},
+{
+"lexemeId": "fr-lex-00116",
+"surfaceForm": "dort",
+"tokenIndex": 3
+}
+]
+},
+{
+"id": "fr-sent-00075",
+"text": "Je paie le café et nous partons.",
+"translation": "I pay for the coffee and we leave.",
+"lexemeIds": [
+"fr-lex-00007",
+"fr-lex-00118",
+"fr-lex-00049",
+"fr-lex-00095",
+"fr-lex-00051",
+"fr-lex-00011",
+"fr-lex-00126"
+],
+"grammarIds": [
+"fr-gram-er-verbs"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "fr-lex-00118",
+"surfaceForm": "paie",
+"tokenIndex": 1
+},
+{
+"lexemeId": "fr-lex-00126",
+"surfaceForm": "partons",
+"tokenIndex": 6
+}
+]
+},
+{
+"id": "fr-sent-00076",
+"text": "Le magasin ouvre le matin et ferme le soir.",
+"translation": "The shop opens in the morning and closes in the evening.",
+"lexemeIds": [
+"fr-lex-00049",
+"fr-lex-00107",
+"fr-lex-00119",
+"fr-lex-00081",
+"fr-lex-00051",
+"fr-lex-00120",
+"fr-lex-00082"
+],
+"grammarIds": [
+"fr-gram-er-verbs"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "fr-lex-00119",
+"surfaceForm": "ouvre",
+"tokenIndex": 2
+},
+{
+"lexemeId": "fr-lex-00120",
+"surfaceForm": "ferme",
+"tokenIndex": 6
+}
+]
+},
+{
+"id": "fr-sent-00077",
+"text": "Je pense que c'est facile.",
+"translation": "I think it is easy.",
+"lexemeIds": [
+"fr-lex-00007",
+"fr-lex-00121",
+"fr-lex-00053",
+"fr-lex-00013",
+"fr-lex-00141"
+],
+"grammarIds": [
+"fr-gram-er-verbs"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "fr-lex-00121",
+"surfaceForm": "pense",
+"tokenIndex": 1
+},
+{
+"lexemeId": "fr-lex-00141",
+"surfaceForm": "facile",
+"tokenIndex": 4
+}
+]
+},
+{
+"id": "fr-sent-00078",
+"text": "Je cherche mon chien, mais je ne le trouve pas.",
+"translation": "I am looking for my dog, but I cannot find it.",
+"lexemeIds": [
+"fr-lex-00007",
+"fr-lex-00123",
+"fr-lex-00059",
+"fr-lex-00034",
+"fr-lex-00055",
+"fr-lex-00049",
+"fr-lex-00122"
+],
+"grammarIds": [
+"fr-gram-negation",
+"fr-gram-object-pronouns",
+"fr-gram-er-verbs"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "fr-lex-00123",
+"surfaceForm": "cherche",
+"tokenIndex": 1
+},
+{
+"lexemeId": "fr-lex-00122",
+"surfaceForm": "trouve",
+"tokenIndex": 8
+}
+]
+},
+{
+"id": "fr-sent-00079",
+"text": "Il arrive toujours à cinq heures.",
+"translation": "He always arrives at five o'clock.",
+"lexemeIds": [
+"fr-lex-00009",
+"fr-lex-00125",
+"fr-lex-00144",
+"fr-lex-00045",
+"fr-lex-00075",
+"fr-lex-00083"
+],
+"grammarIds": [
+"fr-gram-er-verbs",
+"fr-gram-numbers-time"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "fr-lex-00125",
+"surfaceForm": "arrive",
+"tokenIndex": 1
+},
+{
+"lexemeId": "fr-lex-00144",
+"surfaceForm": "toujours",
+"tokenIndex": 2
+}
+]
+},
+{
+"id": "fr-sent-00080",
+"text": "Tu restes ici ou tu viens avec nous ?",
+"translation": "Are you staying here or are you coming with us?",
+"lexemeIds": [
+"fr-lex-00008",
+"fr-lex-00127",
+"fr-lex-00147",
+"fr-lex-00066",
+"fr-lex-00048",
+"fr-lex-00011"
+],
+"grammarIds": [
+"fr-gram-questions",
+"fr-gram-er-verbs"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "fr-lex-00127",
+"surfaceForm": "restes",
+"tokenIndex": 1
+},
+{
+"lexemeId": "fr-lex-00147",
+"surfaceForm": "ici",
+"tokenIndex": 2
+}
+]
+},
+{
+"id": "fr-sent-00081",
+"text": "Les enfants jouent souvent dans la rue.",
+"translation": "The children often play in the street.",
+"lexemeIds": [
+"fr-lex-00049",
+"fr-lex-00091",
+"fr-lex-00128",
+"fr-lex-00145",
+"fr-lex-00047",
+"fr-lex-00105"
+],
+"grammarIds": [
+"fr-gram-er-verbs",
+"fr-gram-articles"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "fr-lex-00128",
+"surfaceForm": "jouent",
+"tokenIndex": 2
+},
+{
+"lexemeId": "fr-lex-00145",
+"surfaceForm": "souvent",
+"tokenIndex": 3
+}
+]
+},
+{
+"id": "fr-sent-00082",
+"text": "Je finis mon travail et je choisis un restaurant.",
+"translation": "I finish my work and I choose a restaurant.",
+"lexemeIds": [
+"fr-lex-00007",
+"fr-lex-00129",
+"fr-lex-00059",
+"fr-lex-00051",
+"fr-lex-00130",
+"fr-lex-00050",
+"fr-lex-00104"
+],
+"grammarIds": [
+"fr-gram-ir-verbs"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "fr-lex-00129",
+"surfaceForm": "finis",
+"tokenIndex": 1
+},
+{
+"lexemeId": "fr-lex-00130",
+"surfaceForm": "choisis",
+"tokenIndex": 6
+}
+]
+},
+{
+"id": "fr-sent-00083",
+"text": "Je ne me lève jamais à cinq heures.",
+"translation": "I never get up at five o'clock.",
+"lexemeIds": [
+"fr-lex-00007",
+"fr-lex-00131",
+"fr-lex-00146",
+"fr-lex-00045",
+"fr-lex-00075",
+"fr-lex-00083"
+],
+"grammarIds": [
+"fr-gram-reflexive-verbs",
+"fr-gram-negation"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "fr-lex-00131",
+"surfaceForm": "lève",
+"tokenIndex": 3
+},
+{
+"lexemeId": "fr-lex-00146",
+"surfaceForm": "jamais",
+"tokenIndex": 4
+}
+]
+},
+{
+"id": "fr-sent-00084",
+"text": "Il fait froid et il y a de la pluie.",
+"translation": "It is cold and there is rain.",
+"lexemeIds": [
+"fr-lex-00009",
+"fr-lex-00016",
+"fr-lex-00134",
+"fr-lex-00051",
+"fr-lex-00014",
+"fr-lex-00046",
+"fr-lex-00049",
+"fr-lex-00132"
+],
+"grammarIds": [],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "fr-lex-00134",
+"surfaceForm": "froid",
+"tokenIndex": 2
+},
+{
+"lexemeId": "fr-lex-00132",
+"surfaceForm": "pluie",
+"tokenIndex": 9
+}
+]
+},
+{
+"id": "fr-sent-00085",
+"text": "Aujourd'hui, il fait chaud et il y a du soleil.",
+"translation": "Today it is hot and sunny.",
+"lexemeIds": [
+"fr-lex-00078",
+"fr-lex-00009",
+"fr-lex-00016",
+"fr-lex-00135",
+"fr-lex-00051",
+"fr-lex-00014",
+"fr-lex-00133"
+],
+"grammarIds": [],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "fr-lex-00135",
+"surfaceForm": "chaud",
+"tokenIndex": 3
+},
+{
+"lexemeId": "fr-lex-00133",
+"surfaceForm": "soleil",
+"tokenIndex": 9
+}
+]
+},
+{
+"id": "fr-sent-00086",
+"text": "La jeune femme a une nouvelle maison.",
+"translation": "The young woman has a new house.",
+"lexemeIds": [
+"fr-lex-00049",
+"fr-lex-00138",
+"fr-lex-00025",
+"fr-lex-00014",
+"fr-lex-00050",
+"fr-lex-00136",
+"fr-lex-00029"
+],
+"grammarIds": [
+"fr-gram-adjective-agreement",
+"fr-gram-etre-avoir",
+"fr-gram-articles"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "fr-lex-00138",
+"surfaceForm": "jeune",
+"tokenIndex": 1
+},
+{
+"lexemeId": "fr-lex-00136",
+"surfaceForm": "nouvelle",
+"tokenIndex": 5
+}
+]
+},
+{
+"id": "fr-sent-00087",
+"text": "Le temps est mauvais, mais je suis content.",
+"translation": "The weather is bad, but I am happy.",
+"lexemeIds": [
+"fr-lex-00049",
+"fr-lex-00031",
+"fr-lex-00013",
+"fr-lex-00140",
+"fr-lex-00055",
+"fr-lex-00007",
+"fr-lex-00143"
+],
+"grammarIds": [
+"fr-gram-etre-avoir",
+"fr-gram-adjective-agreement"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "fr-lex-00140",
+"surfaceForm": "mauvais",
+"tokenIndex": 3
+},
+{
+"lexemeId": "fr-lex-00143",
+"surfaceForm": "content",
+"tokenIndex": 7
+}
+]
+},
+{
+"id": "fr-sent-00088",
+"text": "C'est encore difficile, mais j'aime cette langue.",
+"translation": "It is still difficult, but I love this language.",
+"lexemeIds": [
+"fr-lex-00013",
+"fr-lex-00149",
+"fr-lex-00142",
+"fr-lex-00055",
+"fr-lex-00007",
+"fr-lex-00024",
+"fr-lex-00052",
+"fr-lex-00036"
+],
+"grammarIds": [
+"fr-gram-er-verbs"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "fr-lex-00149",
+"surfaceForm": "encore",
+"tokenIndex": 1
+},
+{
+"lexemeId": "fr-lex-00142",
+"surfaceForm": "difficile",
+"tokenIndex": 2
+}
+]
+},
+{
+"id": "fr-sent-00089",
+"text": "Il est peut-être là, dans le magasin.",
+"translation": "He is maybe there, in the shop.",
+"lexemeIds": [
+"fr-lex-00009",
+"fr-lex-00013",
+"fr-lex-00150",
+"fr-lex-00148",
+"fr-lex-00047",
+"fr-lex-00049",
+"fr-lex-00107"
+],
+"grammarIds": [
+"fr-gram-prepositions-places",
+"fr-gram-etre-avoir"
+],
+"cefr": "a1",
+"clozeTargets": [
+{
+"lexemeId": "fr-lex-00150",
+"surfaceForm": "peut-être",
+"tokenIndex": 2
+},
+{
+"lexemeId": "fr-lex-00148",
+"surfaceForm": "là",
+"tokenIndex": 3
+}
+]
+}
+]
+}

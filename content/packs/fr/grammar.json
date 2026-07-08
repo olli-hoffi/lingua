@@ -1,0 +1,4005 @@
+[
+  {
+    "id": "fr-gram-subject-pronouns",
+    "lang": "fr",
+    "cefr": "a1",
+    "title": "Subject pronouns",
+    "explanationMd": "Every French verb needs a stated subject. The pronouns are **je** (I), **tu** (you, informal), **il/elle** (he/she/it), **nous** (we), **vous** (you, formal or plural), **ils/elles** (they). Use **vous** with strangers and groups; **tu** with friends, family, and children. **Je** shortens to **j'** before a vowel sound: *j'aime*, *j'habite*.",
+    "patterns": ["je / tu / il / elle / nous / vous / ils / elles", "je -> j' + vowel"],
+    "prereqIds": [],
+    "examples": [
+      { "text": "Je parle français.", "translation": "I speak French." },
+      { "text": "Vous êtes le professeur.", "translation": "You are the teacher.", "note": "vous = polite form" },
+      { "text": "J'aime mon chien.", "translation": "I love my dog.", "note": "je becomes j' before a vowel" }
+    ],
+    "exercises": [
+      { "type": "mc", "prompt": "Which pronoun do you use with a stranger?", "options": ["vous", "tu", "il"], "correctIndex": 0, "feedback": "vous is the polite form for people you do not know well." },
+      { "type": "mc", "prompt": "\"___ sommes amis.\" Which pronoun fits?", "options": ["Nous", "Je", "Tu"], "correctIndex": 0 },
+      { "type": "fillBlank", "textWithBlank": "___ parle avec Marie.", "answers": ["il", "elle", "je"], "hint": "any singular subject pronoun that fits parle" },
+      { "type": "mc", "prompt": "How does \"je\" change before a vowel?", "options": ["it becomes j'", "it stays je", "it becomes ju"], "correctIndex": 0 },
+      { "type": "ordering", "tokens": ["Elle", "peut", "venir", "demain"], "answer": "Elle peut venir demain" },
+      { "type": "transformation", "instruction": "Replace the name with a pronoun.", "prompt": "Paul est grand.", "answers": ["Il est grand.", "Il est grand"] }
+    ]
+  },
+  {
+    "id": "fr-gram-etre-avoir",
+    "lang": "fr",
+    "cefr": "a1",
+    "title": "être and avoir (present)",
+    "explanationMd": "The two most common verbs are irregular. **être** (to be): je suis, tu es, il/elle est, nous sommes, vous êtes, ils/elles sont. **avoir** (to have): j'ai, tu as, il/elle a, nous avons, vous avez, ils/elles ont. French uses **avoir** where English uses *to be* in set phrases like *j'ai faim* (I am hungry) and in **il y a** (there is / there are).",
+    "patterns": ["je suis / tu es / il est", "j'ai / tu as / il a", "il y a"],
+    "prereqIds": ["fr-gram-subject-pronouns"],
+    "examples": [
+      { "text": "Je suis Paul.", "translation": "I am Paul." },
+      { "text": "Tu as un chat.", "translation": "You have a cat." },
+      { "text": "Il y a beaucoup d'eau.", "translation": "There is a lot of water." }
+    ],
+    "exercises": [
+      { "type": "fillBlank", "textWithBlank": "Je ___ Paul.", "answers": ["suis"], "hint": "être, first person" },
+      { "type": "fillBlank", "textWithBlank": "Tu ___ un chien.", "answers": ["as"], "hint": "avoir, second person" },
+      { "type": "mc", "prompt": "Nous ___ amis.", "options": ["sommes", "sont", "êtes"], "correctIndex": 0 },
+      { "type": "mc", "prompt": "Which verb: \"Ils ___ une maison.\"", "options": ["ont", "sont", "avez"], "correctIndex": 0, "feedback": "avoir: ils ont. sont is from être." },
+      { "type": "ordering", "tokens": ["Vous", "êtes", "le", "professeur"], "answer": "Vous êtes le professeur" },
+      { "type": "transformation", "instruction": "Change the subject to \"nous\".", "prompt": "J'ai un chat.", "answers": ["Nous avons un chat.", "Nous avons un chat"] }
+    ]
+  },
+  {
+    "id": "fr-gram-articles",
+    "lang": "fr",
+    "cefr": "a1",
+    "title": "Articles: le, la, un, une",
+    "explanationMd": "Every French noun has a gender. Definite (*the*): **le** + masculine (*le chien*), **la** + feminine (*la maison*), **l'** before a vowel (*l'eau*), **les** + plural. Indefinite (*a/an*): **un** + masculine (*un ami*), **une** + feminine (*une ville*), **des** + plural. Learn each noun together with its article; the article is part of the word.",
+    "patterns": ["le / la / l' / les", "un / une / des"],
+    "prereqIds": [],
+    "examples": [
+      { "text": "Le chat boit de l'eau.", "translation": "The cat is drinking water." },
+      { "text": "J'habite dans une grande ville.", "translation": "I live in a big city." },
+      { "text": "La femme parle avec un ami.", "translation": "The woman is talking with a friend." }
+    ],
+    "exercises": [
+      { "type": "mc", "prompt": "___ maison (the house)", "options": ["La", "Le", "Les"], "correctIndex": 0 },
+      { "type": "mc", "prompt": "___ chien (a dog)", "options": ["Un", "Une", "Des"], "correctIndex": 0 },
+      { "type": "fillBlank", "textWithBlank": "Il y a beaucoup d'eau dans ___ maison.", "answers": ["la"], "hint": "maison is feminine" },
+      { "type": "mc", "prompt": "What happens to le/la before a vowel?", "options": ["they become l'", "they stay the same", "they become les"], "correctIndex": 0 },
+      { "type": "ordering", "tokens": ["Le", "petit", "chien", "mange"], "answer": "Le petit chien mange" },
+      { "type": "transformation", "instruction": "Make the noun indefinite (a/an).", "prompt": "le jour", "answers": ["un jour"] }
+    ]
+  },
+  {
+    "id": "fr-gram-er-verbs",
+    "lang": "fr",
+    "cefr": "a1",
+    "title": "Present tense: -er verbs",
+    "explanationMd": "Most French verbs end in **-er** and share one pattern. Remove **-er**, add: je **-e**, tu **-es**, il/elle **-e**, nous **-ons**, vous **-ez**, ils/elles **-ent**. So *parler* gives: je parle, tu parles, il parle, nous parlons, vous parlez, ils parlent. The -e, -es and -ent endings sound identical; you hear the difference in nous (-ons) and vous (-ez). *Manger* keeps its e in nous: *nous mangeons*.",
+    "patterns": ["-e / -es / -e / -ons / -ez / -ent"],
+    "prereqIds": ["fr-gram-subject-pronouns"],
+    "examples": [
+      { "text": "Je parle français.", "translation": "I speak French." },
+      { "text": "Nous mangeons du pain.", "translation": "We are eating some bread.", "note": "manger keeps the e: mangeons" },
+      { "text": "Elle habite avec une amie.", "translation": "She lives with a friend." }
+    ],
+    "exercises": [
+      { "type": "fillBlank", "textWithBlank": "Tu ___ très bien. (parler)", "answers": ["parles"], "hint": "tu ending: -es" },
+      { "type": "fillBlank", "textWithBlank": "Nous ___ deux langues. (parler)", "answers": ["parlons"], "hint": "nous ending: -ons" },
+      { "type": "mc", "prompt": "Vous ___ français ?", "options": ["parlez", "parles", "parlent"], "correctIndex": 0 },
+      { "type": "mc", "prompt": "Which is correct for \"nous\" + manger?", "options": ["mangeons", "mangons", "mangez"], "correctIndex": 0, "feedback": "manger keeps the e before -ons: mangeons." },
+      { "type": "ordering", "tokens": ["J'aime", "mon", "chien"], "answer": "J'aime mon chien" },
+      { "type": "transformation", "instruction": "Conjugate for \"elle\".", "prompt": "habiter dans une grande ville", "answers": ["Elle habite dans une grande ville.", "Elle habite dans une grande ville"] }
+    ]
+  },
+  {
+    "id": "fr-gram-negation",
+    "lang": "fr",
+    "cefr": "a1",
+    "title": "Negation: ne ... pas",
+    "explanationMd": "To negate a verb, wrap it with **ne ... pas**: *Je sais* becomes *Je **ne** sais **pas***. **Ne** shortens to **n'** before a vowel: *Je **n'**ai **pas** le temps*. In casual speech the *ne* often disappears (*je sais pas*), but always write both parts. After pas, *un/une/du* usually become **de**: *Je n'ai pas **de** chien*.",
+    "patterns": ["ne + verb + pas", "n' + vowel", "pas de + noun"],
+    "prereqIds": ["fr-gram-er-verbs"],
+    "examples": [
+      { "text": "Je ne sais pas.", "translation": "I do not know." },
+      { "text": "Je n'ai pas le temps.", "translation": "I do not have time.", "note": "ne becomes n' before a vowel" }
+    ],
+    "exercises": [
+      { "type": "fillBlank", "textWithBlank": "Je ___ sais pas.", "answers": ["ne"], "hint": "first half of the negation" },
+      { "type": "fillBlank", "textWithBlank": "Elle ne parle ___ français.", "answers": ["pas"], "hint": "second half of the negation" },
+      { "type": "ordering", "tokens": ["Je", "ne", "sais", "pas"], "answer": "Je ne sais pas" },
+      { "type": "mc", "prompt": "Negate: \"J'ai le temps.\"", "options": ["Je n'ai pas le temps.", "Je ne ai pas le temps.", "J'ai ne pas le temps."], "correctIndex": 0, "feedback": "ne + vowel contracts to n'." },
+      { "type": "transformation", "instruction": "Negate the sentence.", "prompt": "Tu parles français.", "answers": ["Tu ne parles pas français.", "Tu ne parles pas français"] },
+      { "type": "mc", "prompt": "\"Je n'ai pas ___ chien.\" What replaces un after pas?", "options": ["de", "un", "du"], "correctIndex": 0 }
+    ]
+  },
+  {
+    "id": "fr-gram-questions",
+    "lang": "fr",
+    "cefr": "a1",
+    "title": "Asking questions",
+    "explanationMd": "Three ways, from casual to formal. Rising intonation: *Tu parles français ?* Add **est-ce que** in front: *Est-ce que tu parles français ?* Inversion (formal): *Parles-tu français ?* Question words go first: **où** (where), **quand** (when), **pourquoi** (why), **comment** (how), **qui** (who), **que/quoi** (what), **combien** (how much). In everyday speech, est-ce que plus a question word covers almost everything: *Où est-ce que tu habites ?*",
+    "patterns": ["est-ce que + sentence", "question word + est-ce que", "inversion: verbe-sujet"],
+    "prereqIds": ["fr-gram-er-verbs"],
+    "examples": [
+      { "text": "Est-ce que tu veux du café ?", "translation": "Do you want some coffee?" },
+      { "text": "Où est-ce que tu habites ?", "translation": "Where do you live?" },
+      { "text": "Comment allez-vous ?", "translation": "How are you?", "note": "formal inversion" }
+    ],
+    "exercises": [
+      { "type": "mc", "prompt": "Which word asks \"where\"?", "options": ["où", "quand", "qui"], "correctIndex": 0 },
+      { "type": "fillBlank", "textWithBlank": "___ est-ce que tu habites ?", "answers": ["où"], "hint": "asking about a place" },
+      { "type": "ordering", "tokens": ["Est-ce", "que", "tu", "veux", "du", "café"], "answer": "Est-ce que tu veux du café" },
+      { "type": "transformation", "instruction": "Turn into a question with est-ce que.", "prompt": "Tu parles français.", "answers": ["Est-ce que tu parles français ?", "Est-ce que tu parles français?", "Est-ce que tu parles français"] },
+      { "type": "mc", "prompt": "\"Combien\" asks about...", "options": ["quantity or price", "time", "manner"], "correctIndex": 0 },
+      { "type": "fillBlank", "textWithBlank": "___ est-ce que tu manges ? Maintenant.", "answers": ["quand"], "hint": "asking about time" }
+    ]
+  },
+  {
+    "id": "fr-gram-possessives",
+    "lang": "fr",
+    "cefr": "a1",
+    "title": "Possessives: mon, ma, mes",
+    "explanationMd": "Possessives agree with the THING owned, not the owner: **mon** chien (m), **ma** maison (f), **mes** amis (pl). The full set: mon/ma/mes (my), ton/ta/tes (your, informal), son/sa/ses (his or her: *sa maison* can mean his or her house), notre/nos (our), votre/vos (your, formal or plural), leur/leurs (their). One catch: before a vowel sound, feminine words take mon/ton/son: *mon amie*.",
+    "patterns": ["mon / ma / mes", "son = his OR her", "mon + feminine starting with a vowel"],
+    "prereqIds": ["fr-gram-articles"],
+    "examples": [
+      { "text": "J'aime mon chien.", "translation": "I love my dog." },
+      { "text": "Sa maison est grande.", "translation": "His (or her) house is big." },
+      { "text": "Mon amie habite à Paris.", "translation": "My friend (f) lives in Paris.", "note": "mon before a vowel, even for feminine words" }
+    ],
+    "exercises": [
+      { "type": "mc", "prompt": "___ maison (my house)", "options": ["Ma", "Mon", "Mes"], "correctIndex": 0 },
+      { "type": "fillBlank", "textWithBlank": "J'aime ___ chien. (my)", "answers": ["mon"], "hint": "chien is masculine" },
+      { "type": "mc", "prompt": "\"Sa ville\" means...", "options": ["his or her city", "only her city", "only his city"], "correctIndex": 0 },
+      { "type": "ordering", "tokens": ["Sa", "maison", "est", "grande"], "answer": "Sa maison est grande" },
+      { "type": "transformation", "instruction": "Replace the article with \"my\".", "prompt": "la langue", "answers": ["ma langue"] },
+      { "type": "mc", "prompt": "\"my friend (f, amie)\" is...", "options": ["mon amie", "ma amie", "mes amie"], "correctIndex": 0, "feedback": "Before a vowel sound, mon replaces ma." }
+    ]
+  },
+  {
+    "id": "fr-gram-adjective-agreement",
+    "lang": "fr",
+    "cefr": "a1",
+    "title": "Adjective agreement",
+    "explanationMd": "Adjectives match their noun in gender and number: add **-e** for feminine (*grand -> grande*), **-s** for plural (*grands, grandes*). Adjectives already ending in -e stay the same (*rouge*). Most adjectives FOLLOW the noun: *une ville importante*. A small set of short, common ones go BEFORE: beau, bon, grand, petit, jeune, vieux, nouveau (*un petit chien, une bonne idée*).",
+    "patterns": ["+e (feminine), +s (plural)", "BAGS adjectives go before the noun"],
+    "prereqIds": ["fr-gram-articles"],
+    "examples": [
+      { "text": "Elle est petite.", "translation": "She is small." },
+      { "text": "J'habite dans une grande ville.", "translation": "I live in a big city.", "note": "grand + e: ville is feminine" },
+      { "text": "C'est un bon jour.", "translation": "It is a good day." }
+    ],
+    "exercises": [
+      { "type": "fillBlank", "textWithBlank": "La maison est ___. (grand)", "answers": ["grande"], "hint": "maison is feminine" },
+      { "type": "mc", "prompt": "\"the small cities\" = les ___ villes", "options": ["petites", "petits", "petite"], "correctIndex": 0 },
+      { "type": "transformation", "instruction": "Make the adjective agree.", "prompt": "une femme (bon)", "answers": ["une bonne femme"] },
+      { "type": "ordering", "tokens": ["C'est", "une", "belle", "langue"], "answer": "C'est une belle langue" },
+      { "type": "mc", "prompt": "Where does \"petit\" go?", "options": ["before the noun", "after the noun", "at the end of the sentence"], "correctIndex": 0 },
+      { "type": "fillBlank", "textWithBlank": "Les chiens sont ___. (grand)", "answers": ["grands"], "hint": "masculine plural" }
+    ]
+  },
+  {
+    "id": "fr-gram-prepositions-places",
+    "lang": "fr",
+    "cefr": "a1",
+    "title": "Places: à, en, au, chez",
+    "explanationMd": "For cities use **à**: *à Paris*. For countries it depends on gender: **en** France (f), **au** Maroc (m), **aux** Pays-Bas (pl). For someone's home or shop use **chez**: *chez moi, chez le médecin*. General location uses **dans** (inside) or **sur** (on): *dans la maison, sur la table*. Direction and location use the same word: *Je vais à Paris. J'habite à Paris.*",
+    "patterns": ["à + ville", "en / au / aux + pays", "chez + personne"],
+    "prereqIds": [],
+    "examples": [
+      { "text": "Nous allons à Paris maintenant.", "translation": "We are going to Paris now." },
+      { "text": "J'habite en France.", "translation": "I live in France." },
+      { "text": "Le chat est dans la maison.", "translation": "The cat is in the house." }
+    ],
+    "exercises": [
+      { "type": "fillBlank", "textWithBlank": "Je vais ___ Paris.", "answers": ["à"], "hint": "cities" },
+      { "type": "mc", "prompt": "\"in France\" =", "options": ["en France", "à France", "au France"], "correctIndex": 0 },
+      { "type": "mc", "prompt": "\"at my place\" =", "options": ["chez moi", "à moi", "dans moi"], "correctIndex": 0 },
+      { "type": "ordering", "tokens": ["Le", "chat", "est", "dans", "la", "maison"], "answer": "Le chat est dans la maison" },
+      { "type": "fillBlank", "textWithBlank": "Il habite ___ Maroc.", "answers": ["au"], "hint": "masculine country" },
+      { "type": "transformation", "instruction": "Say where you live: use à.", "prompt": "habiter / Lyon (je)", "answers": ["J'habite à Lyon.", "J'habite à Lyon"] }
+    ]
+  },
+  {
+    "id": "fr-gram-numbers-time",
+    "lang": "fr",
+    "cefr": "a1",
+    "title": "Numbers and telling time",
+    "explanationMd": "Learn 1-20 as words: un, deux, trois, quatre, cinq, six, sept, huit, neuf, dix, onze, douze, treize, quatorze, quinze, seize, dix-sept, dix-huit, dix-neuf, vingt. Tens: trente, quarante, cinquante, soixante; then it gets quirky: 70 = soixante-dix, 80 = quatre-vingts, 90 = quatre-vingt-dix. Time uses **il est ... heures**: *Il est trois heures* (3:00), *et demie* (half past), *et quart* (quarter past), *moins le quart* (quarter to).",
+    "patterns": ["il est X heures", "et demie / et quart / moins le quart"],
+    "prereqIds": [],
+    "examples": [
+      { "text": "Il est trois heures.", "translation": "It is three o'clock." },
+      { "text": "Il est huit heures et demie.", "translation": "It is half past eight." },
+      { "text": "J'ai deux chiens.", "translation": "I have two dogs." }
+    ],
+    "exercises": [
+      { "type": "mc", "prompt": "How do you say 70?", "options": ["soixante-dix", "septante", "soixante-sept"], "correctIndex": 0 },
+      { "type": "fillBlank", "textWithBlank": "Il est trois ___.", "answers": ["heures"], "hint": "telling time" },
+      { "type": "mc", "prompt": "\"half past eight\" =", "options": ["huit heures et demie", "huit heures et quart", "huit heures moins le quart"], "correctIndex": 0 },
+      { "type": "ordering", "tokens": ["Il", "est", "trois", "heures"], "answer": "Il est trois heures" },
+      { "type": "mc", "prompt": "quatre-vingt-dix =", "options": ["90", "80", "70"], "correctIndex": 0 },
+      { "type": "transformation", "instruction": "Write the number as a word.", "prompt": "3", "answers": ["trois"] }
+    ]
+  },
+  {
+    "id": "fr-gram-ir-verbs",
+    "lang": "fr",
+    "cefr": "a2",
+    "title": "Present tense: -ir verbs",
+    "explanationMd": "Regular **-ir** verbs like *finir* (to finish) and *choisir* (to choose) share this pattern: je fin**is**, tu fin**is**, il fin**it**, nous fin**issons**, vous fin**issez**, ils fin**issent**. The plural forms grow an **-iss-**: that is the signature of this group. Common members: finir, choisir, réussir (to succeed), grandir (to grow). Beware: some -ir verbs like *partir* and *dormir* follow a different, shorter pattern (*je pars, je dors*).",
+    "patterns": ["-is / -is / -it / -issons / -issez / -issent"],
+    "prereqIds": ["fr-gram-er-verbs"],
+    "examples": [
+      { "text": "Je finis mon café.", "translation": "I am finishing my coffee." },
+      { "text": "Nous choisissons un bon jour.", "translation": "We are choosing a good day.", "note": "-iss- appears in the plural" }
+    ],
+    "exercises": [
+      { "type": "fillBlank", "textWithBlank": "Je ___ mon café. (finir)", "answers": ["finis"], "hint": "first person" },
+      { "type": "fillBlank", "textWithBlank": "Nous ___ un livre. (choisir)", "answers": ["choisissons"], "hint": "nous form has -iss-" },
+      { "type": "mc", "prompt": "Ils ___ leur travail. (finir)", "options": ["finissent", "finit", "finissez"], "correctIndex": 0 },
+      { "type": "ordering", "tokens": ["Je", "finis", "mon", "café"], "answer": "Je finis mon café" },
+      { "type": "mc", "prompt": "Which verb does NOT follow the finir pattern?", "options": ["partir", "choisir", "réussir"], "correctIndex": 0, "feedback": "partir is irregular: je pars." },
+      { "type": "transformation", "instruction": "Conjugate for \"vous\".", "prompt": "finir le travail", "answers": ["Vous finissez le travail.", "Vous finissez le travail"] }
+    ]
+  },
+  {
+    "id": "fr-gram-aller-futur",
+    "lang": "fr",
+    "cefr": "a2",
+    "title": "Near future: aller + infinitive",
+    "explanationMd": "The everyday future is **aller** (conjugated) plus an infinitive, exactly like English \"going to\": *Je **vais manger*** (I am going to eat), *Nous **allons parler*** (we are going to talk). Negation wraps only around aller: *Je **ne** vais **pas** manger*. This form covers most future needs in conversation; the one-word future tense (je mangerai) can wait until later.",
+    "patterns": ["aller (conjugué) + infinitif", "ne + aller + pas + infinitif"],
+    "prereqIds": ["fr-gram-er-verbs"],
+    "examples": [
+      { "text": "Je vais manger maintenant.", "translation": "I am going to eat now." },
+      { "text": "Elle va parler avec un ami.", "translation": "She is going to talk with a friend." },
+      { "text": "Nous n'allons pas venir.", "translation": "We are not going to come." }
+    ],
+    "exercises": [
+      { "type": "fillBlank", "textWithBlank": "Je ___ manger. (aller)", "answers": ["vais"], "hint": "first person of aller" },
+      { "type": "transformation", "instruction": "Put into the near future with aller.", "prompt": "Je mange du pain.", "answers": ["Je vais manger du pain.", "Je vais manger du pain"] },
+      { "type": "mc", "prompt": "\"They are going to drink water\" =", "options": ["Ils vont boire de l'eau.", "Ils boivent de l'eau.", "Ils vont boivent de l'eau."], "correctIndex": 0 },
+      { "type": "ordering", "tokens": ["Elle", "va", "parler", "avec", "un", "ami"], "answer": "Elle va parler avec un ami" },
+      { "type": "fillBlank", "textWithBlank": "Nous ___ voir la ville. (aller)", "answers": ["allons"], "hint": "nous form" },
+      { "type": "mc", "prompt": "Negate: \"Je vais manger.\"", "options": ["Je ne vais pas manger.", "Je vais ne pas manger.", "Je ne mange pas aller."], "correctIndex": 0 }
+    ]
+  },
+  {
+    "id": "fr-gram-passe-compose-avoir",
+    "lang": "fr",
+    "cefr": "a2",
+    "title": "Passé composé with avoir",
+    "explanationMd": "The main past tense: **avoir** (present) + past participle. Participles: -er verbs -> **-é** (mangé), -ir verbs -> **-i** (fini), plus irregulars to memorize: eu (avoir), été (être), fait (faire), bu (boire), vu (voir), voulu, pu, su. *J'**ai mangé*** = I ate / I have eaten. Negation wraps avoir: *Je **n'**ai **pas** mangé*. Time markers like hier (yesterday) and ce matin usually signal it.",
+    "patterns": ["avoir + participe passé", "-er -> -é, -ir -> -i", "ne + avoir + pas + participe"],
+    "prereqIds": ["fr-gram-etre-avoir"],
+    "examples": [
+      { "text": "J'ai mangé du pain.", "translation": "I ate some bread." },
+      { "text": "Elle a fini son café.", "translation": "She finished her coffee." },
+      { "text": "Nous n'avons pas vu le chat.", "translation": "We did not see the cat." }
+    ],
+    "exercises": [
+      { "type": "fillBlank", "textWithBlank": "J'ai ___ du pain. (manger)", "answers": ["mangé", "mange"], "hint": "past participle of an -er verb" },
+      { "type": "mc", "prompt": "The participle of \"boire\" is...", "options": ["bu", "boi", "boiré"], "correctIndex": 0 },
+      { "type": "transformation", "instruction": "Put into the passé composé.", "prompt": "Je mange du pain.", "answers": ["J'ai mangé du pain.", "J'ai mangé du pain"] },
+      { "type": "ordering", "tokens": ["Elle", "a", "fini", "son", "café"], "answer": "Elle a fini son café" },
+      { "type": "fillBlank", "textWithBlank": "Nous n'avons ___ vu le chat.", "answers": ["pas"], "hint": "negation" },
+      { "type": "mc", "prompt": "\"faire\" in the passé composé is...", "options": ["fait", "faisé", "fu"], "correctIndex": 0 }
+    ]
+  },
+  {
+    "id": "fr-gram-passe-compose-etre",
+    "lang": "fr",
+    "cefr": "a2",
+    "title": "Passé composé with être",
+    "explanationMd": "A small family of movement and change verbs uses **être** instead of avoir: aller, venir, arriver, partir, entrer, sortir, monter, descendre, rester, tomber, naître, mourir, retourner (plus all reflexives). With être the participle agrees like an adjective: *Elle est allé**e***, *Ils sont parti**s***. Everything else keeps avoir. When in doubt: movement from A to B or a life change usually means être.",
+    "patterns": ["être + participe (accord)", "aller/venir/partir/arriver..."],
+    "prereqIds": ["fr-gram-passe-compose-avoir"],
+    "examples": [
+      { "text": "Elle est allée à Paris.", "translation": "She went to Paris.", "note": "allée agrees with elle" },
+      { "text": "Nous sommes venus hier.", "translation": "We came yesterday." },
+      { "text": "Il est resté à la maison.", "translation": "He stayed home." }
+    ],
+    "exercises": [
+      { "type": "mc", "prompt": "Which verb takes être in the past?", "options": ["aller", "manger", "voir"], "correctIndex": 0 },
+      { "type": "fillBlank", "textWithBlank": "Elle est ___ à Paris. (aller)", "answers": ["allée", "allee"], "hint": "the participle agrees with elle" },
+      { "type": "transformation", "instruction": "Put into the passé composé.", "prompt": "Nous venons à la maison.", "answers": ["Nous sommes venus à la maison.", "Nous sommes venus à la maison"] },
+      { "type": "ordering", "tokens": ["Il", "est", "resté", "à", "la", "maison"], "answer": "Il est resté à la maison" },
+      { "type": "mc", "prompt": "\"Ils sont ___.\" (partir)", "options": ["partis", "parti", "partez"], "correctIndex": 0, "feedback": "Plural subject: the participle takes -s." },
+      { "type": "mc", "prompt": "Why \"J'ai mangé\" but \"Je suis allé\"?", "options": ["movement verbs take être", "manger is irregular", "no reason, memorize each"], "correctIndex": 0 }
+    ]
+  },
+  {
+    "id": "fr-gram-de-partitif",
+    "lang": "fr",
+    "cefr": "a2",
+    "title": "The partitive: du, de la, des",
+    "explanationMd": "For \"some\" quantity of something uncountable, French needs an article: **du** pain (m), **de la** confiture (f), **de l'**eau (vowel), **des** fruits (pl). After a negation they all collapse to **de**: *Je n'ai pas **de** pain*. After quantity words too: *beaucoup **de** pain, un peu **d'**eau*. English drops the word entirely (\"I eat bread\"); French never does: *Je mange **du** pain*.",
+    "patterns": ["du / de la / de l' / des", "pas de / beaucoup de"],
+    "prereqIds": ["fr-gram-articles"],
+    "examples": [
+      { "text": "Je veux du pain.", "translation": "I want some bread." },
+      { "text": "Ils boivent de l'eau.", "translation": "They are drinking water." },
+      { "text": "Il y a beaucoup d'eau.", "translation": "There is a lot of water.", "note": "quantity words take plain de" }
+    ],
+    "exercises": [
+      { "type": "fillBlank", "textWithBlank": "Je mange ___ pain.", "answers": ["du"], "hint": "pain is masculine" },
+      { "type": "mc", "prompt": "\"some water\" =", "options": ["de l'eau", "du eau", "de la eau"], "correctIndex": 0 },
+      { "type": "fillBlank", "textWithBlank": "Je n'ai pas ___ pain.", "answers": ["de"], "hint": "after a negation" },
+      { "type": "ordering", "tokens": ["Je", "veux", "du", "pain"], "answer": "Je veux du pain" },
+      { "type": "mc", "prompt": "\"beaucoup ___ eau\"", "options": ["d'", "de l'", "du"], "correctIndex": 0 },
+      { "type": "transformation", "instruction": "Negate the sentence (watch the article).", "prompt": "Je mange du pain.", "answers": ["Je ne mange pas de pain.", "Je ne mange pas de pain"] }
+    ]
+  },
+  {
+    "id": "fr-gram-imperative",
+    "lang": "fr",
+    "cefr": "a2",
+    "title": "The imperative",
+    "explanationMd": "Commands drop the subject pronoun: *Parle !* (speak, informal), *Parlez !* (formal or plural), *Parlons !* (let's speak). For -er verbs the tu form loses its final -s: *tu parles -> Parle !* Negative commands wrap the verb: *Ne parle pas !* Irregular but essential: sois/soyez (be), aie/ayez (have), va (go). Softening with s'il te plaît / s'il vous plaît keeps it polite.",
+    "patterns": ["verbe sans sujet", "tu form: -er verbs drop the -s", "ne + verbe + pas"],
+    "prereqIds": ["fr-gram-er-verbs"],
+    "examples": [
+      { "text": "Parle avec elle !", "translation": "Talk to her!" },
+      { "text": "Mangeons maintenant.", "translation": "Let's eat now." },
+      { "text": "Ne bois pas cette eau !", "translation": "Do not drink that water!" }
+    ],
+    "exercises": [
+      { "type": "transformation", "instruction": "Turn into a command (tu).", "prompt": "Tu parles avec elle.", "answers": ["Parle avec elle !", "Parle avec elle!", "Parle avec elle"] },
+      { "type": "mc", "prompt": "\"Let's eat!\" =", "options": ["Mangeons !", "Mangez !", "Mange !"], "correctIndex": 0 },
+      { "type": "fillBlank", "textWithBlank": "Ne ___ pas cette eau ! (boire, tu)", "answers": ["bois"], "hint": "negative command" },
+      { "type": "ordering", "tokens": ["Ne", "parle", "pas", "maintenant"], "answer": "Ne parle pas maintenant" },
+      { "type": "mc", "prompt": "Why \"Parle !\" and not \"Parles !\"?", "options": ["-er verbs drop the -s in tu commands", "it is a spelling mistake", "parler is irregular"], "correctIndex": 0 },
+      { "type": "mc", "prompt": "The command form of être (vous) is...", "options": ["soyez", "êtes", "étez"], "correctIndex": 0 }
+    ]
+  },
+  {
+    "id": "fr-gram-object-pronouns",
+    "lang": "fr",
+    "cefr": "a2",
+    "title": "Object pronouns: le, la, lui",
+    "explanationMd": "Object pronouns go BEFORE the verb. Direct (whom/what): **me, te, le, la, nous, vous, les**: *Je **le** vois* (I see him/it). Indirect (to whom): **me, te, lui, nous, vous, leur**: *Je **lui** parle* (I talk to him/her). Note lui covers both genders. With negation: *Je ne le vois pas*. With aller + infinitive the pronoun sticks to the infinitive: *Je vais **le** manger*.",
+    "patterns": ["pronom + verbe", "le / la / les (direct)", "lui / leur (indirect)"],
+    "prereqIds": ["fr-gram-subject-pronouns"],
+    "examples": [
+      { "text": "Je le vois.", "translation": "I see him." },
+      { "text": "Elle lui parle.", "translation": "She is talking to him (or her)." },
+      { "text": "Je vais la manger.", "translation": "I am going to eat it (f)." }
+    ],
+    "exercises": [
+      { "type": "mc", "prompt": "Where does the object pronoun go?", "options": ["before the verb", "after the verb", "at the end"], "correctIndex": 0 },
+      { "type": "transformation", "instruction": "Replace \"le pain\" with a pronoun.", "prompt": "Je mange le pain.", "answers": ["Je le mange.", "Je le mange"] },
+      { "type": "fillBlank", "textWithBlank": "Elle ___ parle. (to him)", "answers": ["lui"], "hint": "indirect object" },
+      { "type": "ordering", "tokens": ["Je", "ne", "le", "vois", "pas"], "answer": "Je ne le vois pas" },
+      { "type": "mc", "prompt": "\"I see her\" =", "options": ["Je la vois.", "Je lui vois.", "Je vois la."], "correctIndex": 0 },
+      { "type": "mc", "prompt": "\"Je parle à Paul et Marie\" with a pronoun:", "options": ["Je leur parle.", "Je les parle.", "Je lui parle."], "correctIndex": 0, "feedback": "parler à -> indirect -> leur for plural." }
+    ]
+  },
+  {
+    "id": "fr-gram-comparatives",
+    "lang": "fr",
+    "cefr": "a2",
+    "title": "Comparatives and superlatives",
+    "explanationMd": "Compare with **plus ... que** (more than), **moins ... que** (less than), **aussi ... que** (as ... as): *Paris est **plus** grand **que** Lyon*. The superlative adds the article: **le/la/les plus** (the most), **le/la/les moins**: *la **plus** belle ville*. Bon is irregular: **meilleur** (better), **le meilleur** (the best); bien becomes **mieux**: *Tu parles **mieux** que moi*.",
+    "patterns": ["plus / moins / aussi ... que", "le plus + adjectif", "bon -> meilleur, bien -> mieux"],
+    "prereqIds": ["fr-gram-adjective-agreement"],
+    "examples": [
+      { "text": "Le chien est plus grand que le chat.", "translation": "The dog is bigger than the cat." },
+      { "text": "C'est la plus belle ville.", "translation": "It is the most beautiful city." },
+      { "text": "Tu parles mieux que moi.", "translation": "You speak better than I do." }
+    ],
+    "exercises": [
+      { "type": "fillBlank", "textWithBlank": "Le chien est ___ grand que le chat.", "answers": ["plus"], "hint": "bigger" },
+      { "type": "mc", "prompt": "\"better\" (from bon) =", "options": ["meilleur", "plus bon", "mieux bon"], "correctIndex": 0 },
+      { "type": "ordering", "tokens": ["C'est", "la", "plus", "belle", "ville"], "answer": "C'est la plus belle ville" },
+      { "type": "transformation", "instruction": "Compare: use aussi ... que.", "prompt": "Paul est grand. Marie est grande.", "answers": ["Paul est aussi grand que Marie.", "Paul est aussi grand que Marie"] },
+      { "type": "mc", "prompt": "\"You speak better\" uses...", "options": ["mieux", "meilleur", "plus bien"], "correctIndex": 0, "feedback": "bien -> mieux; meilleur belongs to bon." },
+      { "type": "fillBlank", "textWithBlank": "Il est ___ petit que moi. (less)", "answers": ["moins"], "hint": "the opposite of plus" }
+    ]
+  },
+  {
+    "id": "fr-gram-reflexive-verbs",
+    "lang": "fr",
+    "cefr": "a2",
+    "title": "Reflexive verbs",
+    "explanationMd": "Daily-routine verbs often point back at the subject with **se**: se lever (get up), se laver (wash), s'appeler (be called), se coucher (go to bed). The pronoun matches the subject: je **me** lève, tu **te** lèves, il **se** lève, nous **nous** levons, vous **vous** levez, ils **se** lèvent. Negation wraps pronoun and verb: *Je **ne** me lève **pas***. In the past they take être: *Elle s'est levée*.",
+    "patterns": ["me / te / se / nous / vous / se + verbe", "passé: être"],
+    "prereqIds": ["fr-gram-er-verbs", "fr-gram-subject-pronouns"],
+    "examples": [
+      { "text": "Je me lève maintenant.", "translation": "I am getting up now." },
+      { "text": "Elle s'appelle Marie.", "translation": "Her name is Marie." },
+      { "text": "Nous nous couchons.", "translation": "We are going to bed." }
+    ],
+    "exercises": [
+      { "type": "fillBlank", "textWithBlank": "Je ___ lève. (reflexive)", "answers": ["me"], "hint": "matches je" },
+      { "type": "mc", "prompt": "\"Her name is Marie\" =", "options": ["Elle s'appelle Marie.", "Elle appelle Marie.", "Elle se appelle Marie."], "correctIndex": 0 },
+      { "type": "ordering", "tokens": ["Je", "ne", "me", "lève", "pas"], "answer": "Je ne me lève pas" },
+      { "type": "transformation", "instruction": "Conjugate for \"nous\".", "prompt": "se coucher", "answers": ["Nous nous couchons.", "Nous nous couchons"] },
+      { "type": "mc", "prompt": "Reflexive verbs in the passé composé take...", "options": ["être", "avoir", "either one"], "correctIndex": 0 },
+      { "type": "fillBlank", "textWithBlank": "Ils ___ lèvent.", "answers": ["se"], "hint": "matches ils" }
+    ]
+  },
+  {
+    "id": "fr-gram-imparfait",
+    "lang": "fr",
+    "cefr": "a2",
+    "title": "Imparfait: background past",
+    "explanationMd": "The imparfait paints background, habits and descriptions in the past; the passé composé reports events. Build it from the **nous** stem + endings **-ais, -ais, -ait, -ions, -iez, -aient**: *nous parlons -> je parl**ais*** (I used to speak / was speaking). Only être is irregular: *j'ét**ais***. Pair them: *Je **mangeais** quand il **est arrivé*** (I was eating when he arrived).",
+    "patterns": ["nous-stem + -ais/-ait/-ions", "imparfait = background, passé composé = event"],
+    "prereqIds": ["fr-gram-passe-compose-avoir"],
+    "examples": [
+      { "text": "Je parlais avec mon ami.", "translation": "I was talking with my friend." },
+      { "text": "Il faisait beau.", "translation": "The weather was nice." },
+      { "text": "Je mangeais quand il est arrivé.", "translation": "I was eating when he arrived.", "note": "background + event" }
+    ],
+    "exercises": [
+      { "type": "fillBlank", "textWithBlank": "Je ___ avec mon ami. (parler, imparfait)", "answers": ["parlais"], "hint": "-ais ending" },
+      { "type": "mc", "prompt": "The imparfait of être (je) is...", "options": ["j'étais", "j'ai été", "je suis été"], "correctIndex": 0 },
+      { "type": "mc", "prompt": "Which tense for \"the weather was nice\" (background)?", "options": ["imparfait", "passé composé", "futur"], "correctIndex": 0 },
+      { "type": "ordering", "tokens": ["Il", "faisait", "beau", "hier"], "answer": "Il faisait beau hier" },
+      { "type": "transformation", "instruction": "Put into the imparfait.", "prompt": "Nous habitons à Paris.", "answers": ["Nous habitions à Paris.", "Nous habitions à Paris"] },
+      { "type": "mc", "prompt": "\"Je mangeais quand il est arrivé\": why two tenses?", "options": ["background action + interrupting event", "formal + informal", "no reason"], "correctIndex": 0 }
+    ]
+  },
+  {
+    "id": "fr-gram-irregular-verbs-present",
+    "lang": "fr",
+    "cefr": "a1",
+    "title": "Core irregular verbs (present)",
+    "explanationMd": "A handful of everyday verbs break the -er pattern; learn them as words, not rules. **aller** (go): je vais, tu vas, il va, nous allons, vous allez, ils vont. **faire** (do/make): je fais, nous faisons, vous faites, ils font. **prendre** (take): je prends, il prend, nous prenons, ils prennent. **venir** (come): je viens, nous venons, ils viennent (double n in the plural). **devoir** (must): je dois, nous devons, ils doivent. **pouvoir/vouloir**: je peux / je veux, nous pouvons / voulons, ils peuvent / veulent. Devoir, pouvoir and vouloir are usually followed by an infinitive: *Je dois partir. Tu veux manger ?*",
+    "patterns": [
+      "aller: vais / vas / va / allons / allez / vont",
+      "prendre: prends / prenons / prennent",
+      "venir: viens / venons / viennent",
+      "devoir / pouvoir / vouloir + infinitif"
+    ],
+    "prereqIds": [
+      "fr-gram-er-verbs"
+    ],
+    "examples": [
+      {
+        "text": "Je prends le bus.",
+        "translation": "I take the bus."
+      },
+      {
+        "text": "Ils viennent demain.",
+        "translation": "They are coming tomorrow.",
+        "note": "the plural doubles the n: viennent"
+      },
+      {
+        "text": "Tu dois partir maintenant.",
+        "translation": "You have to leave now.",
+        "note": "devoir + infinitive"
+      }
+    ],
+    "exercises": [
+      {
+        "type": "mc",
+        "prompt": "Nous ___ le train. (prendre)",
+        "options": [
+          "prenons",
+          "prendons",
+          "prends"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "type": "fillBlank",
+        "textWithBlank": "Ils ___ de Paris. (venir)",
+        "answers": [
+          "viennent"
+        ],
+        "hint": "the plural doubles the n"
+      },
+      {
+        "type": "mc",
+        "prompt": "Je ___ travailler. (devoir)",
+        "options": [
+          "dois",
+          "doit",
+          "devons"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "type": "ordering",
+        "tokens": [
+          "Elle",
+          "prend",
+          "un",
+          "café"
+        ],
+        "answer": "Elle prend un café"
+      },
+      {
+        "type": "transformation",
+        "instruction": "Conjugate for \"nous\".",
+        "prompt": "venir à Paris",
+        "answers": [
+          "Nous venons à Paris.",
+          "Nous venons à Paris"
+        ]
+      },
+      {
+        "type": "fillBlank",
+        "textWithBlank": "Vous ___ quoi ce soir ? (faire)",
+        "answers": [
+          "faites"
+        ],
+        "hint": "one of the rare -tes forms, like vous êtes"
+      }
+    ]
+  },
+  {
+    "id": "fr-gram-demonstratives",
+    "lang": "fr",
+    "cefr": "a1",
+    "title": "Demonstratives: ce, cette, ces",
+    "explanationMd": "To point at something (this/that), replace the article with a demonstrative: **ce** + masculine (*ce livre*), **cet** before a vowel sound (*cet ami, cet homme*), **cette** + feminine (*cette maison*), **ces** + any plural (*ces livres, ces maisons*). French does not separate this from that; if you must be precise, add **-ci** (near) or **-là** (far) to the noun: *ce livre-ci* (this book here), *cette maison-là* (that house there). In practice plain ce/cette/ces covers almost everything.",
+    "patterns": [
+      "ce / cet / cette / ces",
+      "cet + voyelle",
+      "nom + -ci / -là"
+    ],
+    "prereqIds": [
+      "fr-gram-articles"
+    ],
+    "examples": [
+      {
+        "text": "Ce chien est petit.",
+        "translation": "This dog is small."
+      },
+      {
+        "text": "Cet ami habite à Paris.",
+        "translation": "This friend lives in Paris.",
+        "note": "cet before a vowel"
+      },
+      {
+        "text": "Cette maison-là est grande.",
+        "translation": "That house (over there) is big."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "mc",
+        "prompt": "___ maison (this house)",
+        "options": [
+          "Cette",
+          "Ce",
+          "Cet"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "type": "fillBlank",
+        "textWithBlank": "___ ami est français.",
+        "answers": [
+          "cet",
+          "Cet"
+        ],
+        "hint": "ami starts with a vowel"
+      },
+      {
+        "type": "mc",
+        "prompt": "\"these dogs\" =",
+        "options": [
+          "ces chiens",
+          "cettes chiens",
+          "ce chiens"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "type": "ordering",
+        "tokens": [
+          "Cette",
+          "ville",
+          "est",
+          "belle"
+        ],
+        "answer": "Cette ville est belle"
+      },
+      {
+        "type": "transformation",
+        "instruction": "Replace the article with a demonstrative (this/that).",
+        "prompt": "le livre",
+        "answers": [
+          "ce livre"
+        ]
+      },
+      {
+        "type": "mc",
+        "prompt": "Why \"cet homme\" and not \"ce homme\"?",
+        "options": [
+          "cet appears before a vowel sound",
+          "homme is feminine",
+          "homme is plural"
+        ],
+        "correctIndex": 0,
+        "feedback": "The h of homme is silent, so the word starts with a vowel sound."
+      }
+    ]
+  },
+  {
+    "id": "fr-gram-fixed-structures",
+    "lang": "fr",
+    "cefr": "a1",
+    "title": "Essential structures: c'est, il faut, je voudrais",
+    "explanationMd": "Three ready-made structures carry huge weight. **C'est** + noun or name identifies things and people: *C'est Marie. C'est un chat. C'est mon ami.* For a comment, c'est + adjective: *C'est bon !* But for describing a specific person, **il/elle est** + adjective: *Il est grand.* **Il faut** + infinitive means one must / you have to, for everyone in general: *Il faut manger pour vivre.* **Je voudrais** + noun or infinitive is the polite way to want, essential in cafés and shops: *Je voudrais un café, s'il vous plaît.*",
+    "patterns": [
+      "c'est + nom / il est + adjectif",
+      "il faut + infinitif",
+      "je voudrais + nom / infinitif"
+    ],
+    "prereqIds": [
+      "fr-gram-etre-avoir"
+    ],
+    "examples": [
+      {
+        "text": "C'est mon ami Paul.",
+        "translation": "This is my friend Paul."
+      },
+      {
+        "text": "Il faut parler français ici.",
+        "translation": "You have to speak French here."
+      },
+      {
+        "text": "Je voudrais un café, s'il vous plaît.",
+        "translation": "I would like a coffee, please."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "mc",
+        "prompt": "\"___ un bon livre.\" (It's a good book.)",
+        "options": [
+          "C'est",
+          "Il est",
+          "Il a"
+        ],
+        "correctIndex": 0,
+        "feedback": "Before a noun, use c'est."
+      },
+      {
+        "type": "fillBlank",
+        "textWithBlank": "Il ___ manger pour vivre.",
+        "answers": [
+          "faut"
+        ],
+        "hint": "one must"
+      },
+      {
+        "type": "mc",
+        "prompt": "The polite way to order a coffee:",
+        "options": [
+          "Je voudrais un café.",
+          "Je veux un café !",
+          "Café !"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "type": "transformation",
+        "instruction": "Make the sentence polite with je voudrais.",
+        "prompt": "Je veux de l'eau.",
+        "answers": [
+          "Je voudrais de l'eau.",
+          "Je voudrais de l'eau"
+        ]
+      },
+      {
+        "type": "ordering",
+        "tokens": [
+          "Il",
+          "faut",
+          "parler",
+          "français"
+        ],
+        "answer": "Il faut parler français"
+      },
+      {
+        "type": "mc",
+        "prompt": "After \"il faut\" you use...",
+        "options": [
+          "an infinitive",
+          "a past participle",
+          "a conjugated verb"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "id": "fr-gram-futur-simple",
+    "lang": "fr",
+    "cefr": "a2",
+    "title": "Futur simple",
+    "explanationMd": "The one-word future: infinitive + **-ai, -as, -a, -ons, -ez, -ont**: *je parlerai, tu parleras, ils parleront*. Verbs in -re drop the final e: *prendre -> je prendrai*. Common irregular stems: être -> **ser-** (je serai), avoir -> **aur-**, aller -> **ir-**, faire -> **fer-**, venir -> **viendr-**, pouvoir -> **pourr-**, devoir -> **devr-**. Use it for plans, promises and predictions. Nuance against the futur proche: *je **vais partir*** sounds decided and near, *je **partirai*** is more distant, formal or uncertain: *Je vais partir ce soir. Un jour, je partirai.*",
+    "patterns": [
+      "infinitif + -ai / -as / -a / -ons / -ez / -ont",
+      "être -> ser-, avoir -> aur-, aller -> ir-, faire -> fer-",
+      "futur proche = decided/near, futur simple = distant/formal"
+    ],
+    "prereqIds": [
+      "fr-gram-aller-futur"
+    ],
+    "examples": [
+      {
+        "text": "Je parlerai avec elle demain.",
+        "translation": "I will speak with her tomorrow."
+      },
+      {
+        "text": "Nous serons à Paris en mai.",
+        "translation": "We will be in Paris in May.",
+        "note": "irregular stem ser-"
+      },
+      {
+        "text": "Un jour, ils viendront.",
+        "translation": "One day, they will come."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "fillBlank",
+        "textWithBlank": "Demain je ___ à Paris. (aller, futur simple)",
+        "answers": [
+          "irai"
+        ],
+        "hint": "irregular stem ir-"
+      },
+      {
+        "type": "mc",
+        "prompt": "The futur simple stem of \"avoir\" is...",
+        "options": [
+          "aur-",
+          "av-",
+          "ir-"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "type": "transformation",
+        "instruction": "Rewrite in the futur simple.",
+        "prompt": "Je vais manger.",
+        "answers": [
+          "Je mangerai.",
+          "Je mangerai"
+        ]
+      },
+      {
+        "type": "ordering",
+        "tokens": [
+          "Nous",
+          "serons",
+          "à",
+          "Paris",
+          "demain"
+        ],
+        "answer": "Nous serons à Paris demain"
+      },
+      {
+        "type": "mc",
+        "prompt": "\"Je vais partir\" vs \"Je partirai\": which one sounds more immediate and decided?",
+        "options": [
+          "Je vais partir",
+          "Je partirai",
+          "both the same"
+        ],
+        "correctIndex": 0,
+        "feedback": "The futur proche marks near, decided plans; the futur simple is more distant or formal."
+      },
+      {
+        "type": "fillBlank",
+        "textWithBlank": "Vous ___ le train. (prendre, futur simple)",
+        "answers": [
+          "prendrez"
+        ],
+        "hint": "-re verbs drop the final e"
+      }
+    ]
+  },
+  {
+    "id": "fr-gram-pc-vs-imparfait",
+    "lang": "fr",
+    "cefr": "a2",
+    "title": "Passé composé vs imparfait",
+    "explanationMd": "The two past tenses share the work. The **passé composé** reports events that move the story forward: *Il **est arrivé** à midi.* The **imparfait** paints the background: descriptions, ongoing actions, habits: *Il **faisait** beau. J'**allais** au parc tous les jours.* Quick test: \"what happened?\" takes the passé composé; \"what was going on / what was it like?\" takes the imparfait. Typical markers: *soudain, hier, une fois* point to events; *tous les jours, souvent, pendant que* point to background. They combine constantly: *Je **dormais** quand tu **as appelé**.*",
+    "patterns": [
+      "passé composé = event",
+      "imparfait = background / habit / description",
+      "imparfait + quand + passé composé"
+    ],
+    "prereqIds": [
+      "fr-gram-passe-compose-avoir",
+      "fr-gram-imparfait"
+    ],
+    "examples": [
+      {
+        "text": "Je dormais quand tu as appelé.",
+        "translation": "I was sleeping when you called.",
+        "note": "background + interrupting event"
+      },
+      {
+        "text": "Hier, il faisait beau, alors nous sommes sortis.",
+        "translation": "Yesterday the weather was nice, so we went out."
+      },
+      {
+        "text": "Tous les jours, j'allais au parc.",
+        "translation": "Every day, I used to go to the park."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "mc",
+        "prompt": "Hier, il ___ beau, alors nous sommes sortis.",
+        "options": [
+          "faisait",
+          "a fait",
+          "fera"
+        ],
+        "correctIndex": 0,
+        "feedback": "Background weather description: imparfait."
+      },
+      {
+        "type": "fillBlank",
+        "textWithBlank": "Je ___ quand tu as téléphoné. (dormir, imparfait)",
+        "answers": [
+          "dormais"
+        ],
+        "hint": "ongoing background action"
+      },
+      {
+        "type": "mc",
+        "prompt": "\"Soudain, le chien ___.\"",
+        "options": [
+          "est parti",
+          "partait",
+          "part"
+        ],
+        "correctIndex": 0,
+        "feedback": "soudain announces an event: passé composé."
+      },
+      {
+        "type": "transformation",
+        "instruction": "Put the verb in brackets into the right past tense.",
+        "prompt": "Quand il (arriver), je mangeais.",
+        "answers": [
+          "Quand il est arrivé, je mangeais.",
+          "Quand il est arrivé, je mangeais"
+        ]
+      },
+      {
+        "type": "ordering",
+        "tokens": [
+          "Je",
+          "dormais",
+          "quand",
+          "tu",
+          "as",
+          "appelé"
+        ],
+        "answer": "Je dormais quand tu as appelé"
+      },
+      {
+        "type": "mc",
+        "prompt": "\"Tous les jours, je ___ au parc.\" (habit)",
+        "options": [
+          "allais",
+          "suis allé",
+          "irai"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "id": "fr-gram-passe-recent-progressif",
+    "lang": "fr",
+    "cefr": "a2",
+    "title": "venir de and être en train de",
+    "explanationMd": "Two chunks pin an action to right now. **venir de + infinitive** = just did something: *Je **viens de** manger* (I just ate), *Nous **venons d'**arriver* (de becomes d' before a vowel). **être en train de + infinitive** = to be in the middle of doing: *Je **suis en train de** travailler* (I am working right now). Only the first verb conjugates; the second stays in the infinitive. Both also work in the imparfait: *J'**étais en train de** lire quand tu as appelé* (I was in the middle of reading).",
+    "patterns": [
+      "venir de + infinitif = just did",
+      "être en train de + infinitif = doing right now",
+      "de -> d' + voyelle"
+    ],
+    "prereqIds": [
+      "fr-gram-irregular-verbs-present"
+    ],
+    "examples": [
+      {
+        "text": "Je viens de finir mon café.",
+        "translation": "I just finished my coffee."
+      },
+      {
+        "text": "Elle est en train de manger.",
+        "translation": "She is eating (right now)."
+      },
+      {
+        "text": "Nous venons d'arriver.",
+        "translation": "We just arrived.",
+        "note": "de becomes d' before a vowel"
+      }
+    ],
+    "exercises": [
+      {
+        "type": "transformation",
+        "instruction": "Say it just happened, with venir de.",
+        "prompt": "J'ai mangé.",
+        "answers": [
+          "Je viens de manger.",
+          "Je viens de manger"
+        ]
+      },
+      {
+        "type": "fillBlank",
+        "textWithBlank": "Elle est en ___ de lire.",
+        "answers": [
+          "train"
+        ],
+        "hint": "in the middle of doing"
+      },
+      {
+        "type": "mc",
+        "prompt": "\"Nous ___ d'arriver.\" (we just arrived)",
+        "options": [
+          "venons",
+          "allons",
+          "sommes"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "type": "ordering",
+        "tokens": [
+          "Je",
+          "suis",
+          "en",
+          "train",
+          "de",
+          "travailler"
+        ],
+        "answer": "Je suis en train de travailler"
+      },
+      {
+        "type": "mc",
+        "prompt": "\"Je viens de manger\" means...",
+        "options": [
+          "I just ate",
+          "I am coming to eat",
+          "I will eat"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "type": "fillBlank",
+        "textWithBlank": "Ils viennent ___ partir.",
+        "answers": [
+          "de"
+        ],
+        "hint": "the fixed preposition in this chunk"
+      }
+    ]
+  },
+  {
+    "id": "fr-gram-imperative-pronouns",
+    "lang": "fr",
+    "cefr": "a2",
+    "title": "Imperative with pronouns",
+    "explanationMd": "In an affirmative command, the object pronoun moves AFTER the verb with a hyphen: *Regarde**-le** ! Parle**-lui** ! Lève**-toi** !* Note that me and te become **moi** and **toi**: *Donne**-moi** le livre !* In a negative command everything snaps back to normal: pronoun before the verb, no hyphen: *Ne **le** regarde pas ! Ne **te** lève pas !* With y and en, the tu form of -er verbs gets its -s back for the sound: *Vas**-y** ! Manges**-en** !*",
+    "patterns": [
+      "verbe-pronom (affirmatif)",
+      "me -> moi, te -> toi",
+      "ne + pronom + verbe + pas (négatif)"
+    ],
+    "prereqIds": [
+      "fr-gram-imperative",
+      "fr-gram-object-pronouns"
+    ],
+    "examples": [
+      {
+        "text": "Regarde-le !",
+        "translation": "Look at him!"
+      },
+      {
+        "text": "Donne-moi le pain !",
+        "translation": "Give me the bread!",
+        "note": "me becomes moi after the verb"
+      },
+      {
+        "text": "Ne te lève pas !",
+        "translation": "Do not get up!"
+      }
+    ],
+    "exercises": [
+      {
+        "type": "transformation",
+        "instruction": "Turn into an affirmative command (tu), replacing the object with a pronoun.",
+        "prompt": "Tu regardes le chien.",
+        "answers": [
+          "Regarde-le !",
+          "Regarde-le!",
+          "Regarde-le"
+        ]
+      },
+      {
+        "type": "mc",
+        "prompt": "\"Give me the book!\" =",
+        "options": [
+          "Donne-moi le livre !",
+          "Donne-me le livre !",
+          "Me donne le livre !"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "type": "fillBlank",
+        "textWithBlank": "Ne ___ regarde pas ! (him)",
+        "answers": [
+          "le"
+        ],
+        "hint": "negative command: pronoun back before the verb"
+      },
+      {
+        "type": "ordering",
+        "tokens": [
+          "Ne",
+          "te",
+          "lève",
+          "pas"
+        ],
+        "answer": "Ne te lève pas"
+      },
+      {
+        "type": "mc",
+        "prompt": "In an affirmative command, the pronoun goes...",
+        "options": [
+          "after the verb with a hyphen",
+          "before the verb",
+          "at the start of the sentence"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "type": "mc",
+        "prompt": "\"Get up!\" (tu, se lever) =",
+        "options": [
+          "Lève-toi !",
+          "Te lève !",
+          "Lève-te !"
+        ],
+        "correctIndex": 0,
+        "feedback": "te becomes toi after the verb."
+      }
+    ]
+  },
+  {
+    "id": "fr-gram-y-en",
+    "lang": "fr",
+    "cefr": "a2",
+    "title": "y, en and quantities",
+    "explanationMd": "**y** replaces à + a place or thing: *Tu vas à Paris ? J'**y** vais.* **en** replaces de + noun, including partitives and quantities: *Du pain ? J'**en** veux. Des pommes ? J'**en** ai trois.* Both sit before the verb, like other object pronouns. Quantity expressions always use plain **de**: **beaucoup de, trop de, assez de, un peu de** + noun (never du/des after them): *beaucoup **de** travail, trop **de** bruit*. When en stands in for the noun, the quantity word stays after the verb: *J'**en** ai **beaucoup**.*",
+    "patterns": [
+      "y = à + lieu/chose",
+      "en = de + nom",
+      "beaucoup / trop / assez / un peu + de",
+      "J'en ai beaucoup / trois"
+    ],
+    "prereqIds": [
+      "fr-gram-object-pronouns",
+      "fr-gram-de-partitif"
+    ],
+    "examples": [
+      {
+        "text": "Tu vas à Paris ? Oui, j'y vais.",
+        "translation": "Are you going to Paris? Yes, I am going (there)."
+      },
+      {
+        "text": "Du pain ? J'en veux bien.",
+        "translation": "Some bread? I'd gladly have some."
+      },
+      {
+        "text": "J'ai beaucoup de travail, j'en ai trop.",
+        "translation": "I have a lot of work, I have too much (of it)."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "fillBlank",
+        "textWithBlank": "Tu vas à Lyon ? Oui, j'___ vais.",
+        "answers": [
+          "y"
+        ],
+        "hint": "replaces à + place"
+      },
+      {
+        "type": "mc",
+        "prompt": "\"en\" replaces...",
+        "options": [
+          "de + noun",
+          "à + place",
+          "the subject"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "type": "transformation",
+        "instruction": "Replace \"du café\" with a pronoun.",
+        "prompt": "Je bois du café.",
+        "answers": [
+          "J'en bois.",
+          "J'en bois"
+        ]
+      },
+      {
+        "type": "fillBlank",
+        "textWithBlank": "Il a trop ___ travail.",
+        "answers": [
+          "de"
+        ],
+        "hint": "quantity words take plain de"
+      },
+      {
+        "type": "ordering",
+        "tokens": [
+          "J'en",
+          "ai",
+          "beaucoup"
+        ],
+        "answer": "J'en ai beaucoup"
+      },
+      {
+        "type": "mc",
+        "prompt": "\"Des pommes ? I have three (of them).\" =",
+        "options": [
+          "J'en ai trois.",
+          "Je les ai trois.",
+          "J'ai trois."
+        ],
+        "correctIndex": 0,
+        "feedback": "A number after the verb needs en before it."
+      }
+    ]
+  },
+  {
+    "id": "fr-gram-relative-qui-que",
+    "lang": "fr",
+    "cefr": "a2",
+    "title": "Relative pronouns: qui and que",
+    "explanationMd": "Join two sentences into one with a relative pronoun. **qui** is the SUBJECT of the following verb: *J'ai un ami **qui** habite à Paris* (qui + verb directly). **que** is the OBJECT: *le livre **que** je lis* (que + subject + verb). Quick test: if a new subject follows, use que; if the verb follows straight away, use qui. **que** contracts before a vowel: *le film **qu'**il regarde*; **qui** never contracts. For places and times you will also meet **où**: *la ville **où** j'habite*; it gets a full treatment later.",
+    "patterns": [
+      "qui + verbe (sujet)",
+      "que + sujet + verbe (objet)",
+      "que -> qu' + voyelle, qui never"
+    ],
+    "prereqIds": [
+      "fr-gram-questions"
+    ],
+    "examples": [
+      {
+        "text": "J'ai un ami qui parle français.",
+        "translation": "I have a friend who speaks French."
+      },
+      {
+        "text": "Le livre que je lis est bon.",
+        "translation": "The book (that) I am reading is good."
+      },
+      {
+        "text": "Le film qu'elle regarde est long.",
+        "translation": "The film she is watching is long.",
+        "note": "que becomes qu' before a vowel"
+      }
+    ],
+    "exercises": [
+      {
+        "type": "fillBlank",
+        "textWithBlank": "J'ai un ami ___ habite à Paris.",
+        "answers": [
+          "qui"
+        ],
+        "hint": "the verb follows directly"
+      },
+      {
+        "type": "fillBlank",
+        "textWithBlank": "Le livre ___ je lis est intéressant.",
+        "answers": [
+          "que"
+        ],
+        "hint": "a new subject follows"
+      },
+      {
+        "type": "mc",
+        "prompt": "\"le film ___ il regarde\"",
+        "options": [
+          "qu'",
+          "que",
+          "qui"
+        ],
+        "correctIndex": 0,
+        "feedback": "que contracts before a vowel; qui never does."
+      },
+      {
+        "type": "ordering",
+        "tokens": [
+          "J'ai",
+          "un",
+          "ami",
+          "qui",
+          "parle",
+          "français"
+        ],
+        "answer": "J'ai un ami qui parle français"
+      },
+      {
+        "type": "transformation",
+        "instruction": "Join the two sentences with qui.",
+        "prompt": "J'ai un chien. Il mange beaucoup.",
+        "answers": [
+          "J'ai un chien qui mange beaucoup.",
+          "J'ai un chien qui mange beaucoup"
+        ]
+      },
+      {
+        "type": "mc",
+        "prompt": "Which is correct?",
+        "options": [
+          "la femme que je vois",
+          "la femme qui je vois",
+          "la femme que voit"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "id": "fr-gram-adverbs-ment",
+    "lang": "fr",
+    "cefr": "a2",
+    "title": "Adverbs: -ment, frequency, intensity",
+    "explanationMd": "Most adverbs of manner come from the FEMININE adjective + **-ment**: lent -> lente -> **lentement**; heureux -> heureuse -> **heureusement**. If the adjective ends in a vowel, skip the feminine step: vrai -> **vraiment**. Adjectives in -ant/-ent switch to **-amment/-emment**: constant -> **constamment**, récent -> **récemment**. Frequency adverbs: **toujours, souvent, parfois, rarement, jamais**. Intensity: **très, trop, assez, un peu, vraiment**. Position: after the verb (*Il parle lentement*); in compound tenses, short common ones slip before the participle: *J'ai **bien** mangé. Il a **trop** bu.*",
+    "patterns": [
+      "adjectif féminin + -ment",
+      "-ant/-ent -> -amment/-emment",
+      "toujours / souvent / parfois / rarement / jamais"
+    ],
+    "prereqIds": [
+      "fr-gram-adjective-agreement"
+    ],
+    "examples": [
+      {
+        "text": "Il parle lentement.",
+        "translation": "He speaks slowly."
+      },
+      {
+        "text": "Elle vient souvent ici.",
+        "translation": "She often comes here."
+      },
+      {
+        "text": "J'ai bien mangé.",
+        "translation": "I ate well.",
+        "note": "short adverbs go before the participle"
+      }
+    ],
+    "exercises": [
+      {
+        "type": "transformation",
+        "instruction": "Make an adverb from the adjective.",
+        "prompt": "lent",
+        "answers": [
+          "lentement"
+        ]
+      },
+      {
+        "type": "fillBlank",
+        "textWithBlank": "heureux -> ___",
+        "answers": [
+          "heureusement"
+        ],
+        "hint": "feminine form + -ment"
+      },
+      {
+        "type": "mc",
+        "prompt": "\"récent\" becomes...",
+        "options": [
+          "récemment",
+          "récentment",
+          "récentement"
+        ],
+        "correctIndex": 0,
+        "feedback": "-ent switches to -emment."
+      },
+      {
+        "type": "mc",
+        "prompt": "Which adverb means \"sometimes\"?",
+        "options": [
+          "parfois",
+          "toujours",
+          "jamais"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "type": "ordering",
+        "tokens": [
+          "Il",
+          "parle",
+          "très",
+          "lentement"
+        ],
+        "answer": "Il parle très lentement"
+      },
+      {
+        "type": "fillBlank",
+        "textWithBlank": "J'ai ___ mangé. (well)",
+        "answers": [
+          "bien"
+        ],
+        "hint": "goes before the participle"
+      }
+    ]
+  },
+  {
+    "id": "fr-gram-complex-negation",
+    "lang": "fr",
+    "cefr": "a2",
+    "title": "Negation: plus, jamais, rien, personne",
+    "explanationMd": "Swap **pas** for other words to change the meaning: **ne ... plus** (no longer: *Je ne fume plus*), **ne ... jamais** (never), **ne ... rien** (nothing), **ne ... personne** (nobody), **ne ... pas encore** (not yet). Rien and personne can also be the subject: *Personne ne répond. Rien ne marche.* In the passé composé, rien sits before the participle (*Je n'ai **rien** vu*) but personne comes after (*Je n'ai vu **personne***). As with pas, articles shrink to de: *Il n'a **plus d'**argent.*",
+    "patterns": [
+      "ne ... plus / jamais / rien / personne",
+      "Personne ne + verbe",
+      "rien before / personne after the participle"
+    ],
+    "prereqIds": [
+      "fr-gram-negation"
+    ],
+    "examples": [
+      {
+        "text": "Je ne fume plus.",
+        "translation": "I do not smoke anymore."
+      },
+      {
+        "text": "Il n'a rien vu.",
+        "translation": "He saw nothing.",
+        "note": "rien goes before the participle"
+      },
+      {
+        "text": "Personne ne répond.",
+        "translation": "Nobody is answering."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "fillBlank",
+        "textWithBlank": "Je ne fume ___. (anymore)",
+        "answers": [
+          "plus"
+        ],
+        "hint": "no longer"
+      },
+      {
+        "type": "mc",
+        "prompt": "\"Nobody is answering\" =",
+        "options": [
+          "Personne ne répond.",
+          "Ne personne répond.",
+          "Personne répond pas."
+        ],
+        "correctIndex": 0
+      },
+      {
+        "type": "transformation",
+        "instruction": "Answer in the negative with ne ... rien.",
+        "prompt": "Tu vois quelque chose ?",
+        "answers": [
+          "Je ne vois rien.",
+          "Je ne vois rien",
+          "Non, je ne vois rien.",
+          "Non, je ne vois rien"
+        ]
+      },
+      {
+        "type": "ordering",
+        "tokens": [
+          "Je",
+          "n'ai",
+          "rien",
+          "vu"
+        ],
+        "answer": "Je n'ai rien vu"
+      },
+      {
+        "type": "mc",
+        "prompt": "\"Je n'ai vu ___.\" (nobody)",
+        "options": [
+          "personne",
+          "rien",
+          "jamais"
+        ],
+        "correctIndex": 0,
+        "feedback": "personne follows the participle; rien would come before it."
+      },
+      {
+        "type": "fillBlank",
+        "textWithBlank": "Il ne mange ___ de viande. (never)",
+        "answers": [
+          "jamais"
+        ],
+        "hint": "never"
+      }
+    ]
+  },
+  {
+    "id": "fr-gram-time-prepositions",
+    "lang": "fr",
+    "cefr": "a2",
+    "title": "Time: depuis, il y a, pendant, pour, dans",
+    "explanationMd": "Five little words map time. **depuis** + PRESENT for something still true: *J'habite ici **depuis** trois ans* (I have lived here for three years; French uses the present!). **il y a** + past tense = ago: *Il est parti **il y a** une heure.* **pendant** = for/during a finished duration: *J'ai travaillé **pendant** deux heures.* **pour** = a planned future duration: *Je pars **pour** trois jours.* **dans** = in, counting from now: *Le train part **dans** dix minutes.* Bonus: **en** = the time something takes: *J'ai fini **en** une heure.*",
+    "patterns": [
+      "depuis + présent (still true)",
+      "il y a + passé = ago",
+      "pendant = finished duration",
+      "dans = in ... from now"
+    ],
+    "prereqIds": [
+      "fr-gram-passe-compose-avoir",
+      "fr-gram-numbers-time"
+    ],
+    "examples": [
+      {
+        "text": "J'habite à Paris depuis deux ans.",
+        "translation": "I have lived in Paris for two years.",
+        "note": "present tense with depuis"
+      },
+      {
+        "text": "Il est arrivé il y a une heure.",
+        "translation": "He arrived an hour ago."
+      },
+      {
+        "text": "Le film commence dans dix minutes.",
+        "translation": "The film starts in ten minutes."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "fillBlank",
+        "textWithBlank": "J'habite à Paris ___ trois ans. (for, and still true)",
+        "answers": [
+          "depuis"
+        ],
+        "hint": "with the present tense"
+      },
+      {
+        "type": "mc",
+        "prompt": "\"He left an hour ago\" =",
+        "options": [
+          "Il est parti il y a une heure.",
+          "Il est parti depuis une heure.",
+          "Il est parti dans une heure."
+        ],
+        "correctIndex": 0
+      },
+      {
+        "type": "mc",
+        "prompt": "\"Le train part ___ dix minutes.\" (in ten minutes from now)",
+        "options": [
+          "dans",
+          "pendant",
+          "depuis"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "type": "fillBlank",
+        "textWithBlank": "J'ai travaillé ___ deux heures hier. (a finished duration)",
+        "answers": [
+          "pendant"
+        ],
+        "hint": "during"
+      },
+      {
+        "type": "transformation",
+        "instruction": "Say how long, using depuis + present.",
+        "prompt": "habiter ici / deux ans (je)",
+        "answers": [
+          "J'habite ici depuis deux ans.",
+          "J'habite ici depuis deux ans"
+        ]
+      },
+      {
+        "type": "ordering",
+        "tokens": [
+          "Il",
+          "est",
+          "parti",
+          "il",
+          "y",
+          "a",
+          "une",
+          "heure"
+        ],
+        "answer": "Il est parti il y a une heure"
+      }
+    ]
+  },
+  {
+    "id": "fr-gram-verb-infinitive",
+    "lang": "fr",
+    "cefr": "a2",
+    "title": "Verb + infinitive: à, de, or nothing",
+    "explanationMd": "When one verb follows another, the second stays in the infinitive, and the first verb decides what stands between them. Nothing: **vouloir, pouvoir, devoir, aimer, aller**: *Je veux partir.* With **à**: commencer à, apprendre à, réussir à, aider à: *J'apprends **à** conduire.* With **de**: décider de, essayer de, oublier de, finir de, arrêter de: *J'essaie **de** comprendre.* No rule predicts the preposition, so learn each verb as a chunk: *apprendre à*, *décider de*. As always, de contracts: *J'ai décidé **d'**aller.*",
+    "patterns": [
+      "vouloir / pouvoir / devoir + infinitif",
+      "commencer / apprendre / réussir + à",
+      "décider / essayer / oublier + de"
+    ],
+    "prereqIds": [
+      "fr-gram-er-verbs"
+    ],
+    "examples": [
+      {
+        "text": "J'apprends à conduire.",
+        "translation": "I am learning to drive."
+      },
+      {
+        "text": "Elle essaie de comprendre.",
+        "translation": "She is trying to understand."
+      },
+      {
+        "text": "Nous voulons partir.",
+        "translation": "We want to leave."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "fillBlank",
+        "textWithBlank": "J'apprends ___ nager.",
+        "answers": [
+          "à"
+        ],
+        "hint": "apprendre + ?"
+      },
+      {
+        "type": "fillBlank",
+        "textWithBlank": "Il a oublié ___ fermer la porte.",
+        "answers": [
+          "de"
+        ],
+        "hint": "oublier + ?"
+      },
+      {
+        "type": "mc",
+        "prompt": "\"J'essaie ___ comprendre.\"",
+        "options": [
+          "de",
+          "à",
+          "pour"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "type": "mc",
+        "prompt": "Which verb takes NO preposition before an infinitive?",
+        "options": [
+          "vouloir",
+          "apprendre",
+          "décider"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "type": "ordering",
+        "tokens": [
+          "Elle",
+          "commence",
+          "à",
+          "travailler"
+        ],
+        "answer": "Elle commence à travailler"
+      },
+      {
+        "type": "transformation",
+        "instruction": "Build one sentence in the passé composé.",
+        "prompt": "décider de + partir demain (je)",
+        "answers": [
+          "J'ai décidé de partir demain.",
+          "J'ai décidé de partir demain"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fr-gram-basic-connectors",
+    "lang": "fr",
+    "cefr": "a2",
+    "title": "Basic connectors",
+    "explanationMd": "Glue your sentences together. **mais** (but), **et** (and), **ou** (or), **parce que** (because: *Il reste ici **parce qu'**il est malade*, contracted before a vowel), **donc** (so, therefore: *Je suis fatigué, **donc** je reste*), **alors** (so, then). In writing you will meet **car** (because). To tell a story in order: **d'abord** (first), **ensuite** or **puis** (then), **enfin** (finally): *D'abord je mange, ensuite je travaille, enfin je dors.*",
+    "patterns": [
+      "mais / et / ou",
+      "parce que (-> parce qu')",
+      "donc / alors",
+      "d'abord -> ensuite / puis -> enfin"
+    ],
+    "prereqIds": [
+      "fr-gram-er-verbs"
+    ],
+    "examples": [
+      {
+        "text": "Je suis fatigué, mais je travaille.",
+        "translation": "I am tired, but I am working."
+      },
+      {
+        "text": "Il reste à la maison parce qu'il est malade.",
+        "translation": "He is staying home because he is sick."
+      },
+      {
+        "text": "D'abord je mange, ensuite je dors.",
+        "translation": "First I eat, then I sleep."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "fillBlank",
+        "textWithBlank": "Je reste ici ___ je suis malade. (because)",
+        "answers": [
+          "parce que"
+        ],
+        "hint": "answers the question why"
+      },
+      {
+        "type": "mc",
+        "prompt": "\"I am tired, so I am going to bed.\" Which connector?",
+        "options": [
+          "donc",
+          "mais",
+          "ou"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "type": "fillBlank",
+        "textWithBlank": "___ je mange, ensuite je travaille. (First)",
+        "answers": [
+          "d'abord",
+          "D'abord"
+        ],
+        "hint": "starts the sequence"
+      },
+      {
+        "type": "ordering",
+        "tokens": [
+          "Il",
+          "est",
+          "malade,",
+          "donc",
+          "il",
+          "reste",
+          "ici"
+        ],
+        "answer": "Il est malade, donc il reste ici"
+      },
+      {
+        "type": "mc",
+        "prompt": "\"parce que\" before \"il\" becomes...",
+        "options": [
+          "parce qu'il",
+          "parce que il",
+          "parce qui il"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "type": "transformation",
+        "instruction": "Join the two sentences with mais.",
+        "prompt": "Il est petit. Il est fort.",
+        "answers": [
+          "Il est petit, mais il est fort.",
+          "Il est petit, mais il est fort",
+          "Il est petit mais il est fort.",
+          "Il est petit mais il est fort"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fr-gram-plus-que-parfait",
+    "lang": "fr",
+    "cefr": "b1",
+    "title": "Plus-que-parfait: the past before the past",
+    "explanationMd": "For an action that happened BEFORE another past action: imparfait of avoir/être + past participle: *j'**avais mangé*** (I had eaten), *elle **était partie*** (she had left). The avoir/être choice and the agreement rules are exactly those of the passé composé. Use it to step further back in time: *Quand tu es arrivé, j'**avais déjà mangé*** (the eating came first). **déjà** is a frequent signal. Your full past toolkit now layers three tenses: plus-que-parfait (earlier event), imparfait (background), passé composé (main events).",
+    "patterns": [
+      "imparfait de avoir/être + participe",
+      "Quand + passé composé, ... plus-que-parfait",
+      "déjà as a signal"
+    ],
+    "prereqIds": [
+      "fr-gram-pc-vs-imparfait",
+      "fr-gram-passe-compose-etre"
+    ],
+    "examples": [
+      {
+        "text": "Quand tu es arrivé, j'avais déjà mangé.",
+        "translation": "When you arrived, I had already eaten."
+      },
+      {
+        "text": "Elle était partie avant le film.",
+        "translation": "She had left before the film.",
+        "note": "être verbs still agree: partie"
+      },
+      {
+        "text": "J'étais fatigué parce que je n'avais pas dormi.",
+        "translation": "I was tired because I had not slept."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "fillBlank",
+        "textWithBlank": "Quand tu es arrivé, j'___ déjà mangé. (avoir)",
+        "answers": [
+          "avais"
+        ],
+        "hint": "imparfait of avoir"
+      },
+      {
+        "type": "mc",
+        "prompt": "\"She had left\" =",
+        "options": [
+          "Elle était partie.",
+          "Elle est partie.",
+          "Elle avait partie."
+        ],
+        "correctIndex": 0,
+        "feedback": "partir takes être, and the participle agrees."
+      },
+      {
+        "type": "transformation",
+        "instruction": "Put into the plus-que-parfait.",
+        "prompt": "J'ai fini mon travail.",
+        "answers": [
+          "J'avais fini mon travail.",
+          "J'avais fini mon travail"
+        ]
+      },
+      {
+        "type": "ordering",
+        "tokens": [
+          "Il",
+          "avait",
+          "déjà",
+          "mangé"
+        ],
+        "answer": "Il avait déjà mangé"
+      },
+      {
+        "type": "mc",
+        "prompt": "\"Quand je suis arrivé, le film avait commencé.\" Which event happened FIRST?",
+        "options": [
+          "the film started",
+          "I arrived",
+          "both at the same time"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "type": "fillBlank",
+        "textWithBlank": "J'étais fatigué parce que je n'___ pas dormi.",
+        "answers": [
+          "avais"
+        ],
+        "hint": "the not-sleeping came first"
+      }
+    ]
+  },
+  {
+    "id": "fr-gram-conditionnel-present",
+    "lang": "fr",
+    "cefr": "b1",
+    "title": "Conditionnel présent",
+    "explanationMd": "Would: take the FUTURE stem and add the IMPARFAIT endings: *je parler**ais**, tu parler**ais**, il parler**ait**, nous parler**ions**, vous parler**iez**, ils parler**aient***. All the irregular future stems carry over: *je serais, j'aurais, j'irais, je ferais, je pourrais, je devrais, je voudrais*. Four jobs: polite requests (*Je **voudrais** un thé. **Pourriez**-vous m'aider ?*), advice with devoir (*Tu **devrais** dormir plus*), hypotheticals (*Avec plus d'argent, je **voyagerais***), and softened statements (*Ce **serait** parfait*). Its past partner, the conditionnel passé (*j'aurais aimé*), comes at B2.",
+    "patterns": [
+      "radical du futur + -ais / -ait / -ions",
+      "je voudrais / tu devrais / pourriez-vous",
+      "hypothèse: je voyagerais"
+    ],
+    "prereqIds": [
+      "fr-gram-futur-simple"
+    ],
+    "examples": [
+      {
+        "text": "Je voudrais un thé, s'il vous plaît.",
+        "translation": "I would like a tea, please."
+      },
+      {
+        "text": "Tu devrais dormir plus.",
+        "translation": "You should sleep more.",
+        "note": "devoir in the conditionnel = should"
+      },
+      {
+        "text": "Avec plus d'argent, je voyagerais.",
+        "translation": "With more money, I would travel."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "fillBlank",
+        "textWithBlank": "Tu ___ dormir plus. (devoir, advice)",
+        "answers": [
+          "devrais"
+        ],
+        "hint": "should"
+      },
+      {
+        "type": "mc",
+        "prompt": "The conditionnel of \"je suis\" is...",
+        "options": [
+          "je serais",
+          "je serai",
+          "j'étais"
+        ],
+        "correctIndex": 0,
+        "feedback": "serai is the future; serais is the conditional."
+      },
+      {
+        "type": "transformation",
+        "instruction": "Make the request polite with the conditionnel.",
+        "prompt": "Je veux un café.",
+        "answers": [
+          "Je voudrais un café.",
+          "Je voudrais un café"
+        ]
+      },
+      {
+        "type": "ordering",
+        "tokens": [
+          "Avec",
+          "plus",
+          "de",
+          "temps,",
+          "je",
+          "voyagerais"
+        ],
+        "answer": "Avec plus de temps, je voyagerais"
+      },
+      {
+        "type": "mc",
+        "prompt": "\"Pourriez-vous m'aider ?\" is...",
+        "options": [
+          "a polite request",
+          "an order",
+          "a past event"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "type": "fillBlank",
+        "textWithBlank": "Nous ___ voir ce film. (aimer)",
+        "answers": [
+          "aimerions"
+        ],
+        "hint": "nous ending: -ions"
+      }
+    ]
+  },
+  {
+    "id": "fr-gram-si-clauses",
+    "lang": "fr",
+    "cefr": "b1",
+    "title": "Si-clauses: real and hypothetical",
+    "explanationMd": "Two chains to master. Real or likely: **si + présent -> futur** (or present/imperative): *Si tu viens, on **mangera** ensemble.* Hypothetical now: **si + imparfait -> conditionnel présent**: *Si j'**avais** le temps, je **voyagerais**.* The golden rule, and a classic exam trap: NEVER the future or the conditional directly after si. Say *si j'avais*, never *si j'aurais*. **si** shortens to **s'** only before il/ils: *s'il pleut* (but *si elle vient*). The third chain, for past regrets (si + plus-que-parfait -> conditionnel passé), waits at B2.",
+    "patterns": [
+      "si + présent -> futur",
+      "si + imparfait -> conditionnel",
+      "jamais si + futur/conditionnel",
+      "si -> s' + il(s)"
+    ],
+    "prereqIds": [
+      "fr-gram-conditionnel-present"
+    ],
+    "examples": [
+      {
+        "text": "Si tu viens demain, on mangera ensemble.",
+        "translation": "If you come tomorrow, we will eat together."
+      },
+      {
+        "text": "Si j'avais le temps, je voyagerais.",
+        "translation": "If I had time, I would travel."
+      },
+      {
+        "text": "S'il pleut, je reste ici.",
+        "translation": "If it rains, I am staying here.",
+        "note": "si becomes s' before il"
+      }
+    ],
+    "exercises": [
+      {
+        "type": "mc",
+        "prompt": "Si j'___ riche, je voyagerais.",
+        "options": [
+          "étais",
+          "serais",
+          "serai"
+        ],
+        "correctIndex": 0,
+        "feedback": "Never the conditional after si: imparfait."
+      },
+      {
+        "type": "fillBlank",
+        "textWithBlank": "Si tu viens, on ___ ensemble. (manger, futur)",
+        "answers": [
+          "mangera"
+        ],
+        "hint": "on takes the il form"
+      },
+      {
+        "type": "transformation",
+        "instruction": "Put the verbs in the right tenses.",
+        "prompt": "Si je (avoir) le temps, je (voyager).",
+        "answers": [
+          "Si j'avais le temps, je voyagerais.",
+          "Si j'avais le temps, je voyagerais"
+        ]
+      },
+      {
+        "type": "ordering",
+        "tokens": [
+          "Si",
+          "tu",
+          "viens,",
+          "on",
+          "mangera",
+          "ensemble"
+        ],
+        "answer": "Si tu viens, on mangera ensemble"
+      },
+      {
+        "type": "mc",
+        "prompt": "Which one is WRONG?",
+        "options": [
+          "Si j'aurais le temps, je viendrais.",
+          "Si j'avais le temps, je viendrais.",
+          "Si j'ai le temps, je viendrai."
+        ],
+        "correctIndex": 0,
+        "feedback": "si + conditional is the classic error to avoid."
+      },
+      {
+        "type": "fillBlank",
+        "textWithBlank": "___ il pleut, je reste ici. (If)",
+        "answers": [
+          "s'",
+          "S'"
+        ],
+        "hint": "si contracts before il"
+      }
+    ]
+  },
+  {
+    "id": "fr-gram-subjonctif-present",
+    "lang": "fr",
+    "cefr": "b1",
+    "title": "Subjonctif présent: the essentials",
+    "explanationMd": "After certain triggers, the verb in the que-clause switches to the subjunctive. Form it from the ils-stem + **-e, -es, -e, -ions, -iez, -ent**: *ils parlent -> que je parl**e***; *ils finissent -> que je finiss**e***. Key irregulars: que je **sois** (être), que j'**aie** (avoir), que j'**aille** (aller), que je **fasse** (faire), que je **puisse** (pouvoir), que je **sache** (savoir). Core triggers: necessity *il faut que*, will *je veux que*, emotion *je suis content que*, doubt *je ne pense pas que*. Watch out: *espérer que* and affirmative *penser que* take the indicative. And with the same subject, use an infinitive instead: *Je veux partir*, not *que je parte*.",
+    "patterns": [
+      "radical ils + -e / -es / -e / -ions / -iez / -ent",
+      "il faut que / je veux que / content que + subjonctif",
+      "même sujet -> infinitif"
+    ],
+    "prereqIds": [
+      "fr-gram-fixed-structures"
+    ],
+    "examples": [
+      {
+        "text": "Il faut que tu viennes demain.",
+        "translation": "You have to come tomorrow."
+      },
+      {
+        "text": "Je veux que tu sois là.",
+        "translation": "I want you to be there."
+      },
+      {
+        "text": "Je suis contente qu'il fasse beau.",
+        "translation": "I am glad the weather is nice."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "fillBlank",
+        "textWithBlank": "Il faut que tu ___ là. (être)",
+        "answers": [
+          "sois"
+        ],
+        "hint": "irregular subjunctive of être"
+      },
+      {
+        "type": "mc",
+        "prompt": "\"Je veux que tu ___ avec nous.\" (venir)",
+        "options": [
+          "viennes",
+          "viens",
+          "viendras"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "type": "mc",
+        "prompt": "Which trigger does NOT take the subjunctive?",
+        "options": [
+          "espérer que",
+          "il faut que",
+          "vouloir que"
+        ],
+        "correctIndex": 0,
+        "feedback": "J'espère qu'il viendra: espérer takes the indicative."
+      },
+      {
+        "type": "transformation",
+        "instruction": "Rewrite with il faut que.",
+        "prompt": "Tu finis ton travail.",
+        "answers": [
+          "Il faut que tu finisses ton travail.",
+          "Il faut que tu finisses ton travail"
+        ]
+      },
+      {
+        "type": "ordering",
+        "tokens": [
+          "Il",
+          "faut",
+          "que",
+          "tu",
+          "viennes"
+        ],
+        "answer": "Il faut que tu viennes"
+      },
+      {
+        "type": "fillBlank",
+        "textWithBlank": "Je suis content qu'il ___ beau. (faire)",
+        "answers": [
+          "fasse"
+        ],
+        "hint": "irregular subjunctive of faire"
+      }
+    ]
+  },
+  {
+    "id": "fr-gram-relatives-dont-ou",
+    "lang": "fr",
+    "cefr": "b1",
+    "title": "Relative pronouns: où and dont",
+    "explanationMd": "Complete the relative set. **où** = where, and also WHEN after a time noun: *la ville **où** j'habite*, *le jour **où** tu es né* (never quand after a noun). **dont** replaces de + noun. Three uses: verbs built with de (parler de, avoir besoin de): *le livre **dont** je parle*; possession, English whose: *une amie **dont** le père est médecin*; and quantities: *des livres **dont** trois sont bons*. Quick test: if the verb or expression needs *de*, reach for dont. The full system: **qui** (subject), **que** (object), **où** (place/time), **dont** (de + noun).",
+    "patterns": [
+      "nom de lieu/temps + où",
+      "verbe + de -> dont",
+      "dont = whose"
+    ],
+    "prereqIds": [
+      "fr-gram-relative-qui-que"
+    ],
+    "examples": [
+      {
+        "text": "La ville où j'habite est petite.",
+        "translation": "The town where I live is small."
+      },
+      {
+        "text": "Le livre dont je parle est court.",
+        "translation": "The book I am talking about is short.",
+        "note": "parler de -> dont"
+      },
+      {
+        "text": "Une amie dont le père est médecin.",
+        "translation": "A friend whose father is a doctor."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "fillBlank",
+        "textWithBlank": "La ville ___ j'habite est belle.",
+        "answers": [
+          "où"
+        ],
+        "hint": "a place"
+      },
+      {
+        "type": "fillBlank",
+        "textWithBlank": "Le livre ___ je parle est très bon.",
+        "answers": [
+          "dont"
+        ],
+        "hint": "parler DE quelque chose"
+      },
+      {
+        "type": "mc",
+        "prompt": "\"le jour ___ tu es né\"",
+        "options": [
+          "où",
+          "quand",
+          "que"
+        ],
+        "correctIndex": 0,
+        "feedback": "After a time noun, French uses où, not quand."
+      },
+      {
+        "type": "mc",
+        "prompt": "\"a friend whose father is a doctor\" =",
+        "options": [
+          "un ami dont le père est médecin",
+          "un ami que le père est médecin",
+          "un ami qui le père est médecin"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "type": "ordering",
+        "tokens": [
+          "Le",
+          "livre",
+          "dont",
+          "je",
+          "parle",
+          "est",
+          "court"
+        ],
+        "answer": "Le livre dont je parle est court"
+      },
+      {
+        "type": "transformation",
+        "instruction": "Join the two sentences with dont.",
+        "prompt": "Voici le film. Je t'ai parlé de ce film.",
+        "answers": [
+          "Voici le film dont je t'ai parlé.",
+          "Voici le film dont je t'ai parlé"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fr-gram-double-pronouns",
+    "lang": "fr",
+    "cefr": "b1",
+    "title": "Double object pronouns",
+    "explanationMd": "Two pronouns can stack before the verb, in a fixed order: **me/te/nous/vous/se**, then **le/la/les**, then **lui/leur**, then **y**, then **en**. So: *Il **me le** donne* (he gives it to me), but *Je **le lui** donne* (I give it to him: le BEFORE lui!). With y and en: *Il **y en** a* (there are some), *Je **lui en** parle.* Negation wraps around the whole block: *Il ne me le donne pas.* In affirmative commands, the pronouns move after the verb with hyphens: *Donne-**le-moi** !*",
+    "patterns": [
+      "me/te/nous/vous + le/la/les + lui/leur + y + en",
+      "Je le lui donne",
+      "Il y en a",
+      "Donne-le-moi !"
+    ],
+    "prereqIds": [
+      "fr-gram-object-pronouns",
+      "fr-gram-y-en"
+    ],
+    "examples": [
+      {
+        "text": "Il me le donne.",
+        "translation": "He gives it to me."
+      },
+      {
+        "text": "Je le lui donne.",
+        "translation": "I give it to him.",
+        "note": "le comes before lui"
+      },
+      {
+        "text": "Il y en a beaucoup.",
+        "translation": "There are a lot (of them)."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "mc",
+        "prompt": "\"Je donne le livre à Marie\" with two pronouns:",
+        "options": [
+          "Je le lui donne.",
+          "Je lui le donne.",
+          "Je le la donne."
+        ],
+        "correctIndex": 0,
+        "feedback": "le/la/les come before lui/leur."
+      },
+      {
+        "type": "fillBlank",
+        "textWithBlank": "Il me ___ donne. (it, masculine)",
+        "answers": [
+          "le"
+        ],
+        "hint": "me comes first, then the direct object"
+      },
+      {
+        "type": "transformation",
+        "instruction": "Replace both objects with pronouns.",
+        "prompt": "Je donne les clés à Paul.",
+        "answers": [
+          "Je les lui donne.",
+          "Je les lui donne"
+        ]
+      },
+      {
+        "type": "ordering",
+        "tokens": [
+          "Il",
+          "ne",
+          "me",
+          "le",
+          "donne",
+          "pas"
+        ],
+        "answer": "Il ne me le donne pas"
+      },
+      {
+        "type": "mc",
+        "prompt": "\"There are some\" =",
+        "options": [
+          "Il y en a.",
+          "Il en y a.",
+          "Il y a en."
+        ],
+        "correctIndex": 0,
+        "feedback": "y always comes before en."
+      },
+      {
+        "type": "mc",
+        "prompt": "In \"Je le lui donne\", \"lui\" means...",
+        "options": [
+          "to him or to her",
+          "him (direct object)",
+          "to them"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "id": "fr-gram-demonstrative-pronouns",
+    "lang": "fr",
+    "cefr": "b1",
+    "title": "Demonstrative pronouns: celui, ce qui, ce que",
+    "explanationMd": "Stop repeating nouns. **celui / celle / ceux / celles** = the one(s), matching the noun they replace: *Quelle voiture ? **Celle** de Paul* (ownership with de), *ceux **qui** travaillent* (followed by a relative), *celui-**ci** / celui-**là*** (this one / that one). And for \"what\" as a thing: **ce qui** when it is the subject (***Ce qui** me plaît, c'est la mer*), **ce que** when it is the object (*Je fais **ce que** je veux*). Celui and celle never stand alone: they need de, a relative, or -ci/-là after them.",
+    "patterns": [
+      "celui / celle / ceux / celles + de / qui / que / -ci / -là",
+      "ce qui + verbe",
+      "ce que + sujet + verbe"
+    ],
+    "prereqIds": [
+      "fr-gram-demonstratives",
+      "fr-gram-relative-qui-que"
+    ],
+    "examples": [
+      {
+        "text": "Quelle voiture ? Celle de Paul.",
+        "translation": "Which car? Paul's (the one belonging to Paul)."
+      },
+      {
+        "text": "Ceux qui travaillent réussissent.",
+        "translation": "Those who work succeed."
+      },
+      {
+        "text": "Je fais ce que je veux.",
+        "translation": "I do what I want."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "mc",
+        "prompt": "\"Which car? Paul's.\" =",
+        "options": [
+          "Celle de Paul.",
+          "Celui de Paul.",
+          "Ce de Paul."
+        ],
+        "correctIndex": 0,
+        "feedback": "voiture is feminine: celle."
+      },
+      {
+        "type": "fillBlank",
+        "textWithBlank": "Je fais ce ___ je veux.",
+        "answers": [
+          "que"
+        ],
+        "hint": "a subject follows"
+      },
+      {
+        "type": "fillBlank",
+        "textWithBlank": "___ qui me plaît, c'est la mer. (What)",
+        "answers": [
+          "ce",
+          "Ce"
+        ],
+        "hint": "subject of plaît"
+      },
+      {
+        "type": "mc",
+        "prompt": "\"this one\" (masculine) =",
+        "options": [
+          "celui-ci",
+          "celle-ci",
+          "ceux-ci"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "type": "ordering",
+        "tokens": [
+          "Je",
+          "fais",
+          "ce",
+          "que",
+          "je",
+          "veux"
+        ],
+        "answer": "Je fais ce que je veux"
+      },
+      {
+        "type": "transformation",
+        "instruction": "Replace the repeated noun with a demonstrative pronoun.",
+        "prompt": "Ma voiture et la voiture de Paul.",
+        "answers": [
+          "Ma voiture et celle de Paul.",
+          "Ma voiture et celle de Paul"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fr-gram-discours-indirect",
+    "lang": "fr",
+    "cefr": "b1",
+    "title": "Reported speech (present)",
+    "explanationMd": "Report words without quotation marks. Statements take **que**: *\"Je suis fatigué\" -> Il dit **qu'**il est fatigué* (watch the pronoun shift). Yes/no questions take **si**: *Elle demande **si** tu viens.* Question words stay, but the sentence goes back to normal order: no inversion, no est-ce que: *Il demande **où** tu habites.* Two special swaps: *qu'est-ce que / que* -> **ce que** (*Elle demande **ce que** tu fais*) and *qu'est-ce qui* -> **ce qui**. Commands become **de + infinitive**: *\"Viens !\" -> Il me dit **de** venir.* With a past reporting verb the tenses shift too; that is a B2 topic.",
+    "patterns": [
+      "dire que",
+      "demander si",
+      "demander où / quand / pourquoi",
+      "que -> ce que",
+      "ordre -> de + infinitif"
+    ],
+    "prereqIds": [
+      "fr-gram-questions"
+    ],
+    "examples": [
+      {
+        "text": "Il dit qu'il est fatigué.",
+        "translation": "He says (that) he is tired."
+      },
+      {
+        "text": "Elle demande si tu viens demain.",
+        "translation": "She asks if you are coming tomorrow."
+      },
+      {
+        "text": "Il me demande ce que je fais.",
+        "translation": "He asks me what I am doing."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "mc",
+        "prompt": "Report: \"Où habites-tu ?\" -> Il demande ___ j'habite.",
+        "options": [
+          "où",
+          "que",
+          "si"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "type": "fillBlank",
+        "textWithBlank": "Elle demande ___ tu viens. (yes/no question)",
+        "answers": [
+          "si"
+        ],
+        "hint": "if / whether"
+      },
+      {
+        "type": "transformation",
+        "instruction": "Report the question, starting with \"Il demande ce que...\".",
+        "prompt": "\"Qu'est-ce que tu manges ?\"",
+        "answers": [
+          "Il demande ce que tu manges.",
+          "Il demande ce que tu manges"
+        ]
+      },
+      {
+        "type": "ordering",
+        "tokens": [
+          "Il",
+          "dit",
+          "qu'il",
+          "est",
+          "fatigué"
+        ],
+        "answer": "Il dit qu'il est fatigué"
+      },
+      {
+        "type": "mc",
+        "prompt": "Report a command: \"Viens !\" -> Il me dit ___ venir.",
+        "options": [
+          "de",
+          "que",
+          "à"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "type": "fillBlank",
+        "textWithBlank": "Il dit ___ tu es content. (that)",
+        "answers": [
+          "que"
+        ],
+        "hint": "statements are introduced this way"
+      }
+    ]
+  },
+  {
+    "id": "fr-gram-gerondif",
+    "lang": "fr",
+    "cefr": "b1",
+    "title": "Gérondif and participe présent",
+    "explanationMd": "**en + -ant** says while or by doing something: *Je travaille **en écoutant** la radio* (while listening), *Il a appris le français **en regardant** des films* (by watching). Build the -ant form from the nous-stem: *nous écoutons -> écout**ant***. Three irregulars: **étant** (être), **ayant** (avoir), **sachant** (savoir). Rule: both actions must share the same subject. Without **en**, the participe présent works like a mini-clause or adjective, mostly in writing: *les personnes **habitant** ici* (= qui habitent ici), ***Étant** malade, il est resté chez lui.*",
+    "patterns": [
+      "en + radical nous + -ant",
+      "gérondif = while / by doing",
+      "participe présent = qui + verbe (écrit)"
+    ],
+    "prereqIds": [
+      "fr-gram-imparfait"
+    ],
+    "examples": [
+      {
+        "text": "Je travaille en écoutant la radio.",
+        "translation": "I work while listening to the radio."
+      },
+      {
+        "text": "Il a appris le français en regardant des films.",
+        "translation": "He learned French by watching films."
+      },
+      {
+        "text": "Les personnes habitant ici sont gentilles.",
+        "translation": "The people living here are kind.",
+        "note": "participe présent = qui habitent"
+      }
+    ],
+    "exercises": [
+      {
+        "type": "fillBlank",
+        "textWithBlank": "Je mange en ___ la télé. (regarder)",
+        "answers": [
+          "regardant"
+        ],
+        "hint": "nous-stem + -ant"
+      },
+      {
+        "type": "mc",
+        "prompt": "The gérondif of \"faire\" is...",
+        "options": [
+          "en faisant",
+          "en fait",
+          "en fais"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "type": "transformation",
+        "instruction": "Combine the two sentences with the gérondif.",
+        "prompt": "Il travaille. Il écoute de la musique.",
+        "answers": [
+          "Il travaille en écoutant de la musique.",
+          "Il travaille en écoutant de la musique"
+        ]
+      },
+      {
+        "type": "ordering",
+        "tokens": [
+          "Elle",
+          "apprend",
+          "en",
+          "lisant",
+          "des",
+          "livres"
+        ],
+        "answer": "Elle apprend en lisant des livres"
+      },
+      {
+        "type": "mc",
+        "prompt": "\"en travaillant dur\" expresses...",
+        "options": [
+          "how (by working hard)",
+          "a moment in the past",
+          "a wish"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "type": "fillBlank",
+        "textWithBlank": "___ malade, il est resté chez lui. (être, participe présent)",
+        "answers": [
+          "étant",
+          "Étant",
+          "Etant"
+        ],
+        "hint": "irregular participle of être"
+      }
+    ]
+  },
+  {
+    "id": "fr-gram-passive-intro",
+    "lang": "fr",
+    "cefr": "b1",
+    "title": "The passive voice (introduction)",
+    "explanationMd": "Turn the object into the star: **être + past participle**, and the participle agrees with the new subject: *La maison **est vendue**. Les livres **sont vendus**.* The tense lives in être: *La maison **a été construite** en 1900* (passé composé), *Elle **sera vendue** demain* (futur). Name the doer with **par**: *Le livre est lu **par** Marie.* Only verbs that take a direct object can go passive: *dormir* cannot. In speech, French often prefers **on** instead: *On parle français ici* rather than a heavy passive.",
+    "patterns": [
+      "être + participe (accord avec le sujet)",
+      "a été + participe / sera + participe",
+      "par + agent",
+      "on parle... instead of the passive"
+    ],
+    "prereqIds": [
+      "fr-gram-passe-compose-etre"
+    ],
+    "examples": [
+      {
+        "text": "La maison a été construite en 1900.",
+        "translation": "The house was built in 1900.",
+        "note": "construite agrees with la maison"
+      },
+      {
+        "text": "Ce livre est lu par Marie.",
+        "translation": "This book is read by Marie."
+      },
+      {
+        "text": "On parle français ici.",
+        "translation": "French is spoken here.",
+        "note": "on often replaces the passive"
+      }
+    ],
+    "exercises": [
+      {
+        "type": "fillBlank",
+        "textWithBlank": "La maison a été ___ en 1900. (construire)",
+        "answers": [
+          "construite"
+        ],
+        "hint": "the participle agrees with la maison"
+      },
+      {
+        "type": "mc",
+        "prompt": "The doer of a passive verb is usually introduced by...",
+        "options": [
+          "par",
+          "avec",
+          "à"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "type": "transformation",
+        "instruction": "Turn into the passive.",
+        "prompt": "Marie lit le livre.",
+        "answers": [
+          "Le livre est lu par Marie.",
+          "Le livre est lu par Marie"
+        ]
+      },
+      {
+        "type": "ordering",
+        "tokens": [
+          "Le",
+          "livre",
+          "est",
+          "lu",
+          "par",
+          "Marie"
+        ],
+        "answer": "Le livre est lu par Marie"
+      },
+      {
+        "type": "mc",
+        "prompt": "Which verb CANNOT go passive?",
+        "options": [
+          "dormir",
+          "construire",
+          "vendre"
+        ],
+        "correctIndex": 0,
+        "feedback": "No direct object, no passive."
+      },
+      {
+        "type": "mc",
+        "prompt": "\"On parle français ici\" is the everyday substitute for...",
+        "options": [
+          "the passive",
+          "the future",
+          "the subjunctive"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "id": "fr-gram-participle-agreement",
+    "lang": "fr",
+    "cefr": "b1",
+    "title": "Participle agreement with avoir",
+    "explanationMd": "With avoir, the participle normally stays put: *Elle a mangé une pomme.* But it AGREES with a direct object that stands BEFORE the verb. Three cases: an object pronoun: *Ces pommes ? Je **les** ai mangé**es*** ; the relative que: *la lettre **que** j'ai écrit**e*** ; a question word: *Quels livres as-tu lu**s** ?* Two traps that never trigger agreement: indirect objects (*Je **leur** ai parlé*, parler à) and the pronoun **en** (*Des pommes ? J'**en** ai mangé*). Ask yourself: is there a DIRECT object, and is it before the verb?",
+    "patterns": [
+      "objet direct AVANT le verbe -> accord",
+      "les... mangées / que... écrite",
+      "leur / en -> no agreement"
+    ],
+    "prereqIds": [
+      "fr-gram-passe-compose-avoir",
+      "fr-gram-object-pronouns"
+    ],
+    "examples": [
+      {
+        "text": "Ces pommes ? Je les ai mangées.",
+        "translation": "These apples? I ate them.",
+        "note": "les (f pl) stands before the verb"
+      },
+      {
+        "text": "La lettre que j'ai écrite est longue.",
+        "translation": "The letter I wrote is long."
+      },
+      {
+        "text": "Je leur ai parlé.",
+        "translation": "I spoke to them.",
+        "note": "indirect object: no agreement"
+      }
+    ],
+    "exercises": [
+      {
+        "type": "fillBlank",
+        "textWithBlank": "Ces fleurs ? Je les ai ___. (acheter)",
+        "answers": [
+          "achetées"
+        ],
+        "hint": "direct object before the verb, feminine plural"
+      },
+      {
+        "type": "mc",
+        "prompt": "\"la lettre que j'ai ___\"",
+        "options": [
+          "écrite",
+          "écrit",
+          "écrits"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "type": "mc",
+        "prompt": "Why is there no agreement in \"Je leur ai parlé\"?",
+        "options": [
+          "leur is an indirect object",
+          "parler is irregular",
+          "leur is plural"
+        ],
+        "correctIndex": 0,
+        "feedback": "parler à quelqu'un: only preceding DIRECT objects trigger agreement."
+      },
+      {
+        "type": "transformation",
+        "instruction": "Answer with a pronoun; watch the agreement.",
+        "prompt": "Tu as vu Marie ?",
+        "answers": [
+          "Oui, je l'ai vue.",
+          "Oui, je l'ai vue",
+          "Je l'ai vue.",
+          "Je l'ai vue"
+        ]
+      },
+      {
+        "type": "ordering",
+        "tokens": [
+          "Je",
+          "les",
+          "ai",
+          "mangées"
+        ],
+        "answer": "Je les ai mangées"
+      },
+      {
+        "type": "mc",
+        "prompt": "\"Des pommes ? J'en ai ___.\"",
+        "options": [
+          "mangé",
+          "mangées",
+          "mangés"
+        ],
+        "correctIndex": 0,
+        "feedback": "en never triggers agreement."
+      }
+    ]
+  },
+  {
+    "id": "fr-gram-cause-consequence-purpose",
+    "lang": "fr",
+    "cefr": "b1",
+    "title": "Cause, consequence, purpose",
+    "explanationMd": "Cause: **parce que** answers why; **puisque** = since (both already know it); **comme** = as, only at the START of the sentence: *Comme il pleut, je reste.* With nouns: **grâce à** (positive cause) vs **à cause de** (negative): *grâce à ton aide, à cause de la pluie*. Turning a verb into a noun (nominalisation) powers these: partir -> **le départ**, augmenter -> **l'augmentation**: *à cause du départ de Paul*. Consequence: **donc, alors, c'est pourquoi, si bien que**. Purpose: **pour + infinitive** with the same subject (*Je pars tôt pour éviter le trafic*), **pour que + subjonctif** when subjects differ: *Je parle lentement **pour que** tu comprennes.*",
+    "patterns": [
+      "comme + phrase (en tête)",
+      "grâce à / à cause de + nom",
+      "verbe -> nom: partir -> le départ",
+      "pour + infinitif / pour que + subjonctif"
+    ],
+    "prereqIds": [
+      "fr-gram-basic-connectors",
+      "fr-gram-subjonctif-present"
+    ],
+    "examples": [
+      {
+        "text": "Comme il pleut, je reste ici.",
+        "translation": "As it is raining, I am staying here."
+      },
+      {
+        "text": "Grâce à ton aide, j'ai réussi.",
+        "translation": "Thanks to your help, I succeeded."
+      },
+      {
+        "text": "Je parle lentement pour que tu comprennes.",
+        "translation": "I speak slowly so that you understand."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "mc",
+        "prompt": "\"___ il pleut, nous restons ici.\" (at the start of the sentence)",
+        "options": [
+          "Comme",
+          "Parce que",
+          "Donc"
+        ],
+        "correctIndex": 0,
+        "feedback": "comme opens the sentence; parce que usually follows the main clause."
+      },
+      {
+        "type": "fillBlank",
+        "textWithBlank": "J'ai réussi ___ à ton aide. (thanks to)",
+        "answers": [
+          "grâce"
+        ],
+        "hint": "positive cause"
+      },
+      {
+        "type": "mc",
+        "prompt": "\"pour que\" is followed by...",
+        "options": [
+          "the subjunctive",
+          "the infinitive",
+          "the future"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "type": "fillBlank",
+        "textWithBlank": "Je parle fort pour que tu m'___. (entendre, subjonctif)",
+        "answers": [
+          "entendes"
+        ],
+        "hint": "different subjects: pour que + subjonctif"
+      },
+      {
+        "type": "transformation",
+        "instruction": "Give the noun for this verb, with its article (nominalisation).",
+        "prompt": "partir",
+        "answers": [
+          "le départ",
+          "départ"
+        ]
+      },
+      {
+        "type": "ordering",
+        "tokens": [
+          "Il",
+          "pleut,",
+          "donc",
+          "je",
+          "reste",
+          "ici"
+        ],
+        "answer": "Il pleut, donc je reste ici"
+      }
+    ]
+  },
+  {
+    "id": "fr-gram-indefinites-ne-que",
+    "lang": "fr",
+    "cefr": "b1",
+    "title": "Indefinites and ne ... que",
+    "explanationMd": "The vague-quantity words: **chacun** (each one), **quelques** + noun (a few), **plusieurs** (several), **certains** (some people/some of them), **tout / toute / tous / toutes** (*tous les jours*), **quelqu'un / quelque chose** and their negatives **personne / rien**. **aucun(e) ... ne** = not a single: ***Aucun** train **ne** part.* And the restriction **ne ... que** = only. It looks like a negation but is not one: *Je **n'**ai **que** dix euros* = I only have ten euros. The que sits right before the restricted element: *Je ne bois **que** de l'eau.*",
+    "patterns": [
+      "chacun / quelques / plusieurs / certains",
+      "aucun ... ne",
+      "ne ... que = only"
+    ],
+    "prereqIds": [
+      "fr-gram-complex-negation"
+    ],
+    "examples": [
+      {
+        "text": "Chacun a son livre.",
+        "translation": "Each one has their own book."
+      },
+      {
+        "text": "Je n'ai que dix euros.",
+        "translation": "I only have ten euros.",
+        "note": "ne...que restricts, it does not negate"
+      },
+      {
+        "text": "Aucun train ne part aujourd'hui.",
+        "translation": "Not a single train leaves today."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "mc",
+        "prompt": "\"Je n'ai que dix euros\" means...",
+        "options": [
+          "I only have ten euros",
+          "I do not have ten euros",
+          "I have at least ten euros"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "type": "fillBlank",
+        "textWithBlank": "___ train ne part aujourd'hui. (Not a single)",
+        "answers": [
+          "aucun",
+          "Aucun"
+        ],
+        "hint": "pairs with ne"
+      },
+      {
+        "type": "fillBlank",
+        "textWithBlank": "Je ne bois ___ de l'eau. (only)",
+        "answers": [
+          "que"
+        ],
+        "hint": "restriction, not negation"
+      },
+      {
+        "type": "mc",
+        "prompt": "\"each one\" =",
+        "options": [
+          "chacun",
+          "chaque",
+          "certains"
+        ],
+        "correctIndex": 0,
+        "feedback": "chaque needs a noun after it; chacun stands alone."
+      },
+      {
+        "type": "ordering",
+        "tokens": [
+          "Je",
+          "n'ai",
+          "que",
+          "dix",
+          "euros"
+        ],
+        "answer": "Je n'ai que dix euros"
+      },
+      {
+        "type": "transformation",
+        "instruction": "Say you only speak French, with ne ... que.",
+        "prompt": "Je parle français.",
+        "answers": [
+          "Je ne parle que français.",
+          "Je ne parle que français"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fr-gram-subjonctif-mastery",
+    "lang": "fr",
+    "cefr": "b2",
+    "title": "Subjonctif: mastery and subjonctif passé",
+    "explanationMd": "The B2 mood map. Subjunctive after: will and necessity, emotion (*je regrette que*), doubt and denial (*je doute que, il est peu probable que*), judgment impersonals (*il est important/normal que*). Indicative after certainty and declaration: *je sais que, il est certain que, j'espère que*. **Penser** and **croire** flip: affirmative -> indicative, negative or question -> subjunctive: *Je ne pense pas qu'il **vienne**.* The **subjonctif passé** (subjunctive of avoir/être + participle) marks a completed action: *Je suis content que tu **sois venu**.* After a superlative, the subjunctive adds a shade of opinion: *le meilleur film que j'**aie** vu.*",
+    "patterns": [
+      "doute / émotion / jugement -> subjonctif",
+      "certitude -> indicatif",
+      "ne pas penser que + subjonctif",
+      "subjonctif passé: que tu sois venu"
+    ],
+    "prereqIds": [
+      "fr-gram-subjonctif-present"
+    ],
+    "examples": [
+      {
+        "text": "Je ne pense pas qu'il vienne.",
+        "translation": "I do not think he is coming."
+      },
+      {
+        "text": "Je suis content que tu sois venu.",
+        "translation": "I am glad you came.",
+        "note": "subjonctif passé: completed action"
+      },
+      {
+        "text": "C'est le meilleur livre que j'aie lu.",
+        "translation": "It is the best book I have read."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "mc",
+        "prompt": "\"Je pense qu'il ___ raison.\"",
+        "options": [
+          "a",
+          "ait",
+          "aura"
+        ],
+        "correctIndex": 0,
+        "feedback": "Affirmative penser takes the indicative."
+      },
+      {
+        "type": "mc",
+        "prompt": "\"Je ne pense pas qu'il ___ raison.\"",
+        "options": [
+          "ait",
+          "a",
+          "avait"
+        ],
+        "correctIndex": 0,
+        "feedback": "Negated penser flips to the subjunctive."
+      },
+      {
+        "type": "fillBlank",
+        "textWithBlank": "Je suis content que tu ___ venu. (être, subjonctif passé)",
+        "answers": [
+          "sois"
+        ],
+        "hint": "subjunctive auxiliary + participle"
+      },
+      {
+        "type": "transformation",
+        "instruction": "Rewrite in the negative; watch the mood.",
+        "prompt": "Je crois qu'il est là.",
+        "answers": [
+          "Je ne crois pas qu'il soit là.",
+          "Je ne crois pas qu'il soit là"
+        ]
+      },
+      {
+        "type": "ordering",
+        "tokens": [
+          "C'est",
+          "le",
+          "meilleur",
+          "film",
+          "que",
+          "j'aie",
+          "vu"
+        ],
+        "answer": "C'est le meilleur film que j'aie vu"
+      },
+      {
+        "type": "mc",
+        "prompt": "Which trigger takes the INDICATIVE?",
+        "options": [
+          "il est certain que",
+          "il est important que",
+          "je doute que"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "id": "fr-gram-conjunctions-mood",
+    "lang": "fr",
+    "cefr": "b2",
+    "title": "Conjunctions: subjunctive, indicative or infinitive?",
+    "explanationMd": "The classic DELF sorting task. SUBJUNCTIVE after: **bien que / quoique** (although), **avant que** (before), **pour que / afin que**, **à condition que**, **jusqu'à ce que**, **à moins que** (unless). INDICATIVE after: **même si** (even if!), **parce que**, **pendant que**, **alors que**, and officially **après que**. When both halves share a subject, prefer the infinitive version: **avant de, afin de / pour, à condition de, sans** + infinitive: *avant **de** partir*, not *avant que je parte*. The trap pair to burn in: *bien qu'il **soit** malade* (subjunctive) vs *même s'il **est** malade* (indicative), both meaning although/even if.",
+    "patterns": [
+      "bien que / avant que / pour que / jusqu'à ce que + subjonctif",
+      "même si / pendant que / après que + indicatif",
+      "même sujet -> avant de / afin de + infinitif"
+    ],
+    "prereqIds": [
+      "fr-gram-subjonctif-mastery"
+    ],
+    "examples": [
+      {
+        "text": "Bien qu'il soit malade, il travaille.",
+        "translation": "Although he is sick, he works."
+      },
+      {
+        "text": "Même s'il est malade, il travaille.",
+        "translation": "Even if he is sick, he works.",
+        "note": "même si takes the indicative"
+      },
+      {
+        "text": "Avant de partir, ferme la porte.",
+        "translation": "Before leaving, close the door."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "mc",
+        "prompt": "\"Bien qu'il ___ malade, il travaille.\"",
+        "options": [
+          "soit",
+          "est",
+          "sera"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "type": "mc",
+        "prompt": "\"Même s'il ___ riche, il vit simplement.\"",
+        "options": [
+          "est",
+          "soit",
+          "serait"
+        ],
+        "correctIndex": 0,
+        "feedback": "même si always takes the indicative."
+      },
+      {
+        "type": "fillBlank",
+        "textWithBlank": "Avant ___ partir, ferme la porte. (same subject)",
+        "answers": [
+          "de"
+        ],
+        "hint": "infinitive version"
+      },
+      {
+        "type": "transformation",
+        "instruction": "Same subject: replace the que-clause with an infinitive.",
+        "prompt": "Je ferme la porte avant que je parte.",
+        "answers": [
+          "Je ferme la porte avant de partir.",
+          "Je ferme la porte avant de partir"
+        ]
+      },
+      {
+        "type": "ordering",
+        "tokens": [
+          "Bien",
+          "qu'il",
+          "soit",
+          "malade,",
+          "il",
+          "travaille"
+        ],
+        "answer": "Bien qu'il soit malade, il travaille"
+      },
+      {
+        "type": "mc",
+        "prompt": "Which conjunction takes the subjunctive?",
+        "options": [
+          "jusqu'à ce que",
+          "pendant que",
+          "parce que"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "id": "fr-gram-conditionnel-passe",
+    "lang": "fr",
+    "cefr": "b2",
+    "title": "Conditionnel passé and past hypotheses",
+    "explanationMd": "Would have: conditionnel of avoir/être + past participle: *j'**aurais aimé*** (I would have liked), *elle **serait venue*** (she would have come). It completes the third si-chain: **si + plus-que-parfait -> conditionnel passé**: *Si j'**avais su**, je ne **serais** pas **venu*** (if I had known, I would not have come). Still never a conditional directly after si. Two everyday uses: reproach with devoir, *Tu **aurais dû** m'appeler* (you should have called), and missed possibility with pouvoir, *J'**aurais pu** t'aider* (I could have helped you).",
+    "patterns": [
+      "conditionnel de avoir/être + participe",
+      "si + plus-que-parfait -> conditionnel passé",
+      "aurais dû = should have, aurais pu = could have"
+    ],
+    "prereqIds": [
+      "fr-gram-conditionnel-present",
+      "fr-gram-si-clauses"
+    ],
+    "examples": [
+      {
+        "text": "Si j'avais su, je ne serais pas venu.",
+        "translation": "If I had known, I would not have come."
+      },
+      {
+        "text": "Tu aurais dû m'appeler.",
+        "translation": "You should have called me."
+      },
+      {
+        "text": "À ta place, j'aurais accepté.",
+        "translation": "In your place, I would have accepted."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "fillBlank",
+        "textWithBlank": "Si j'avais su, je ne ___ pas venu. (être)",
+        "answers": [
+          "serais"
+        ],
+        "hint": "conditionnel of être"
+      },
+      {
+        "type": "mc",
+        "prompt": "\"You should have called\" =",
+        "options": [
+          "Tu aurais dû appeler.",
+          "Tu devrais appeler.",
+          "Tu as dû appeler."
+        ],
+        "correctIndex": 0
+      },
+      {
+        "type": "transformation",
+        "instruction": "Turn into a past hypothesis (si + plus-que-parfait -> conditionnel passé).",
+        "prompt": "Si j'ai le temps, je viens.",
+        "answers": [
+          "Si j'avais eu le temps, je serais venu.",
+          "Si j'avais eu le temps, je serais venu",
+          "Si j'avais eu le temps, je serais venue.",
+          "Si j'avais eu le temps, je serais venue"
+        ]
+      },
+      {
+        "type": "ordering",
+        "tokens": [
+          "Si",
+          "j'avais",
+          "su,",
+          "je",
+          "serais",
+          "resté"
+        ],
+        "answer": "Si j'avais su, je serais resté"
+      },
+      {
+        "type": "mc",
+        "prompt": "\"Si tu ___ venu, tu aurais vu Marie.\"",
+        "options": [
+          "étais",
+          "serais",
+          "es"
+        ],
+        "correctIndex": 0,
+        "feedback": "plus-que-parfait after si: si tu étais venu."
+      },
+      {
+        "type": "mc",
+        "prompt": "\"J'aurais pu t'aider\" expresses...",
+        "options": [
+          "a missed possibility",
+          "a future plan",
+          "an order"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "id": "fr-gram-discours-rapporte-passe",
+    "lang": "fr",
+    "cefr": "b2",
+    "title": "Reported speech in the past (concordance des temps)",
+    "explanationMd": "When the reporting verb is in the past (*il a dit que..., elle a demandé si...*), the reported tenses shift back. This is the concordance des temps: présent -> **imparfait** (*\"Je suis fatigué\" -> Il a dit qu'il **était** fatigué*); passé composé -> **plus-que-parfait** (*qu'il **avait fini***); futur simple -> **conditionnel présent** (*\"Je viendrai\" -> qu'il **viendrait***). The imparfait and the conditionnel stay as they are. Time markers shift too: aujourd'hui -> **ce jour-là**, demain -> **le lendemain**, hier -> **la veille**, ici -> là. Full example: *\"Je viendrai demain\" -> Il a dit qu'il **viendrait le lendemain**.*",
+    "patterns": [
+      "présent -> imparfait",
+      "passé composé -> plus-que-parfait",
+      "futur -> conditionnel",
+      "demain -> le lendemain, hier -> la veille"
+    ],
+    "prereqIds": [
+      "fr-gram-discours-indirect",
+      "fr-gram-plus-que-parfait"
+    ],
+    "examples": [
+      {
+        "text": "Il a dit qu'il était fatigué.",
+        "translation": "He said he was tired.",
+        "note": "présent shifts to imparfait"
+      },
+      {
+        "text": "Elle a dit qu'elle viendrait le lendemain.",
+        "translation": "She said she would come the next day."
+      },
+      {
+        "text": "Il a dit qu'il avait fini.",
+        "translation": "He said he had finished."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "mc",
+        "prompt": "Report in the past: \"Je suis fatigué.\" -> Il a dit qu'il ___ fatigué.",
+        "options": [
+          "était",
+          "est",
+          "serait"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "type": "mc",
+        "prompt": "\"Je viendrai\" reported in the past becomes...",
+        "options": [
+          "qu'il viendrait",
+          "qu'il viendra",
+          "qu'il venait"
+        ],
+        "correctIndex": 0,
+        "feedback": "futur -> conditionnel présent."
+      },
+      {
+        "type": "fillBlank",
+        "textWithBlank": "\"J'ai fini\" -> Elle a dit qu'elle ___ fini.",
+        "answers": [
+          "avait"
+        ],
+        "hint": "passé composé shifts to plus-que-parfait"
+      },
+      {
+        "type": "mc",
+        "prompt": "\"demain\" in past reported speech becomes...",
+        "options": [
+          "le lendemain",
+          "la veille",
+          "ce jour-là"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "type": "transformation",
+        "instruction": "Report in the past; shift tense and time marker.",
+        "prompt": "Il a dit : \"Je viendrai demain.\"",
+        "answers": [
+          "Il a dit qu'il viendrait le lendemain.",
+          "Il a dit qu'il viendrait le lendemain"
+        ]
+      },
+      {
+        "type": "ordering",
+        "tokens": [
+          "Il",
+          "a",
+          "dit",
+          "qu'il",
+          "était",
+          "fatigué"
+        ],
+        "answer": "Il a dit qu'il était fatigué"
+      }
+    ]
+  },
+  {
+    "id": "fr-gram-passive-mastery",
+    "lang": "fr",
+    "cefr": "b2",
+    "title": "Passive voice: mastery",
+    "explanationMd": "Three refinements. First, the agent: **par** for real actions (*mordu **par** un chien*), **de** for states, feelings and descriptions (*aimé **de** tous, couvert **de** neige*). Second, the pronominal passive for general truths about things: *Ce vin **se boit** frais. Ça ne **se dit** pas* (that isn't said). Third, **se faire + infinitive** when the subject suffers or arranges the action: *Il **s'est fait voler** son vélo* (he had his bike stolen). Remember: only a DIRECT object can become a passive subject; with *demander à quelqu'un*, keep on: *On lui a demandé de partir.*",
+    "patterns": [
+      "par + action / de + état",
+      "se + verbe: ce vin se boit frais",
+      "se faire + infinitif",
+      "objet indirect: keep on"
+    ],
+    "prereqIds": [
+      "fr-gram-passive-intro"
+    ],
+    "examples": [
+      {
+        "text": "Elle est aimée de tous.",
+        "translation": "She is loved by everyone.",
+        "note": "de for feelings and states"
+      },
+      {
+        "text": "Ce vin se boit très frais.",
+        "translation": "This wine is drunk very chilled."
+      },
+      {
+        "text": "Il s'est fait voler son vélo.",
+        "translation": "He had his bike stolen."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "mc",
+        "prompt": "\"couvert ___ neige\"",
+        "options": [
+          "de",
+          "par",
+          "avec"
+        ],
+        "correctIndex": 0,
+        "feedback": "States and descriptions take de."
+      },
+      {
+        "type": "mc",
+        "prompt": "\"That isn't said\" (general rule) =",
+        "options": [
+          "Ça ne se dit pas.",
+          "Ça n'est pas dit.",
+          "On ne se dit ça."
+        ],
+        "correctIndex": 0
+      },
+      {
+        "type": "fillBlank",
+        "textWithBlank": "Ce vin se ___ frais. (boire)",
+        "answers": [
+          "boit"
+        ],
+        "hint": "pronominal passive"
+      },
+      {
+        "type": "transformation",
+        "instruction": "Rewrite with se faire + infinitive.",
+        "prompt": "On a volé son vélo. (il)",
+        "answers": [
+          "Il s'est fait voler son vélo.",
+          "Il s'est fait voler son vélo"
+        ]
+      },
+      {
+        "type": "ordering",
+        "tokens": [
+          "Ce",
+          "vin",
+          "se",
+          "boit",
+          "frais"
+        ],
+        "answer": "Ce vin se boit frais"
+      },
+      {
+        "type": "mc",
+        "prompt": "\"aimé de tous\" uses de because...",
+        "options": [
+          "the verb expresses a state or feeling",
+          "tous is plural",
+          "par is informal"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "id": "fr-gram-futur-anterieur",
+    "lang": "fr",
+    "cefr": "b2",
+    "title": "Futur antérieur",
+    "explanationMd": "The future of avoir/être + past participle: *j'**aurai fini***, *elle **sera partie***. It marks what will ALREADY be done before another future moment: *Quand tu arriveras, j'**aurai fini**.* French demands it after **quand, dès que, aussitôt que, une fois que** when one future action precedes another, exactly where English hides the future: *Dès que j'**aurai mangé**, on partira* (as soon as I have eaten). Second use: a guess about the past: *Il n'est pas là ? Il **aura oublié*** (he must have forgotten). Think of it as the mirror of the plus-que-parfait: before a past point there, before a future point here.",
+    "patterns": [
+      "futur de avoir/être + participe",
+      "quand / dès que + futur antérieur, ... futur",
+      "il aura oublié = guess about the past"
+    ],
+    "prereqIds": [
+      "fr-gram-futur-simple",
+      "fr-gram-plus-que-parfait"
+    ],
+    "examples": [
+      {
+        "text": "Quand tu arriveras, j'aurai fini.",
+        "translation": "When you arrive, I will have finished."
+      },
+      {
+        "text": "Dès que j'aurai mangé, on partira.",
+        "translation": "As soon as I have eaten, we will leave."
+      },
+      {
+        "text": "Il n'est pas là ? Il aura oublié.",
+        "translation": "He is not here? He must have forgotten.",
+        "note": "assumption about the past"
+      }
+    ],
+    "exercises": [
+      {
+        "type": "fillBlank",
+        "textWithBlank": "Quand tu arriveras, j'___ fini. (avoir)",
+        "answers": [
+          "aurai"
+        ],
+        "hint": "future of avoir"
+      },
+      {
+        "type": "mc",
+        "prompt": "\"Dès que j'___ mangé, on partira.\"",
+        "options": [
+          "aurai",
+          "ai",
+          "aurais"
+        ],
+        "correctIndex": 0,
+        "feedback": "dès que + futur antérieur when the action comes first."
+      },
+      {
+        "type": "transformation",
+        "instruction": "Put the bracketed verb into the futur antérieur.",
+        "prompt": "Quand je (finir), je t'appellerai.",
+        "answers": [
+          "Quand j'aurai fini, je t'appellerai.",
+          "Quand j'aurai fini, je t'appellerai"
+        ]
+      },
+      {
+        "type": "ordering",
+        "tokens": [
+          "Quand",
+          "tu",
+          "arriveras,",
+          "j'aurai",
+          "fini"
+        ],
+        "answer": "Quand tu arriveras, j'aurai fini"
+      },
+      {
+        "type": "mc",
+        "prompt": "\"Il aura oublié\" here expresses...",
+        "options": [
+          "a guess about the past",
+          "a completed future plan",
+          "a polite request"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "type": "mc",
+        "prompt": "The plus-que-parfait is to the past what the futur antérieur is to...",
+        "options": [
+          "the future",
+          "the present",
+          "the conditional"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "id": "fr-gram-lequel-relatives",
+    "lang": "fr",
+    "cefr": "b2",
+    "title": "Compound relatives: lequel, auquel, duquel",
+    "explanationMd": "After a preposition, the relative pronoun is **lequel / laquelle / lesquels / lesquelles**: *la table **sur laquelle** j'écris, l'ami **avec lequel** je voyage.* With **à** it contracts: **auquel, à laquelle, auxquels, auxquelles**: *le projet **auquel** je pense* (penser à). With **de**: **duquel, de laquelle, desquels, desquelles**, needed after compound prepositions like à côté de, à cause de, au sujet de: *le parc **à côté duquel** j'habite* (plain de-verbs still prefer dont). For people, preposition + **qui** is the natural alternative: *l'ami **avec qui** je voyage.* Finally **ce dont** = what, for de-verbs: *Voici **ce dont** j'ai besoin.*",
+    "patterns": [
+      "préposition + lequel / laquelle",
+      "à + lequel -> auquel",
+      "à côté de + lequel -> duquel",
+      "personne: préposition + qui",
+      "ce dont"
+    ],
+    "prereqIds": [
+      "fr-gram-relatives-dont-ou"
+    ],
+    "examples": [
+      {
+        "text": "La table sur laquelle j'écris est vieille.",
+        "translation": "The table on which I am writing is old."
+      },
+      {
+        "text": "Le projet auquel je pense est secret.",
+        "translation": "The project I am thinking about is secret.",
+        "note": "penser à -> auquel"
+      },
+      {
+        "text": "Voici ce dont j'ai besoin.",
+        "translation": "Here is what I need."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "mc",
+        "prompt": "\"le projet ___ je pense\" (penser à)",
+        "options": [
+          "auquel",
+          "dont",
+          "que"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "type": "fillBlank",
+        "textWithBlank": "La chaise sur ___ je suis assis est vieille.",
+        "answers": [
+          "laquelle"
+        ],
+        "hint": "chaise is feminine"
+      },
+      {
+        "type": "mc",
+        "prompt": "\"le parc à côté ___ j'habite\"",
+        "options": [
+          "duquel",
+          "dont",
+          "de lequel"
+        ],
+        "correctIndex": 0,
+        "feedback": "Compound prepositions need duquel; dont cannot follow à côté."
+      },
+      {
+        "type": "transformation",
+        "instruction": "Join the two sentences with a compound relative.",
+        "prompt": "Je pense à ce projet. Ce projet est secret.",
+        "answers": [
+          "Le projet auquel je pense est secret.",
+          "Le projet auquel je pense est secret"
+        ]
+      },
+      {
+        "type": "ordering",
+        "tokens": [
+          "Voici",
+          "ce",
+          "dont",
+          "j'ai",
+          "besoin"
+        ],
+        "answer": "Voici ce dont j'ai besoin"
+      },
+      {
+        "type": "mc",
+        "prompt": "For a person, you can also say...",
+        "options": [
+          "l'ami avec qui je voyage",
+          "l'ami avec dont je voyage",
+          "l'ami avec où je voyage"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "id": "fr-gram-infinitif-passe",
+    "lang": "fr",
+    "cefr": "b2",
+    "title": "Infinitif passé and participle clauses",
+    "explanationMd": "**après + infinitif passé** (avoir/être + participle) sequences two actions by the same subject: *Après **avoir mangé**, il est parti. Après **être arrivée**, elle a téléphoné* (with être the participle still agrees). The infinitif passé also follows thanking and apologizing: *Merci d'**être venu**. Je m'excuse d'**avoir oublié**.* Written French compresses whole clauses with **ayant / étant + participle**: *Ayant fini son travail, il est parti* (having finished his work). You will also read absolute participle openings: *Une fois le film **terminé**, nous sommes sortis.*",
+    "patterns": [
+      "après + avoir/être + participe",
+      "merci de + infinitif passé",
+      "ayant / étant + participe (écrit)",
+      "une fois + participe"
+    ],
+    "prereqIds": [
+      "fr-gram-passe-compose-avoir",
+      "fr-gram-gerondif"
+    ],
+    "examples": [
+      {
+        "text": "Après avoir mangé, il est parti.",
+        "translation": "After eating, he left."
+      },
+      {
+        "text": "Après être arrivée, elle a téléphoné.",
+        "translation": "After arriving, she made a call.",
+        "note": "être: the participle agrees with elle"
+      },
+      {
+        "text": "Ayant fini son travail, il est parti.",
+        "translation": "Having finished his work, he left."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "fillBlank",
+        "textWithBlank": "Après ___ mangé, il est parti.",
+        "answers": [
+          "avoir"
+        ],
+        "hint": "manger takes avoir"
+      },
+      {
+        "type": "mc",
+        "prompt": "\"Après ___ arrivée, elle a téléphoné.\"",
+        "options": [
+          "être",
+          "avoir",
+          "est"
+        ],
+        "correctIndex": 0,
+        "feedback": "arriver takes être, and arrivée agrees with elle."
+      },
+      {
+        "type": "transformation",
+        "instruction": "Rewrite with après + infinitif passé.",
+        "prompt": "Il a mangé, puis il est parti.",
+        "answers": [
+          "Après avoir mangé, il est parti.",
+          "Après avoir mangé, il est parti"
+        ]
+      },
+      {
+        "type": "ordering",
+        "tokens": [
+          "Après",
+          "avoir",
+          "mangé,",
+          "il",
+          "est",
+          "parti"
+        ],
+        "answer": "Après avoir mangé, il est parti"
+      },
+      {
+        "type": "mc",
+        "prompt": "\"Ayant fini son travail, il est parti\" means...",
+        "options": [
+          "Having finished his work, he left",
+          "While finishing his work, he left",
+          "Before finishing his work, he left"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "type": "mc",
+        "prompt": "\"Merci d'___ venu.\"",
+        "options": [
+          "être",
+          "avoir",
+          "es"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+  {
+    "id": "fr-gram-verbal-prepositions",
+    "lang": "fr",
+    "cefr": "b2",
+    "title": "Verbs and adjectives with à and de",
+    "explanationMd": "At B2 the pairings must be automatic. Verb + **à** + noun: penser à, s'intéresser à, répondre à, jouer **à** (games, sports). Verb + **de** + noun: parler de, se souvenir de, avoir besoin de, jouer **de** (instruments). Meaning contrasts: *penser **à*** (think about) vs *penser **de*** (opinion: *Que penses-tu **de** ce film ?*). Adjectives: content / fier / sûr **de**, prêt **à**. And the impersonal flip: *Ce texte est facile **à** lire* but *Il est facile **de** lire ce texte.* Pronoun payoff: à + thing -> **y**, de + thing -> **en**, à + person -> lui/leur or tonic (*Je pense **à elle***).",
+    "patterns": [
+      "penser à / parler de",
+      "jouer à (sport) / jouer de (instrument)",
+      "facile à + inf / il est facile de + inf",
+      "à -> y, de -> en"
+    ],
+    "prereqIds": [
+      "fr-gram-verb-infinitive"
+    ],
+    "examples": [
+      {
+        "text": "Je joue au tennis, il joue du piano.",
+        "translation": "I play tennis, he plays the piano."
+      },
+      {
+        "text": "Que penses-tu de ce film ?",
+        "translation": "What do you think of this film?",
+        "note": "opinion: penser de"
+      },
+      {
+        "text": "Ce texte est facile à lire.",
+        "translation": "This text is easy to read."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "fillBlank",
+        "textWithBlank": "Elle joue ___ piano.",
+        "answers": [
+          "du"
+        ],
+        "hint": "instruments: jouer de"
+      },
+      {
+        "type": "fillBlank",
+        "textWithBlank": "Nous jouons ___ football.",
+        "answers": [
+          "au"
+        ],
+        "hint": "sports: jouer à"
+      },
+      {
+        "type": "mc",
+        "prompt": "\"Que penses-tu ___ ce livre ?\" (opinion)",
+        "options": [
+          "de",
+          "à",
+          "sur"
+        ],
+        "correctIndex": 0,
+        "feedback": "penser de = opinion; penser à = have in mind."
+      },
+      {
+        "type": "mc",
+        "prompt": "\"Il est facile ___ lire ce texte.\" (impersonal)",
+        "options": [
+          "de",
+          "à",
+          "pour"
+        ],
+        "correctIndex": 0,
+        "feedback": "Impersonal il est facile DE; but ce texte est facile À lire."
+      },
+      {
+        "type": "transformation",
+        "instruction": "Replace the de-phrase with a pronoun.",
+        "prompt": "J'ai besoin de vacances.",
+        "answers": [
+          "J'en ai besoin.",
+          "J'en ai besoin"
+        ]
+      },
+      {
+        "type": "ordering",
+        "tokens": [
+          "Je",
+          "pense",
+          "souvent",
+          "à",
+          "elle"
+        ],
+        "answer": "Je pense souvent à elle"
+      }
+    ]
+  },
+  {
+    "id": "fr-gram-logical-connectors",
+    "lang": "fr",
+    "cefr": "b2",
+    "title": "Logical connectors: nuance",
+    "explanationMd": "B2 argues; these words carry the argument. Opposition and concession: **pourtant** (yet, surprising: *Il est riche, pourtant il vit simplement*), **cependant / toutefois** (however, formal), **néanmoins** (nevertheless), **en revanche / par contre** (on the other hand: plain contrast, no surprise), **malgré + noun** (despite), **quand même** (all the same). The conjunction **or** introduces the decisive twist in reasoning, never English or. Structuring: **d'ailleurs** (besides), **en effet** (indeed: CONFIRMS the previous sentence), **par conséquent** (as a result). Trap: to contradict, use **en fait** (actually), not en effet.",
+    "patterns": [
+      "pourtant / cependant / néanmoins",
+      "en revanche = plain contrast",
+      "malgré + nom",
+      "en effet confirms, en fait corrects"
+    ],
+    "prereqIds": [
+      "fr-gram-basic-connectors"
+    ],
+    "examples": [
+      {
+        "text": "Il est riche, pourtant il vit simplement.",
+        "translation": "He is rich, yet he lives simply."
+      },
+      {
+        "text": "Malgré la pluie, on est sortis.",
+        "translation": "Despite the rain, we went out."
+      },
+      {
+        "text": "Tout semblait normal. Or, la porte était ouverte.",
+        "translation": "Everything seemed normal. And yet, the door was open.",
+        "note": "or introduces the twist"
+      }
+    ],
+    "exercises": [
+      {
+        "type": "mc",
+        "prompt": "\"Il est riche, ___ il vit simplement.\" (yet, surprising)",
+        "options": [
+          "pourtant",
+          "donc",
+          "d'ailleurs"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "type": "fillBlank",
+        "textWithBlank": "___ la pluie, nous sommes sortis. (Despite)",
+        "answers": [
+          "malgré",
+          "Malgré"
+        ],
+        "hint": "followed by a noun"
+      },
+      {
+        "type": "mc",
+        "prompt": "\"en effet\" is used to...",
+        "options": [
+          "confirm what was just said",
+          "contradict what was just said",
+          "ask a question"
+        ],
+        "correctIndex": 0,
+        "feedback": "To correct or contradict, use en fait."
+      },
+      {
+        "type": "mc",
+        "prompt": "Which connector marks a plain contrast (on the other hand)?",
+        "options": [
+          "en revanche",
+          "néanmoins",
+          "en effet"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "type": "transformation",
+        "instruction": "Link the two sentences with pourtant.",
+        "prompt": "Il est malade. Il travaille.",
+        "answers": [
+          "Il est malade, pourtant il travaille.",
+          "Il est malade, pourtant il travaille",
+          "Il est malade pourtant il travaille.",
+          "Il est malade pourtant il travaille"
+        ]
+      },
+      {
+        "type": "ordering",
+        "tokens": [
+          "Malgré",
+          "la",
+          "pluie,",
+          "on",
+          "est",
+          "sortis"
+        ],
+        "answer": "Malgré la pluie, on est sortis"
+      }
+    ]
+  },
+  {
+    "id": "fr-gram-mise-en-relief",
+    "lang": "fr",
+    "cefr": "b2",
+    "title": "Emphasis and impersonal turns",
+    "explanationMd": "Put the spotlight where you want it. **c'est ... qui** for subjects: *C'est Marie **qui** a appelé.* **c'est ... que** for everything else: *C'est ce livre **que** je veux.* Or front the idea with ce qui / ce que: ***Ce qui** me plaît, **c'est** la mer. **Ce que** je veux, **c'est** partir.* Tonic pronouns add contrast: ***Moi**, je reste.* Impersonal openers come with mood choices: *il semble que* + subjonctif, but *il **me** semble que* + indicatif; *il est certain/évident que* + indicatif; *il est possible que* + subjonctif; *il paraît que* + indicatif (rumor: apparently).",
+    "patterns": [
+      "c'est ... qui / c'est ... que",
+      "ce qui ... , c'est ...",
+      "il semble que + subj / il me semble que + ind",
+      "il paraît que + indicatif"
+    ],
+    "prereqIds": [
+      "fr-gram-demonstrative-pronouns",
+      "fr-gram-subjonctif-present"
+    ],
+    "examples": [
+      {
+        "text": "C'est Marie qui a appelé.",
+        "translation": "It is Marie who called."
+      },
+      {
+        "text": "Ce que je veux, c'est partir.",
+        "translation": "What I want is to leave."
+      },
+      {
+        "text": "Il semble qu'il soit malade.",
+        "translation": "It seems he is sick.",
+        "note": "il semble que + subjunctive"
+      }
+    ],
+    "exercises": [
+      {
+        "type": "mc",
+        "prompt": "Emphasize Marie: \"Marie a appelé.\" ->",
+        "options": [
+          "C'est Marie qui a appelé.",
+          "C'est Marie que a appelé.",
+          "Marie c'est qui a appelé."
+        ],
+        "correctIndex": 0
+      },
+      {
+        "type": "fillBlank",
+        "textWithBlank": "Ce ___ je veux, c'est partir.",
+        "answers": [
+          "que"
+        ],
+        "hint": "object of je veux"
+      },
+      {
+        "type": "mc",
+        "prompt": "\"Il semble qu'il ___ malade.\"",
+        "options": [
+          "soit",
+          "est",
+          "sera"
+        ],
+        "correctIndex": 0,
+        "feedback": "il semble que + subjonctif; il me semble que + indicatif."
+      },
+      {
+        "type": "mc",
+        "prompt": "\"Il me semble que tu ___ raison.\"",
+        "options": [
+          "as",
+          "aies",
+          "aurais"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "type": "transformation",
+        "instruction": "Emphasize the object with c'est ... que.",
+        "prompt": "Je veux ce livre.",
+        "answers": [
+          "C'est ce livre que je veux.",
+          "C'est ce livre que je veux"
+        ]
+      },
+      {
+        "type": "ordering",
+        "tokens": [
+          "Ce",
+          "qui",
+          "me",
+          "plaît,",
+          "c'est",
+          "la",
+          "mer"
+        ],
+        "answer": "Ce qui me plaît, c'est la mer"
+      }
+    ]
+  },
+  {
+    "id": "fr-gram-passe-simple",
+    "lang": "fr",
+    "cefr": "b2",
+    "title": "Passé simple (recognition)",
+    "explanationMd": "The literary past: novels, history and tales use it where speech uses the passé composé. You only need to RECOGNIZE it, never produce it. Endings for -er verbs: *il parl**a**, ils parl**èrent***; for -ir/-re verbs: *il fin**it**, il vend**it**, ils fin**irent***. The troublemakers are irregular stems: il **fut** (être), il **eut** (avoir), il **fit** (faire), il **alla** (aller), il **vint** (venir), il **prit** (prendre), il **dit**, il **mit** (mettre), il **put** (pouvoir), il **vécut** (vivre). Reading trick: mentally convert to the passé composé: *Elle **ouvrit** la porte et **sortit*** = elle a ouvert la porte et est sortie.",
+    "patterns": [
+      "il parla / ils parlèrent",
+      "il finit / il vendit",
+      "fut / eut / fit / alla / vint / prit"
+    ],
+    "prereqIds": [
+      "fr-gram-passe-compose-avoir"
+    ],
+    "examples": [
+      {
+        "text": "Elle ouvrit la porte.",
+        "translation": "She opened the door.",
+        "note": "= elle a ouvert"
+      },
+      {
+        "text": "Il fut roi pendant vingt ans.",
+        "translation": "He was king for twenty years."
+      },
+      {
+        "text": "Ils allèrent à Paris.",
+        "translation": "They went to Paris."
+      }
+    ],
+    "exercises": [
+      {
+        "type": "mc",
+        "prompt": "\"il fut\" is the passé simple of...",
+        "options": [
+          "être",
+          "avoir",
+          "faire"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "type": "mc",
+        "prompt": "\"Elle ouvrit la porte\" in everyday French:",
+        "options": [
+          "Elle a ouvert la porte.",
+          "Elle ouvrait la porte.",
+          "Elle ouvrira la porte."
+        ],
+        "correctIndex": 0
+      },
+      {
+        "type": "fillBlank",
+        "textWithBlank": "il ___ = he had (avoir, passé simple)",
+        "answers": [
+          "eut"
+        ],
+        "hint": "three letters"
+      },
+      {
+        "type": "mc",
+        "prompt": "You mainly meet the passé simple in...",
+        "options": [
+          "novels and history books",
+          "text messages",
+          "everyday conversation"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "type": "transformation",
+        "instruction": "Rewrite in the passé composé.",
+        "prompt": "Il prit le train.",
+        "answers": [
+          "Il a pris le train.",
+          "Il a pris le train"
+        ]
+      },
+      {
+        "type": "ordering",
+        "tokens": [
+          "Elle",
+          "ouvrit",
+          "la",
+          "porte",
+          "et",
+          "sortit"
+        ],
+        "answer": "Elle ouvrit la porte et sortit"
+      }
+    ]
+  }
+]

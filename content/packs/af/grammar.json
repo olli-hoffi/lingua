@@ -1,0 +1,903 @@
+[
+  {
+    "id": "af-gram-pronouns",
+    "lang": "af",
+    "cefr": "a1",
+    "title": "Personal pronouns",
+    "explanationMd": "Afrikaans pronouns never change for verb agreement, so learn them once: **ek** (I), **jy** (you), **hy** (he), **sy** (she), **dit** (it), **ons** (we), **julle** (you plural), **hulle** (they). Object and possessive forms are simple too: *my* (my/me), *jou* (your/you), *sy* (his), *haar* (her), and **ons/julle/hulle** stay the same as subject forms. Use **u** for very formal situations.",
+    "patterns": ["ek / jy / hy / sy / dit / ons / julle / hulle"],
+    "prereqIds": [],
+    "examples": [
+      { "text": "Ek praat Afrikaans.", "translation": "I speak Afrikaans." },
+      { "text": "Hulle woon in Kaapstad.", "translation": "They live in Cape Town." },
+      { "text": "Jy is ook my vriend.", "translation": "You are also my friend." }
+    ],
+    "exercises": [
+      { "type": "mc", "prompt": "Which pronoun means \"we\"?", "options": ["ons", "julle", "hulle"], "correctIndex": 0 },
+      { "type": "mc", "prompt": "\"___ is klein.\" (she)", "options": ["Sy", "Hy", "Jy"], "correctIndex": 0 },
+      { "type": "fillBlank", "textWithBlank": "___ praat twee tale. (we)", "answers": ["ons"], "hint": "first person plural" },
+      { "type": "ordering", "tokens": ["Hulle", "woon", "in", "Kaapstad"], "answer": "Hulle woon in Kaapstad" },
+      { "type": "transformation", "instruction": "Replace the name with a pronoun.", "prompt": "Paul is groot.", "answers": ["Hy is groot.", "Hy is groot"] },
+      { "type": "mc", "prompt": "Does the Afrikaans verb change with the pronoun (ek praat / ons praat)?", "options": ["no, it stays the same", "yes, like French", "only in questions"], "correctIndex": 0, "feedback": "Verbs keep one form in the present: ek praat, jy praat, hulle praat." }
+    ]
+  },
+  {
+    "id": "af-gram-word-order-v2",
+    "lang": "af",
+    "cefr": "a1",
+    "title": "Verb second (V2) word order",
+    "explanationMd": "In a main clause the conjugated verb is always the **second idea**. Normally the subject comes first: *Ek maak brood.* If you start with something else (time, place), the subject moves behind the verb: ***Môre maak ek** brood* (Tomorrow make I bread). Yes/no questions put the verb first: *Kan jy my sien?* A second verb (infinitive) goes to the **end**: *Ek **wil** water **drink***.",
+    "patterns": ["subject + verb + rest", "fronted word + verb + subject", "verb ... infinitive at the end"],
+    "prereqIds": [],
+    "examples": [
+      { "text": "Môre maak ek brood.", "translation": "Tomorrow I am making bread.", "note": "fronted time word pushes the subject behind the verb" },
+      { "text": "Ek wil water drink.", "translation": "I want to drink water.", "note": "second verb moves to the end" },
+      { "text": "Kan jy my sien?", "translation": "Can you see me?", "note": "questions start with the verb" }
+    ],
+    "exercises": [
+      { "type": "ordering", "tokens": ["Môre", "maak", "ek", "brood"], "answer": "Môre maak ek brood" },
+      { "type": "ordering", "tokens": ["Ek", "wil", "water", "drink"], "answer": "Ek wil water drink" },
+      { "type": "mc", "prompt": "Start with \"Nou\": which order is right?", "options": ["Nou eet ons brood.", "Nou ons eet brood.", "Nou brood eet ons."], "correctIndex": 0, "feedback": "After a fronted word the verb stays second, so the subject follows it." },
+      { "type": "fillBlank", "textWithBlank": "Wat ___ jy nou? (maak)", "answers": ["maak"], "hint": "verb second, right after the question word" },
+      { "type": "transformation", "instruction": "Start the sentence with \"Vandag\".", "prompt": "Ek eet brood.", "answers": ["Vandag eet ek brood.", "Vandag eet ek brood"] },
+      { "type": "mc", "prompt": "Where does the second verb go in \"Ek ___ môre ___\"? (wil / kom)", "options": ["wil first, kom at the end", "kom first, wil at the end", "both together in the middle"], "correctIndex": 0 }
+    ]
+  },
+  {
+    "id": "af-gram-double-negative",
+    "lang": "af",
+    "cefr": "a1",
+    "title": "Double negative: nie ... nie",
+    "explanationMd": "Afrikaans negates twice. The first **nie** comes after the verb (or object pronoun); the second **nie** closes the sentence: *Hy drink **nie** koffie **nie**.* If the first negative word is already at the end, you use only one: *Ek weet **nie**.* Other negative words replace the first nie but keep the closing one: *Ek het **geen** tyd **nie**.* Rule of thumb: one thought, one closing nie.",
+    "patterns": ["nie ... nie", "geen ... nie", "verb-final: single nie"],
+    "prereqIds": ["af-gram-word-order-v2"],
+    "examples": [
+      { "text": "Hy drink nie koffie nie.", "translation": "He does not drink coffee." },
+      { "text": "Ek weet nie.", "translation": "I do not know.", "note": "sentence-final verb: single nie" },
+      { "text": "Ek het nie tyd nie.", "translation": "I do not have time." }
+    ],
+    "exercises": [
+      { "type": "fillBlank", "textWithBlank": "Hy drink nie koffie ___.", "answers": ["nie"], "hint": "the closing negative" },
+      { "type": "ordering", "tokens": ["Ek", "het", "nie", "tyd", "nie"], "answer": "Ek het nie tyd nie" },
+      { "type": "mc", "prompt": "Negate: \"Ons eet brood.\"", "options": ["Ons eet nie brood nie.", "Ons nie eet brood.", "Ons eet brood nie nie."], "correctIndex": 0 },
+      { "type": "mc", "prompt": "Why does \"Ek weet nie.\" have only one nie?", "options": ["the first negative already ends the sentence", "weet is irregular", "questions drop one nie"], "correctIndex": 0 },
+      { "type": "transformation", "instruction": "Negate the sentence.", "prompt": "Sy kan kom.", "answers": ["Sy kan nie kom nie.", "Sy kan nie kom nie"] },
+      { "type": "fillBlank", "textWithBlank": "Ek praat ___ Frans nie.", "answers": ["nie"], "hint": "first negative, after the verb" }
+    ]
+  },
+  {
+    "id": "af-gram-past-het-ge",
+    "lang": "af",
+    "cefr": "a1",
+    "title": "Past tense: het + ge-",
+    "explanationMd": "Almost every verb forms its past the same way: **het** + the verb with **ge-** in front, at the end of the sentence: *Ek **het** brood **geëet*** (I ate bread). The pattern works for nearly everything: *gedrink, gemaak, gepraat, gesien, gewoon*. Verbs starting with **ver-, be-, ont-, her-** skip ge-: *Ek het verstaan*. **Wees** and the helper verbs use **was/wou/kon** instead.",
+    "patterns": ["het + ge[verb] at the end", "ver-/be-/ont-: no ge-"],
+    "prereqIds": ["af-gram-word-order-v2"],
+    "examples": [
+      { "text": "Ek het brood geëet.", "translation": "I ate bread." },
+      { "text": "Ons het water gedrink.", "translation": "We drank water." }
+    ],
+    "exercises": [
+      { "type": "fillBlank", "textWithBlank": "Ek het brood ___. (eet)", "answers": ["geëet", "geeet"], "hint": "ge- + eet" },
+      { "type": "fillBlank", "textWithBlank": "Ons het water ___. (drink)", "answers": ["gedrink"], "hint": "ge- + drink" },
+      { "type": "ordering", "tokens": ["Ek", "het", "brood", "geëet"], "answer": "Ek het brood geëet" },
+      { "type": "mc", "prompt": "Past tense of \"Hulle praat Afrikaans.\"", "options": ["Hulle het Afrikaans gepraat.", "Hulle gepraat Afrikaans het.", "Hulle het gepraat Afrikaans."], "correctIndex": 0, "feedback": "het second, ge-verb at the very end." },
+      { "type": "transformation", "instruction": "Put the sentence into the past tense.", "prompt": "Ek maak brood.", "answers": ["Ek het brood gemaak.", "Ek het brood gemaak"] },
+      { "type": "mc", "prompt": "Which verb group skips ge-?", "options": ["verbs starting with ver-, be-, ont-", "verbs ending in -k", "short verbs"], "correctIndex": 0 }
+    ]
+  },
+  {
+    "id": "af-gram-articles",
+    "lang": "af",
+    "cefr": "a1",
+    "title": "Articles: die and 'n",
+    "explanationMd": "Afrikaans has exactly two articles and no gender. **Die** means *the* for every noun, singular or plural: *die man, die vrou, die huise*. **'n** means *a/an* and is always written lowercase with an apostrophe, pronounced like a quick \"uh\": *'n hond, 'n kat*. When a sentence starts with **'n**, the next word takes the capital: *'n Hond blaf*. That is the whole system.",
+    "patterns": ["die + any noun", "'n + singular noun"],
+    "prereqIds": [],
+    "examples": [
+      { "text": "Die water is koud.", "translation": "The water is cold." },
+      { "text": "Ek het 'n hond.", "translation": "I have a dog." },
+      { "text": "Die vrou praat met 'n vriend.", "translation": "The woman is talking with a friend." }
+    ],
+    "exercises": [
+      { "type": "mc", "prompt": "How do you say \"the\" in Afrikaans?", "options": ["die, for every noun", "de or het, by gender", "der, die, das"], "correctIndex": 0 },
+      { "type": "fillBlank", "textWithBlank": "Ek het ___ kat.", "answers": ["'n"], "hint": "a/an" },
+      { "type": "fillBlank", "textWithBlank": "___ hond is baie groot.", "answers": ["die"], "hint": "the" },
+      { "type": "ordering", "tokens": ["Die", "kat", "drink", "water"], "answer": "Die kat drink water" },
+      { "type": "mc", "prompt": "Which is written correctly at the start of a sentence?", "options": ["'n Hond blaf.", "'N hond blaf.", "N hond blaf."], "correctIndex": 0, "feedback": "'n stays lowercase; the next word gets the capital." },
+      { "type": "transformation", "instruction": "Make the noun definite (the).", "prompt": "'n huis", "answers": ["die huis"] }
+    ]
+  },
+  {
+    "id": "af-gram-questions",
+    "lang": "af",
+    "cefr": "a1",
+    "title": "Asking questions",
+    "explanationMd": "Yes/no questions start with the verb: *Praat jy Afrikaans?* (Do you speak Afrikaans?). Question words go first, verb second: **wat** (what), **wie** (who), **waar** (where), **wanneer** (when), **hoekom/waarom** (why), **hoe** (how), **hoeveel** (how much): *Waar woon jy?* No helper verb like English \"do\" is ever needed; the plain verb does all the work.",
+    "patterns": ["verb + subject? (yes/no)", "question word + verb + subject"],
+    "prereqIds": ["af-gram-word-order-v2"],
+    "examples": [
+      { "text": "Praat jy Afrikaans?", "translation": "Do you speak Afrikaans?" },
+      { "text": "Waar woon jy?", "translation": "Where do you live?" },
+      { "text": "Hoeveel kos dit?", "translation": "How much does it cost?" }
+    ],
+    "exercises": [
+      { "type": "mc", "prompt": "Which word asks \"where\"?", "options": ["waar", "wanneer", "wie"], "correctIndex": 0 },
+      { "type": "fillBlank", "textWithBlank": "___ woon jy?", "answers": ["waar"], "hint": "asking about a place" },
+      { "type": "ordering", "tokens": ["Praat", "jy", "Afrikaans"], "answer": "Praat jy Afrikaans" },
+      { "type": "transformation", "instruction": "Turn into a yes/no question.", "prompt": "Jy drink koffie.", "answers": ["Drink jy koffie?", "Drink jy koffie"] },
+      { "type": "mc", "prompt": "How does Afrikaans say \"do\" in \"Do you see?\"", "options": ["it doesn't; the verb moves first", "with doen", "with het"], "correctIndex": 0 },
+      { "type": "fillBlank", "textWithBlank": "___ gaan dit? Goed, dankie.", "answers": ["hoe"], "hint": "asking about manner" }
+    ]
+  },
+  {
+    "id": "af-gram-possessives",
+    "lang": "af",
+    "cefr": "a1",
+    "title": "Possessives: my, jou, sy se",
+    "explanationMd": "The set is short and never changes for the noun: **my** (my), **jou** (your), **sy** (his), **haar** (her), **ons** (our), **julle** (your pl.), **hulle** (their): *my hond, ons huis*. For names and nouns, add **se**: *Paul **se** hond* (Paul's dog), *die vrou **se** kat*. That one little word replaces the whole English apostrophe system.",
+    "patterns": ["my / jou / sy / haar / ons / julle / hulle + noun", "owner + se + thing"],
+    "prereqIds": ["af-gram-pronouns"],
+    "examples": [
+      { "text": "Ek hou van my hond.", "translation": "I like my dog." },
+      { "text": "Paul se kat is klein.", "translation": "Paul's cat is small." },
+      { "text": "Ons huis is mooi.", "translation": "Our house is beautiful." }
+    ],
+    "exercises": [
+      { "type": "mc", "prompt": "\"her house\" =", "options": ["haar huis", "sy huis", "se huis"], "correctIndex": 0 },
+      { "type": "fillBlank", "textWithBlank": "Paul ___ hond is groot.", "answers": ["se"], "hint": "Paul's dog" },
+      { "type": "ordering", "tokens": ["Die", "vrou", "se", "kat", "is", "klein"], "answer": "Die vrou se kat is klein" },
+      { "type": "transformation", "instruction": "Say it with se.", "prompt": "die hond van Paul", "answers": ["Paul se hond"] },
+      { "type": "mc", "prompt": "\"their friends\" =", "options": ["hulle vriende", "haar vriende", "julle vriende"], "correctIndex": 0 },
+      { "type": "fillBlank", "textWithBlank": "___ huis is mooi. (our)", "answers": ["ons"], "hint": "first person plural" }
+    ]
+  },
+  {
+    "id": "af-gram-plurals",
+    "lang": "af",
+    "cefr": "a1",
+    "title": "Plurals: -e and -s",
+    "explanationMd": "Most nouns take **-e**: *hond -> honde, taal -> tale, vriend -> vriende*. Words ending in -a, -o, -u, unstressed -e, -el, -er, -em take **-s**: *tafels, kamers, ouers*. Spelling adjusts to keep vowel sounds: a long vowel loses a letter (*taal -> tale*), a short vowel doubles the consonant (*kat -> katte, stad -> stede is irregular*). A handful are irregular: *kind -> kinders, dag -> dae*.",
+    "patterns": ["-e (default)", "-s after -el/-er/-em and vowels", "kat -> katte, taal -> tale"],
+    "prereqIds": [],
+    "examples": [
+      { "text": "Ons praat twee tale.", "translation": "We speak two languages.", "note": "taal -> tale: the double a becomes single" },
+      { "text": "Die honde is groot.", "translation": "The dogs are big." },
+      { "text": "Die katte drink water.", "translation": "The cats are drinking water.", "note": "kat -> katte: the t doubles" }
+    ],
+    "exercises": [
+      { "type": "fillBlank", "textWithBlank": "een hond, twee ___", "answers": ["honde"], "hint": "default -e" },
+      { "type": "mc", "prompt": "The plural of \"kat\" is...", "options": ["katte", "kats", "kate"], "correctIndex": 0, "feedback": "Short vowel: the consonant doubles." },
+      { "type": "mc", "prompt": "The plural of \"taal\" is...", "options": ["tale", "taale", "taals"], "correctIndex": 0, "feedback": "Long vowel: one a drops." },
+      { "type": "transformation", "instruction": "Make it plural.", "prompt": "die vriend", "answers": ["die vriende"] },
+      { "type": "mc", "prompt": "The plural of \"dag\" is...", "options": ["dae", "dagte", "dags"], "correctIndex": 0, "feedback": "Irregular: the g disappears." },
+      { "type": "ordering", "tokens": ["Die", "honde", "is", "baie", "groot"], "answer": "Die honde is baie groot" }
+    ]
+  },
+  {
+    "id": "af-gram-diminutives",
+    "lang": "af",
+    "cefr": "a2",
+    "title": "Diminutives: -tjie and friends",
+    "explanationMd": "Afrikaans loves making things small and affectionate. The default ending is **-tjie**: *huis -> huisie is irregular-looking but follows the rules: after -s use -ie (huisie), after most consonants -tjie (kat -> katjie? no: kat -> katjie is actually kat -> katjie)*. Practical set: **-ie** after p, b, s, f, g (*huisie, dogie*), **-tjie** after vowels and n, l, r (*stoeltjie, mannetjie*), **-pie** after m (*boompie*). They mark smallness, affection, or just casual tone: *koppie koffie* (a cup of coffee).",
+    "patterns": ["-ie / -tjie / -pie", "koppie, huisie, boompie"],
+    "prereqIds": ["af-gram-plurals"],
+    "examples": [
+      { "text": "Ek drink 'n koppie koffie.", "translation": "I am drinking a cup of coffee." },
+      { "text": "Die huisie is klein.", "translation": "The little house is small." },
+      { "text": "Die katjie speel.", "translation": "The kitten is playing." }
+    ],
+    "exercises": [
+      { "type": "mc", "prompt": "The diminutive of \"huis\" is...", "options": ["huisie", "huistjie", "huispie"], "correctIndex": 0 },
+      { "type": "fillBlank", "textWithBlank": "Ek drink 'n ___ koffie. (small cup)", "answers": ["koppie"], "hint": "kop + diminutive" },
+      { "type": "mc", "prompt": "The diminutive of \"boom\" (tree) is...", "options": ["boompie", "boomtjie", "boomie"], "correctIndex": 0, "feedback": "-pie after m." },
+      { "type": "transformation", "instruction": "Make it small.", "prompt": "die kat", "answers": ["die katjie"] },
+      { "type": "mc", "prompt": "Diminutives express...", "options": ["smallness or affection", "plurality", "past tense"], "correctIndex": 0 },
+      { "type": "ordering", "tokens": ["Die", "katjie", "drink", "water"], "answer": "Die katjie drink water" }
+    ]
+  },
+  {
+    "id": "af-gram-future-sal",
+    "lang": "af",
+    "cefr": "a1",
+    "title": "Future with sal",
+    "explanationMd": "The future needs only **sal** plus the verb at the end: *Ek **sal** môre **kom*** (I will come tomorrow). \"Going to\" works with **gaan** the same way: *Ek **gaan** brood **maak***. Negation puts nie after sal and closes the sentence: *Ek sal **nie** kom **nie***. That is the entire future tense; nothing conjugates.",
+    "patterns": ["sal + ... + verb (end)", "gaan + ... + verb (end)", "sal nie ... nie"],
+    "prereqIds": ["af-gram-word-order-v2"],
+    "examples": [
+      { "text": "Ek sal môre kom.", "translation": "I will come tomorrow." },
+      { "text": "Ons gaan brood maak.", "translation": "We are going to make bread." },
+      { "text": "Hy sal nie eet nie.", "translation": "He will not eat." }
+    ],
+    "exercises": [
+      { "type": "fillBlank", "textWithBlank": "Ek ___ môre kom.", "answers": ["sal"], "hint": "will" },
+      { "type": "ordering", "tokens": ["Ek", "sal", "môre", "kom"], "answer": "Ek sal môre kom" },
+      { "type": "transformation", "instruction": "Put into the future with sal.", "prompt": "Ek eet brood.", "answers": ["Ek sal brood eet.", "Ek sal brood eet"] },
+      { "type": "mc", "prompt": "Where does the main verb go with sal?", "options": ["at the end", "right after sal", "before sal"], "correctIndex": 0 },
+      { "type": "mc", "prompt": "Negate: \"Ek sal kom.\"", "options": ["Ek sal nie kom nie.", "Ek nie sal kom.", "Ek sal kom nie."], "correctIndex": 0 },
+      { "type": "fillBlank", "textWithBlank": "Ons ___ môre brood maak. (going to)", "answers": ["gaan"], "hint": "the other future helper" }
+    ]
+  },
+  {
+    "id": "af-gram-modals",
+    "lang": "af",
+    "cefr": "a1",
+    "title": "Modal verbs: kan, moet, wil, mag",
+    "explanationMd": "Four helpers carry most daily needs: **kan** (can), **moet** (must), **wil** (want to), **mag** (may). The helper sits second, the main verb goes to the end: *Ek **kan** jou **sien*** (I can see you), *Jy **moet** water **drink***. Their past forms are **kon, moes, wou, mog** (mog is rare): *Ek **wou** kom* (I wanted to come). Negation: *Ek kan **nie** kom **nie***.",
+    "patterns": ["kan / moet / wil / mag + verb (end)", "past: kon / moes / wou"],
+    "prereqIds": ["af-gram-word-order-v2"],
+    "examples": [
+      { "text": "Ek kan jou sien.", "translation": "I can see you." },
+      { "text": "Jy moet water drink.", "translation": "You must drink water." },
+      { "text": "Ek wil huis toe gaan.", "translation": "I want to go home." }
+    ],
+    "exercises": [
+      { "type": "mc", "prompt": "\"must\" =", "options": ["moet", "mag", "wil"], "correctIndex": 0 },
+      { "type": "fillBlank", "textWithBlank": "Ek ___ jou sien. (can)", "answers": ["kan"], "hint": "ability" },
+      { "type": "ordering", "tokens": ["Jy", "moet", "water", "drink"], "answer": "Jy moet water drink" },
+      { "type": "transformation", "instruction": "Add \"wil\" (want to).", "prompt": "Ek eet.", "answers": ["Ek wil eet.", "Ek wil eet"] },
+      { "type": "mc", "prompt": "The past of \"wil\" is...", "options": ["wou", "wilde", "gewil"], "correctIndex": 0 },
+      { "type": "mc", "prompt": "Negate: \"Ek kan kom.\"", "options": ["Ek kan nie kom nie.", "Ek nie kan kom.", "Ek kan kom nie nie."], "correctIndex": 0 }
+    ]
+  },
+  {
+    "id": "af-gram-adjectives",
+    "lang": "af",
+    "cefr": "a2",
+    "title": "Adjective inflection",
+    "explanationMd": "After the noun (predicative) adjectives never change: *Die huis is **groot***. BEFORE a noun (attributive) many take **-e**: *die **groot** huis* stays bare, but *'n **mooie** dag*? The rule of thumb: adjectives of more than one syllable, or ending in -d, -g, -s, take **-e** before the noun (*'n goeie dag, 'n lange pad*), while short common ones (groot, klein, mooi, jonk, oud in some uses) often stay bare: *'n groot huis, 'n klein kat*. Spelling shifts happen: *goed -> goeie, hoog -> hoë*.",
+    "patterns": ["predicative: no change", "attributive: often + e", "goed -> goeie"],
+    "prereqIds": [],
+    "examples": [
+      { "text": "Die huis is groot.", "translation": "The house is big." },
+      { "text": "Dit is 'n goeie dag.", "translation": "It is a good day.", "note": "goed -> goeie before the noun" },
+      { "text": "Die klein kat slaap.", "translation": "The small cat is sleeping.", "note": "short adjectives often stay bare" }
+    ],
+    "exercises": [
+      { "type": "fillBlank", "textWithBlank": "Dit is 'n ___ dag. (goed)", "answers": ["goeie"], "hint": "goed changes before a noun" },
+      { "type": "mc", "prompt": "\"The house is big\" =", "options": ["Die huis is groot.", "Die huis is grote.", "Die huis is groote."], "correctIndex": 0 },
+      { "type": "mc", "prompt": "\"hoog\" (high) before a noun becomes...", "options": ["hoë", "hooge", "hoge"], "correctIndex": 0 },
+      { "type": "ordering", "tokens": ["Die", "klein", "kat", "slaap"], "answer": "Die klein kat slaap" },
+      { "type": "transformation", "instruction": "Put the adjective before the noun.", "prompt": "Die dag is goed.", "answers": ["Dit is 'n goeie dag.", "'n Goeie dag", "die goeie dag"] },
+      { "type": "mc", "prompt": "When does an adjective take -e?", "options": ["before the noun, for longer adjectives", "after the noun", "always"], "correctIndex": 0 }
+    ]
+  },
+  {
+    "id": "af-gram-comparatives",
+    "lang": "af",
+    "cefr": "a2",
+    "title": "Comparatives: groter as, die grootste",
+    "explanationMd": "Add **-er** to compare and **-ste** for the top: *groot -> **groter** -> die **grootste***; comparison uses **as**: *Die hond is groter **as** die kat*. Spelling adapts like plurals: *mooi -> mooier, laat -> later*. Irregulars worth knowing: **goed -> beter -> die beste**, **baie -> meer -> die meeste**, **min -> minder -> die minste**. \"As ... as\" uses **so ... soos**: *so groot **soos** 'n huis*.",
+    "patterns": ["-er as", "die -ste", "goed -> beter -> beste", "so ... soos"],
+    "prereqIds": ["af-gram-adjectives"],
+    "examples": [
+      { "text": "Die hond is groter as die kat.", "translation": "The dog is bigger than the cat." },
+      { "text": "Dit is die mooiste stad.", "translation": "It is the most beautiful city." },
+      { "text": "Jy praat beter as ek.", "translation": "You speak better than I do." }
+    ],
+    "exercises": [
+      { "type": "fillBlank", "textWithBlank": "Die hond is ___ as die kat. (groot)", "answers": ["groter"], "hint": "bigger" },
+      { "type": "mc", "prompt": "\"the best\" =", "options": ["die beste", "die goedste", "die meeste"], "correctIndex": 0 },
+      { "type": "ordering", "tokens": ["Die", "hond", "is", "groter", "as", "die", "kat"], "answer": "Die hond is groter as die kat" },
+      { "type": "transformation", "instruction": "Make it superlative.", "prompt": "'n mooi stad", "answers": ["die mooiste stad"] },
+      { "type": "mc", "prompt": "\"as big as a house\" =", "options": ["so groot soos 'n huis", "so groot as 'n huis", "groter soos 'n huis"], "correctIndex": 0 },
+      { "type": "mc", "prompt": "\"baie\" (much) compares as...", "options": ["meer, die meeste", "baier, die baieste", "veel, die veelste"], "correctIndex": 0 }
+    ]
+  },
+  {
+    "id": "af-gram-prepositions",
+    "lang": "af",
+    "cefr": "a1",
+    "title": "Everyday prepositions",
+    "explanationMd": "The core set: **in** (in), **op** (on), **by** (at/with), **met** (with), **na** (to/after), **van** (of/from), **vir** (for), **onder** (under), **oor** (over/about). Two habits to notice: direction often uses **toe** AFTER the place: *Ek gaan huis **toe**, stad **toe***. And **vir** appears before personal objects where English has nothing: *Ek sien **vir** Paul.* (colloquial but everywhere).",
+    "patterns": ["in / op / by / met / na / van / vir", "plek + toe (direction)"],
+    "prereqIds": [],
+    "examples": [
+      { "text": "Hulle woon in Kaapstad.", "translation": "They live in Cape Town." },
+      { "text": "Ek gaan nou huis toe.", "translation": "I am going home now.", "note": "toe follows the place" },
+      { "text": "Die vrou praat met 'n vriend.", "translation": "The woman is talking with a friend." }
+    ],
+    "exercises": [
+      { "type": "fillBlank", "textWithBlank": "Hulle woon ___ die stad.", "answers": ["in"], "hint": "inside" },
+      { "type": "mc", "prompt": "\"I am going home\" =", "options": ["Ek gaan huis toe.", "Ek gaan toe huis.", "Ek gaan na huis."], "correctIndex": 0 },
+      { "type": "ordering", "tokens": ["Ek", "gaan", "nou", "huis", "toe"], "answer": "Ek gaan nou huis toe" },
+      { "type": "fillBlank", "textWithBlank": "Sy praat ___ 'n vriend.", "answers": ["met"], "hint": "with" },
+      { "type": "mc", "prompt": "\"a gift for you\" uses...", "options": ["vir", "van", "by"], "correctIndex": 0 },
+      { "type": "transformation", "instruction": "Add the direction word.", "prompt": "Ek gaan stad ___.", "answers": ["Ek gaan stad toe.", "Ek gaan stad toe", "toe"] }
+    ]
+  },
+  {
+    "id": "af-gram-numbers-time",
+    "lang": "af",
+    "cefr": "a1",
+    "title": "Numbers and telling time",
+    "explanationMd": "One to twelve: een, twee, drie, vier, vyf, ses, sewe, agt, nege, tien, elf, twaalf. Teens add **-tien** (dertien, veertien...), tens end in **-tig** (twintig, dertig, veertig). Order flips above twenty, joined by **en**: 25 = **vyf-en-twintig** (five and twenty). Time: *Dit is **drieuur*** (three o'clock), **halfvier** = HALF TO four = 3:30 (the classic trap), *kwart oor drie* (3:15), *kwart voor vier* (3:45).",
+    "patterns": ["vyf-en-twintig (units first)", "halfvier = 3:30", "kwart oor / voor"],
+    "prereqIds": [],
+    "examples": [
+      { "text": "Dit is drieuur.", "translation": "It is three o'clock." },
+      { "text": "Ons eet om halfsewe.", "translation": "We eat at half past six.", "note": "halfsewe = 6:30, not 7:30" },
+      { "text": "Ek het twee honde.", "translation": "I have two dogs." }
+    ],
+    "exercises": [
+      { "type": "mc", "prompt": "25 =", "options": ["vyf-en-twintig", "twintig-en-vyf", "twee-vyf"], "correctIndex": 0 },
+      { "type": "mc", "prompt": "\"halfvier\" means...", "options": ["3:30", "4:30", "4:00"], "correctIndex": 0, "feedback": "half TO four: the classic trap." },
+      { "type": "fillBlank", "textWithBlank": "Dit is kwart ___ drie. (3:15)", "answers": ["oor"], "hint": "quarter past" },
+      { "type": "ordering", "tokens": ["Ons", "eet", "om", "halfsewe"], "answer": "Ons eet om halfsewe" },
+      { "type": "transformation", "instruction": "Write the number as a word.", "prompt": "7", "answers": ["sewe"] },
+      { "type": "mc", "prompt": "\"veertig\" =", "options": ["40", "14", "44"], "correctIndex": 0 }
+    ]
+  },
+  {
+    "id": "af-gram-wees-past",
+    "lang": "af",
+    "cefr": "a2",
+    "title": "Past of wees and the helpers",
+    "explanationMd": "**Wees** (to be) skips the het + ge- pattern: its past is simply **was**: *Ek **was** moeg* (I was tired), *Hulle **was** hier*. The modal helpers do the same: kan -> **kon**, wil -> **wou**, moet -> **moes**, sal -> **sou**: *Ek **kon** nie kom nie* (I could not come). **Het** as a main verb (to have) becomes **gehad**: *Ek het 'n hond **gehad*** (I had a dog).",
+    "patterns": ["is -> was", "kan -> kon, wil -> wou, moet -> moes, sal -> sou", "het ... gehad"],
+    "prereqIds": ["af-gram-past-het-ge"],
+    "examples": [
+      { "text": "Ek was gister moeg.", "translation": "I was tired yesterday." },
+      { "text": "Sy kon nie kom nie.", "translation": "She could not come." },
+      { "text": "Ons het 'n kat gehad.", "translation": "We had a cat." }
+    ],
+    "exercises": [
+      { "type": "fillBlank", "textWithBlank": "Ek ___ gister hier. (wees, past)", "answers": ["was"], "hint": "the past of is" },
+      { "type": "mc", "prompt": "The past of \"kan\" is...", "options": ["kon", "gekan", "kan het"], "correctIndex": 0 },
+      { "type": "transformation", "instruction": "Put into the past.", "prompt": "Ek wil kom.", "answers": ["Ek wou kom.", "Ek wou kom"] },
+      { "type": "ordering", "tokens": ["Sy", "kon", "nie", "kom", "nie"], "answer": "Sy kon nie kom nie" },
+      { "type": "mc", "prompt": "\"I had a dog\" =", "options": ["Ek het 'n hond gehad.", "Ek was 'n hond.", "Ek het 'n hond het."], "correctIndex": 0 },
+      { "type": "mc", "prompt": "Which verb does NOT use het + ge- for its past?", "options": ["wees", "eet", "maak"], "correctIndex": 0 }
+    ]
+  },
+  {
+    "id": "af-gram-om-te",
+    "lang": "af",
+    "cefr": "a2",
+    "title": "Infinitives with om te",
+    "explanationMd": "\"To do something\" as a purpose or after many verbs takes **om ... te + verb**: *Ek is hier **om** Afrikaans **te leer*** (I am here to learn Afrikaans). The om opens the clause, te sits right before the verb at the end. After modal helpers there is NO om te: *Ek wil leer*, but after wants-like expressions with objects, adjectives, or nouns it returns: *Dit is lekker **om te eet***, *Ek hou daarvan **om te lees***.",
+    "patterns": ["om + ... + te + verb", "no om te after kan/wil/moet"],
+    "prereqIds": ["af-gram-word-order-v2"],
+    "examples": [
+      { "text": "Ek is hier om Afrikaans te leer.", "translation": "I am here to learn Afrikaans." },
+      { "text": "Dit is lekker om te eet.", "translation": "It is nice to eat." },
+      { "text": "Ek wil eet.", "translation": "I want to eat.", "note": "modals take the bare verb, no om te" }
+    ],
+    "exercises": [
+      { "type": "fillBlank", "textWithBlank": "Ek is hier om Afrikaans ___ leer.", "answers": ["te"], "hint": "right before the final verb" },
+      { "type": "ordering", "tokens": ["Dit", "is", "lekker", "om", "te", "eet"], "answer": "Dit is lekker om te eet" },
+      { "type": "mc", "prompt": "\"I want to eat\" =", "options": ["Ek wil eet.", "Ek wil om te eet.", "Ek wil te eet."], "correctIndex": 0, "feedback": "Modal verbs take the bare verb." },
+      { "type": "transformation", "instruction": "Join with om te.", "prompt": "Ek is hier. Ek leer Afrikaans.", "answers": ["Ek is hier om Afrikaans te leer.", "Ek is hier om Afrikaans te leer"] },
+      { "type": "mc", "prompt": "Where does \"te\" go?", "options": ["directly before the verb at the end", "right after om", "anywhere"], "correctIndex": 0 },
+      { "type": "fillBlank", "textWithBlank": "Ek hou daarvan ___ te lees.", "answers": ["om"], "hint": "the clause opener" }
+    ]
+  },
+  {
+    "id": "af-gram-subordinate-dat",
+    "lang": "af",
+    "cefr": "a2",
+    "title": "Subordinate clauses with dat",
+    "explanationMd": "After **dat** (that), **omdat** (because), **as** (if/when), **terwyl** (while), the verb LEAVES second position and moves to the END: *Ek weet **dat** jy Afrikaans **praat*** (I know that you speak Afrikaans). Compare: *Jy praat Afrikaans* (verb second) vs *...dat jy Afrikaans praat* (verb last). **Want** (because) is the friendly exception: it keeps normal order: *Ek eet, **want** ek **is** honger*.",
+    "patterns": ["dat/omdat/as + ... + verb (end)", "want keeps verb second"],
+    "prereqIds": ["af-gram-word-order-v2"],
+    "examples": [
+      { "text": "Ek weet dat jy Afrikaans praat.", "translation": "I know that you speak Afrikaans." },
+      { "text": "Ek eet omdat ek honger is.", "translation": "I eat because I am hungry.", "note": "verb moves to the end after omdat" },
+      { "text": "Ek eet, want ek is honger.", "translation": "I eat, because I am hungry.", "note": "want keeps normal order" }
+    ],
+    "exercises": [
+      { "type": "ordering", "tokens": ["Ek", "weet", "dat", "jy", "Afrikaans", "praat"], "answer": "Ek weet dat jy Afrikaans praat" },
+      { "type": "mc", "prompt": "After \"omdat\" the verb goes...", "options": ["to the end", "second", "first"], "correctIndex": 0 },
+      { "type": "fillBlank", "textWithBlank": "Ek eet omdat ek honger ___.", "answers": ["is"], "hint": "verb-final" },
+      { "type": "mc", "prompt": "Which word keeps normal word order?", "options": ["want", "omdat", "dat"], "correctIndex": 0 },
+      { "type": "transformation", "instruction": "Join with dat.", "prompt": "Ek weet. Jy woon in Kaapstad.", "answers": ["Ek weet dat jy in Kaapstad woon.", "Ek weet dat jy in Kaapstad woon"] },
+      { "type": "mc", "prompt": "\"...as ek tyd het\" means...", "options": ["if I have time", "as I am time", "that I have time"], "correctIndex": 0 }
+    ]
+  },
+  {
+    "id": "af-gram-passive-word",
+    "lang": "af",
+    "cefr": "a2",
+    "title": "Passive with word",
+    "explanationMd": "The passive uses **word** (present) or **is** (past) plus the ge- participle: *Die brood **word gemaak*** (the bread is being made), *Die brood **is gemaak*** (the bread was made). The doer, if named, follows **deur**: *Die huis is **deur** Paul gebou* (the house was built by Paul). Recognizing this pattern matters more than producing it at first; it is everywhere in written Afrikaans.",
+    "patterns": ["word + ge[verb] (present passive)", "is + ge[verb] (past passive)", "deur + doer"],
+    "prereqIds": ["af-gram-past-het-ge"],
+    "examples": [
+      { "text": "Die brood word gemaak.", "translation": "The bread is being made." },
+      { "text": "Die huis is gebou.", "translation": "The house was built." },
+      { "text": "Die kos word deur my ma gemaak.", "translation": "The food is made by my mom." }
+    ],
+    "exercises": [
+      { "type": "fillBlank", "textWithBlank": "Die brood ___ gemaak. (present passive)", "answers": ["word"], "hint": "is being" },
+      { "type": "mc", "prompt": "\"The house was built\" =", "options": ["Die huis is gebou.", "Die huis word gebou.", "Die huis het gebou."], "correctIndex": 0 },
+      { "type": "ordering", "tokens": ["Die", "brood", "word", "gemaak"], "answer": "Die brood word gemaak" },
+      { "type": "mc", "prompt": "The doer in a passive sentence follows...", "options": ["deur", "van", "met"], "correctIndex": 0 },
+      { "type": "transformation", "instruction": "Make it passive (present).", "prompt": "Ma maak die kos.", "answers": ["Die kos word deur Ma gemaak.", "Die kos word gemaak.", "Die kos word gemaak"] },
+      { "type": "mc", "prompt": "\"word\" in a passive sentence is...", "options": ["a helper verb", "a noun meaning word", "the past of wees"], "correctIndex": 0 }
+    ]
+  },
+  {
+    "id": "af-gram-conjunctions",
+    "lang": "af",
+    "cefr": "a2",
+    "title": "Linking sentences: en, maar, of, want",
+    "explanationMd": "Four coordinators keep normal verb-second order: **en** (and), **maar** (but), **of** (or), **want** (because): *Ek is moeg, **maar** ek **werk***. Everything else (**omdat, dat, as, terwyl, voordat, nadat**) pushes the verb to the end. So choose your \"because\" wisely: **want** = easy mode (verb stays), **omdat** = verb-final: *...**want** ek **is** honger* vs *...**omdat** ek honger **is***.",
+    "patterns": ["en / maar / of / want: verb second", "omdat / dat / as: verb final"],
+    "prereqIds": ["af-gram-subordinate-dat"],
+    "examples": [
+      { "text": "Ek is moeg, maar ek werk.", "translation": "I am tired, but I am working." },
+      { "text": "Wil jy koffie of water drink?", "translation": "Do you want to drink coffee or water?" },
+      { "text": "Ek eet, want ek is honger.", "translation": "I eat, because I am hungry." }
+    ],
+    "exercises": [
+      { "type": "mc", "prompt": "Which \"because\" keeps the verb second?", "options": ["want", "omdat", "nadat"], "correctIndex": 0 },
+      { "type": "fillBlank", "textWithBlank": "Ek is moeg, ___ ek werk. (but)", "answers": ["maar"], "hint": "contrast" },
+      { "type": "ordering", "tokens": ["Ek", "eet,", "want", "ek", "is", "honger"], "answer": "Ek eet, want ek is honger" },
+      { "type": "mc", "prompt": "\"coffee or water\" =", "options": ["koffie of water", "koffie en water", "koffie maar water"], "correctIndex": 0 },
+      { "type": "transformation", "instruction": "Say it with omdat (watch the verb).", "prompt": "Ek eet, want ek is honger.", "answers": ["Ek eet omdat ek honger is.", "Ek eet omdat ek honger is"] },
+      { "type": "mc", "prompt": "After \"en\" the word order is...", "options": ["normal, verb second", "verb final", "verb first"], "correctIndex": 0 }
+    ]
+  },
+  {
+    "id": "af-gram-geen-nie",
+    "lang": "af",
+    "cefr": "a1",
+    "title": "Negating nouns: geen vs nie",
+    "explanationMd": "**Nie** negates verbs and whole sentences; **geen** negates a noun directly and means *no / not any*: *Ek het **geen** geld **nie*** (I have no money). It replaces *nie ... 'n*: *Ek het nie 'n kar nie* = *Ek het geen kar nie*. The closing **nie** always stays, whatever the first negative word is. Geen sounds a touch stronger and more written than nie ... 'n; in casual speech you will also hear **g'n**.",
+    "patterns": ["geen + noun ... nie", "nie 'n X nie = geen X nie"],
+    "prereqIds": ["af-gram-double-negative"],
+    "examples": [
+      { "text": "Ek het geen geld nie.", "translation": "I have no money." },
+      { "text": "Daar is geen probleem nie.", "translation": "There is no problem." },
+      { "text": "Hy het nie 'n kar nie.", "translation": "He does not have a car.", "note": "the everyday alternative with nie ... 'n" }
+    ],
+    "exercises": [
+      { "type": "fillBlank", "textWithBlank": "Ek het ___ geld nie. (no)", "answers": ["geen"], "hint": "negates the noun directly" },
+      { "type": "mc", "prompt": "Which sentence is correct?", "options": ["Daar is geen melk nie.", "Daar is geen melk.", "Daar is nie geen melk."], "correctIndex": 0, "feedback": "geen still needs the closing nie." },
+      { "type": "ordering", "tokens": ["Ek", "het", "geen", "tyd", "nie"], "answer": "Ek het geen tyd nie" },
+      { "type": "transformation", "instruction": "Rewrite with geen.", "prompt": "Ek het nie 'n hond nie.", "answers": ["Ek het geen hond nie.", "Ek het geen hond nie"] },
+      { "type": "mc", "prompt": "Does geen replace the closing nie?", "options": ["no, the closing nie stays", "yes, both nies disappear", "only in questions"], "correctIndex": 0 },
+      { "type": "fillBlank", "textWithBlank": "Sy het geen broers of susters ___.", "answers": ["nie"], "hint": "the sentence still has to close" }
+    ]
+  },
+  {
+    "id": "af-gram-imperative",
+    "lang": "af",
+    "cefr": "a1",
+    "title": "Commands: the imperative",
+    "explanationMd": "Commands use the bare verb first, no subject: ***Kom** hier!* (Come here!), ***Drink** jou water!* Politeness comes from **asseblief**: *Sit, asseblief.* The negative command is **moenie ... nie** (from moet + nie): ***Moenie** hardloop **nie**!* (Don't run!). Anything else goes between: *Moenie die water drink nie!* **Wees** is the command form of is / to be: ***Wees** versigtig!* (Be careful!). A softer nudge adds maar: *Kom maar in.*",
+    "patterns": ["verb + ...! (command)", "Moenie ... nie!", "Wees + adjective!"],
+    "prereqIds": ["af-gram-word-order-v2"],
+    "examples": [
+      { "text": "Kom hier!", "translation": "Come here!" },
+      { "text": "Moenie dit doen nie!", "translation": "Don't do it!" },
+      { "text": "Wees versigtig!", "translation": "Be careful!", "note": "wees is the imperative of is/to be" }
+    ],
+    "exercises": [
+      { "type": "mc", "prompt": "\"Don't run!\" =", "options": ["Moenie hardloop nie!", "Nie hardloop!", "Hardloop moenie!"], "correctIndex": 0 },
+      { "type": "fillBlank", "textWithBlank": "___ dit doen nie! (don't)", "answers": ["moenie"], "hint": "moet + nie contracted" },
+      { "type": "ordering", "tokens": ["Moenie", "die", "water", "drink", "nie!"], "answer": "Moenie die water drink nie!" },
+      { "type": "transformation", "instruction": "Turn into a command.", "prompt": "Jy drink water.", "answers": ["Drink water!", "Drink water", "Drink jou water!", "Drink jou water"] },
+      { "type": "mc", "prompt": "The command form of \"wees\" (to be) is...", "options": ["Wees versigtig!", "Is versigtig!", "Word versigtig!"], "correctIndex": 0 },
+      { "type": "fillBlank", "textWithBlank": "___ versigtig! (be)", "answers": ["wees"], "hint": "the imperative of is" }
+    ]
+  },
+  {
+    "id": "af-gram-separable-verbs",
+    "lang": "af",
+    "cefr": "a2",
+    "title": "Separable verbs: staan ... op",
+    "explanationMd": "Many verbs start with a stressed prefix (op-, uit-, aan-, toe-, weg-) that splits off. Present: the prefix flies to the end: *Ek **staan** vroeg **op*** (opstaan, to get up). Past: **ge-** slips between prefix and verb: *Ek het vroeg **opgestaan***. After a modal the verb stays whole: *Ek wil vroeg **opstaan***. In an om ... te clause, **te** splits it too: *om **op te staan***. Same story for toemaak: *Sy maak die deur toe* / *Sy het die deur toegemaak*.",
+    "patterns": ["Ek staan ... op", "het ... opgestaan", "wil ... opstaan", "om op te staan"],
+    "prereqIds": ["af-gram-word-order-v2", "af-gram-past-het-ge"],
+    "examples": [
+      { "text": "Ek staan vroeg op.", "translation": "I get up early." },
+      { "text": "Ek het vroeg opgestaan.", "translation": "I got up early.", "note": "ge- slips between prefix and verb" },
+      { "text": "Ek probeer om vroeg op te staan.", "translation": "I try to get up early.", "note": "te splits the verb: om op te staan" }
+    ],
+    "exercises": [
+      { "type": "fillBlank", "textWithBlank": "Ek staan elke dag vroeg ___.", "answers": ["op"], "hint": "the prefix lands at the end" },
+      { "type": "ordering", "tokens": ["Ek", "het", "vroeg", "opgestaan"], "answer": "Ek het vroeg opgestaan" },
+      { "type": "mc", "prompt": "\"I want to get up early\" =", "options": ["Ek wil vroeg opstaan.", "Ek wil vroeg staan op.", "Ek staan wil vroeg op."], "correctIndex": 0, "feedback": "After a modal the verb stays in one piece at the end." },
+      { "type": "transformation", "instruction": "Put into the past tense.", "prompt": "Ek staan vroeg op.", "answers": ["Ek het vroeg opgestaan.", "Ek het vroeg opgestaan"] },
+      { "type": "fillBlank", "textWithBlank": "Sy maak die deur ___. (toemaak: to close)", "answers": ["toe"], "hint": "the split-off prefix" },
+      { "type": "mc", "prompt": "With om ... te, a separable verb becomes...", "options": ["om op te staan", "om te opstaan", "om opstaan te"], "correctIndex": 0 }
+    ]
+  },
+  {
+    "id": "af-gram-daar-dit",
+    "lang": "af",
+    "cefr": "a2",
+    "title": "Daar is and dummy dit",
+    "explanationMd": "Two little dummy subjects. **Daar is** introduces that something exists: *Daar is 'n kat in die tuin* (There is a cat in the garden); negative: *Daar is geen melk nie*. **Dit** fills the subject slot for weather, time, and general statements: *Dit reën* (It is raining), *Dit is koud*, *Dit is laat*. Dit also points things out: *Dit is my suster* (This is my sister). Neither word refers to anything real; they just keep the verb in second position.",
+    "patterns": ["Daar is + noun", "Dit + weather/time verb", "Dit is + noun (pointing out)"],
+    "prereqIds": ["af-gram-word-order-v2"],
+    "examples": [
+      { "text": "Daar is 'n kat in die tuin.", "translation": "There is a cat in the garden." },
+      { "text": "Dit reën vandag.", "translation": "It is raining today.", "note": "dummy dit, like English it" },
+      { "text": "Dit is my suster.", "translation": "This is my sister." }
+    ],
+    "exercises": [
+      { "type": "fillBlank", "textWithBlank": "___ is 'n hond in die straat. (there)", "answers": ["daar"], "hint": "existence" },
+      { "type": "mc", "prompt": "\"It is cold\" =", "options": ["Dit is koud.", "Daar is koud.", "Is koud."], "correctIndex": 0 },
+      { "type": "ordering", "tokens": ["Daar", "is", "'n", "kat", "in", "die", "tuin"], "answer": "Daar is 'n kat in die tuin" },
+      { "type": "transformation", "instruction": "Answer with \"Dit is\" plus the noun.", "prompt": "Wat is dit? ('n boek)", "answers": ["Dit is 'n boek.", "Dit is 'n boek"] },
+      { "type": "fillBlank", "textWithBlank": "___ reën baie in die winter. (dummy subject)", "answers": ["dit"], "hint": "weather verbs need it" },
+      { "type": "mc", "prompt": "Which subject is a dummy (empty) one?", "options": ["dit in \"Dit sneeu.\"", "hy in \"Hy slaap.\"", "ons in \"Ons eet.\""], "correctIndex": 0, "feedback": "Nothing real is doing the snowing; dit just fills the slot." }
+    ]
+  },
+  {
+    "id": "af-gram-passive-full",
+    "lang": "af",
+    "cefr": "b1",
+    "title": "The passive across tenses",
+    "explanationMd": "You know *word* (present) and *is* (past). The full system slots the passive into every tense. Future: **sal ... ge[verb] word**: *Die huis **sal** gebou **word***. With modals: *Die werk **moet** gedoen **word***, *Dit **kan** gemaak **word***. Past: *Die brief **is** gister geskryf*. A state that already held in the past uses **was**: *Die deur was gesluit* (the door was locked). The doer still follows **deur**. Passives dominate formal writing, so learn to build them, not just spot them.",
+    "patterns": ["sal + ge[verb] + word", "moet/kan + ge[verb] + word", "is + ge[verb] (past)", "was + ge[verb] (past state)"],
+    "prereqIds": ["af-gram-passive-word", "af-gram-future-sal", "af-gram-wees-past"],
+    "examples": [
+      { "text": "Die huis sal volgende jaar gebou word.", "translation": "The house will be built next year." },
+      { "text": "Die werk moet vandag gedoen word.", "translation": "The work must be done today." },
+      { "text": "Die brief is gister geskryf.", "translation": "The letter was written yesterday." }
+    ],
+    "exercises": [
+      { "type": "fillBlank", "textWithBlank": "Die huis sal gebou ___.", "answers": ["word"], "hint": "the future passive keeps word at the end" },
+      { "type": "mc", "prompt": "\"The work must be done\" =", "options": ["Die werk moet gedoen word.", "Die werk moet word gedoen.", "Die werk word moet gedoen."], "correctIndex": 0 },
+      { "type": "ordering", "tokens": ["Die", "brief", "is", "gister", "geskryf"], "answer": "Die brief is gister geskryf" },
+      { "type": "transformation", "instruction": "Make it passive, future with sal.", "prompt": "Hulle bou die huis.", "answers": ["Die huis sal gebou word.", "Die huis sal gebou word", "Die huis sal deur hulle gebou word.", "Die huis sal deur hulle gebou word"] },
+      { "type": "mc", "prompt": "The past passive of \"Die kos word gemaak.\" is...", "options": ["Die kos is gemaak.", "Die kos het gemaak.", "Die kos was maak."], "correctIndex": 0 },
+      { "type": "fillBlank", "textWithBlank": "Afrikaans ___ hier gepraat. (present passive)", "answers": ["word"], "hint": "is spoken" }
+    ]
+  },
+  {
+    "id": "af-gram-relative-wat",
+    "lang": "af",
+    "cefr": "b1",
+    "title": "Relative clauses with wat",
+    "explanationMd": "One relative pronoun does nearly all the work: **wat**, for people and things alike: *die man **wat** daar staan* (the man who is standing there), *die boek **wat** ek lees*. Inside the wat-clause the verb goes to the END, like every subclause. With a preposition and a person, use **preposition + wie**: *die vrou **vir wie** ek werk* (the woman I work for). Possession uses **wie se**: *die man **wie se** hond blaf* (whose dog barks). Prepositions with things fuse into waar-words (next topic).",
+    "patterns": ["noun + wat + ... + verb (end)", "preposition + wie (people)", "wie se (whose)"],
+    "prereqIds": ["af-gram-subordinate-dat"],
+    "examples": [
+      { "text": "Die man wat daar staan, is my pa.", "translation": "The man who is standing there is my dad." },
+      { "text": "Die boek wat ek lees, is goed.", "translation": "The book that I am reading is good.", "note": "verb-final inside the wat-clause" },
+      { "text": "Die vrou vir wie ek werk, is gaaf.", "translation": "The woman I work for is nice.", "note": "preposition + wie for people" }
+    ],
+    "exercises": [
+      { "type": "fillBlank", "textWithBlank": "Die boek ___ ek lees, is goed.", "answers": ["wat"], "hint": "one pronoun for people and things" },
+      { "type": "mc", "prompt": "The relative pronoun for both people and things is...", "options": ["wat", "wie", "dat"], "correctIndex": 0 },
+      { "type": "ordering", "tokens": ["Die", "man", "wat", "daar", "staan,", "is", "my", "pa"], "answer": "Die man wat daar staan, is my pa" },
+      { "type": "transformation", "instruction": "Join with wat.", "prompt": "Die kat slaap. Die kat is klein.", "answers": ["Die kat wat slaap, is klein.", "Die kat wat slaap, is klein"] },
+      { "type": "mc", "prompt": "\"the man whose dog barks\" =", "options": ["die man wie se hond blaf", "die man wat se hond blaf", "die man se wat hond blaf"], "correctIndex": 0, "feedback": "Written Afrikaans prefers wie se; wat se is colloquial." },
+      { "type": "fillBlank", "textWithBlank": "Die vrou vir ___ ek werk, is gaaf. (person)", "answers": ["wie"], "hint": "after a preposition, people take wie" }
+    ]
+  },
+  {
+    "id": "af-gram-pronominal-adverbs",
+    "lang": "af",
+    "cefr": "b1",
+    "title": "Pronominal adverbs: daarvan, waaroor",
+    "explanationMd": "Afrikaans does not say *van dit* or *oor wat*. Preposition + **dit** fuses into **daar + preposition**: *Ek hou **daarvan*** (I like it), *Ek dink **daaraan*** (I think about it). Preposition + **wat** becomes **waar + preposition**, in questions and relative clauses: ***Waaroor** praat jy?* (What are you talking about?), *die pen **waarmee** ek skryf* (the pen I write with). Nearby things use hier-: **hiermee**, **hiervan**. Note that met changes to -mee: daarmee, waarmee.",
+    "patterns": ["daar + preposition (about it, of it)", "waar + preposition (about what / with which)", "met -> -mee"],
+    "prereqIds": ["af-gram-prepositions", "af-gram-relative-wat"],
+    "examples": [
+      { "text": "Waaroor praat jy?", "translation": "What are you talking about?" },
+      { "text": "Ek weet niks daarvan nie.", "translation": "I know nothing about it." },
+      { "text": "Die pen waarmee ek skryf, is blou.", "translation": "The pen I write with is blue.", "note": "met becomes -mee" }
+    ],
+    "exercises": [
+      { "type": "mc", "prompt": "\"about it\" =", "options": ["daaroor", "oor dit", "dit oor"], "correctIndex": 0, "feedback": "Preposition + dit fuses into daar + preposition." },
+      { "type": "fillBlank", "textWithBlank": "___ praat jy? (about what)", "answers": ["waaroor"], "hint": "waar + oor" },
+      { "type": "ordering", "tokens": ["Die", "pen", "waarmee", "ek", "skryf,", "is", "blou"], "answer": "Die pen waarmee ek skryf, is blou" },
+      { "type": "transformation", "instruction": "Replace \"van die plan\" with one word.", "prompt": "Ek hou van die plan.", "answers": ["Ek hou daarvan.", "Ek hou daarvan"] },
+      { "type": "mc", "prompt": "For a thing, \"with which\" =", "options": ["waarmee", "met wat", "wie met"], "correctIndex": 0 },
+      { "type": "fillBlank", "textWithBlank": "Ek dink elke dag ___. (aan + dit)", "answers": ["daaraan"], "hint": "think about it" }
+    ]
+  },
+  {
+    "id": "af-gram-indirect-speech",
+    "lang": "af",
+    "cefr": "b1",
+    "title": "Indirect speech and questions with of",
+    "explanationMd": "Reporting speech uses subclauses, so the verb moves to the end. Statements: **dat**: *Hy sê **dat** hy moeg **is***. Yes/no questions: **of** (whether): *Sy vra **of** ek môre **kom***. Question-word questions keep their word, then go verb-final: *Sy vra **waar** ek **woon*** (never *waar woon ek* inside the report). In casual speech dat can drop and normal order returns: *Hy sê hy is moeg*. With negation the closing nie ends the whole sentence: *Ek weet nie of hy kom **nie***.",
+    "patterns": ["sê dat + ... + verb (end)", "vra of + ... + verb (end)", "vra waar/wat/wie + ... + verb (end)"],
+    "prereqIds": ["af-gram-subordinate-dat", "af-gram-questions"],
+    "examples": [
+      { "text": "Hy sê dat hy moeg is.", "translation": "He says that he is tired." },
+      { "text": "Sy vra of ek môre kom.", "translation": "She asks whether I am coming tomorrow." },
+      { "text": "Ek weet nie waar hy woon nie.", "translation": "I do not know where he lives.", "note": "reported question, verb-final, closing nie" }
+    ],
+    "exercises": [
+      { "type": "fillBlank", "textWithBlank": "Sy vra ___ ek kom. (whether)", "answers": ["of"], "hint": "reports a yes/no question" },
+      { "type": "mc", "prompt": "Report \"Waar woon jy?\": Sy vra...", "options": ["Sy vra waar ek woon.", "Sy vra waar woon ek.", "Sy vra of waar ek woon."], "correctIndex": 0, "feedback": "Keep the question word, then verb-final." },
+      { "type": "ordering", "tokens": ["Hy", "sê", "dat", "hy", "moeg", "is"], "answer": "Hy sê dat hy moeg is" },
+      { "type": "transformation", "instruction": "Report the question with of: \"Sy vra ...\"", "prompt": "Kom jy môre?", "answers": ["Sy vra of ek môre kom.", "Sy vra of ek môre kom", "Sy vra of jy môre kom.", "Sy vra of jy môre kom"] },
+      { "type": "mc", "prompt": "In the reported clause after of, the verb goes...", "options": ["to the end", "second", "first"], "correctIndex": 0 },
+      { "type": "fillBlank", "textWithBlank": "Hy sê dat hy môre ___ kom. (will)", "answers": ["sal"], "hint": "the verb cluster waits at the end" }
+    ]
+  },
+  {
+    "id": "af-gram-toe-as-wanneer",
+    "lang": "af",
+    "cefr": "b1",
+    "title": "When: toe vs as vs wanneer",
+    "explanationMd": "Three words for English *when*. **Toe**: a single event or period in the PAST: ***Toe** ek jonk was, het ek baie gelees*. **As**: present, future, or repeated situations, and *if*: ***As** dit reën, bly ons binne*. **Wanneer**: the question word: ***Wanneer** kom jy?* (also a formal as). The classic error is using as or wanneer for a one-time past event; past + one time = toe. After a fronted toe/as-clause the main verb comes straight after the comma: *..., **het** ek baie gelees*.",
+    "patterns": ["toe + past event", "as + present/future/habit", "wanneer = question word"],
+    "prereqIds": ["af-gram-subordinate-dat", "af-gram-past-het-ge"],
+    "examples": [
+      { "text": "Toe ek jonk was, het ek baie gelees.", "translation": "When I was young, I read a lot." },
+      { "text": "As dit reën, bly ons binne.", "translation": "When it rains, we stay inside.", "note": "as also means if" },
+      { "text": "Wanneer kom jy huis toe?", "translation": "When are you coming home?" }
+    ],
+    "exercises": [
+      { "type": "mc", "prompt": "A one-time \"when\" in the past takes...", "options": ["toe", "as", "wanneer"], "correctIndex": 0 },
+      { "type": "fillBlank", "textWithBlank": "___ ek jonk was, het ek baie gelees. (past)", "answers": ["toe"], "hint": "single past period" },
+      { "type": "fillBlank", "textWithBlank": "___ dit reën, bly ons binne. (whenever/if)", "answers": ["as"], "hint": "repeated or future situations" },
+      { "type": "ordering", "tokens": ["Toe", "ek", "jonk", "was,", "het", "ek", "baie", "gelees"], "answer": "Toe ek jonk was, het ek baie gelees" },
+      { "type": "transformation", "instruction": "Ask about the time with wanneer.", "prompt": "Hy kom môre.", "answers": ["Wanneer kom hy?", "Wanneer kom hy"] },
+      { "type": "mc", "prompt": "Which sentence is correct?", "options": ["Toe ek klein was, het ek gespeel.", "As ek klein was, het ek gespeel.", "Wanneer ek klein was, het ek gespeel."], "correctIndex": 0, "feedback": "One-time past period: toe." }
+    ]
+  },
+  {
+    "id": "af-gram-subordinators-full",
+    "lang": "af",
+    "cefr": "b1",
+    "title": "The full subordinator set",
+    "explanationMd": "The full toolbox, all verb-final like dat: **terwyl** (while), **sodat** (so that), **hoewel** (although), **voordat** (before), **nadat** (after), **totdat** (until), **sedert** (since). *Ek luister musiek **terwyl** ek **werk***. *Hy werk hard **sodat** hy kan **slaag***. **Nadat** normally pairs with the het-past: ***Nadat** ons geëet **het**, het ons koffie gedrink*. Fronting a subclause counts as position one, so the main verb follows straight after the comma.",
+    "patterns": ["terwyl / sodat / hoewel / voordat / nadat + ... + verb (end)", "Nadat ... het, + verb + subject"],
+    "prereqIds": ["af-gram-subordinate-dat", "af-gram-conjunctions"],
+    "examples": [
+      { "text": "Ek luister musiek terwyl ek werk.", "translation": "I listen to music while I work." },
+      { "text": "Nadat ons geëet het, het ons gestap.", "translation": "After we had eaten, we went for a walk.", "note": "fronted subclause, then verb + subject" },
+      { "text": "Hoewel dit reën, gaan ons uit.", "translation": "Although it is raining, we are going out." }
+    ],
+    "exercises": [
+      { "type": "mc", "prompt": "\"although\" =", "options": ["hoewel", "terwyl", "sodat"], "correctIndex": 0 },
+      { "type": "fillBlank", "textWithBlank": "Ek luister musiek ___ ek werk. (while)", "answers": ["terwyl"], "hint": "two things at once" },
+      { "type": "ordering", "tokens": ["Hy", "werk", "hard", "sodat", "hy", "kan", "slaag"], "answer": "Hy werk hard sodat hy kan slaag" },
+      { "type": "transformation", "instruction": "Join with terwyl.", "prompt": "Ek werk. Ek luister musiek.", "answers": ["Ek werk terwyl ek musiek luister.", "Ek werk terwyl ek musiek luister"] },
+      { "type": "fillBlank", "textWithBlank": "___ ons geëet het, het ons koffie gedrink. (after)", "answers": ["nadat"], "hint": "pairs with the het-past" },
+      { "type": "mc", "prompt": "After all of these subordinators the verb goes...", "options": ["to the end of the clause", "second", "right after the subject"], "correctIndex": 0 }
+    ]
+  },
+  {
+    "id": "af-gram-verb-clusters",
+    "lang": "af",
+    "cefr": "b1",
+    "title": "Verb clusters: sal moet werk, laat, sien",
+    "explanationMd": "Verbs pile up at the clause end in fixed order. Two helpers: *Ek **sal** môre **moet werk*** (I will have to work). In a subclause the whole cluster sits at the end: *...dat hy môre **sal kan kom***. The verbs **laat** (let/make), **help**, **sien**, **hoor** take a bare infinitive: *Sy **laat** die kinders **speel***, *Ek **help** hom die tafel **dra***. In the past these skip ge- on themselves: *Ek het hom **sien kom*** (I saw him coming), not *gesien kom*.",
+    "patterns": ["sal + moet/kan + verb", "dat ... sal kan kom (cluster at end)", "laat/help/sien/hoor + bare infinitive", "het ... sien kom (no ge-)"],
+    "prereqIds": ["af-gram-word-order-v2", "af-gram-subordinate-dat", "af-gram-modals"],
+    "examples": [
+      { "text": "Ek sal môre moet werk.", "translation": "I will have to work tomorrow." },
+      { "text": "Sy laat die kinders speel.", "translation": "She lets the children play." },
+      { "text": "Ek het hom sien kom.", "translation": "I saw him coming.", "note": "sien keeps no ge- inside the cluster" }
+    ],
+    "exercises": [
+      { "type": "ordering", "tokens": ["Ek", "sal", "môre", "moet", "werk"], "answer": "Ek sal môre moet werk" },
+      { "type": "mc", "prompt": "\"I saw him coming\" =", "options": ["Ek het hom sien kom.", "Ek het hom gesien kom.", "Ek het hom kom gesien."], "correctIndex": 0, "feedback": "In a verb cluster sien takes no ge-." },
+      { "type": "fillBlank", "textWithBlank": "Sy ___ die kinders speel. (lets)", "answers": ["laat"], "hint": "let/make + bare infinitive" },
+      { "type": "transformation", "instruction": "Add sal (future).", "prompt": "Ek moet werk.", "answers": ["Ek sal moet werk.", "Ek sal moet werk"] },
+      { "type": "mc", "prompt": "\"...dat hy môre ___\": which cluster order is right?", "options": ["sal kan kom", "kom kan sal", "kan sal kom"], "correctIndex": 0 },
+      { "type": "fillBlank", "textWithBlank": "Ek help hom die tafel ___. (dra)", "answers": ["dra"], "hint": "bare infinitive, no om te" }
+    ]
+  },
+  {
+    "id": "af-gram-word-formation",
+    "lang": "af",
+    "cefr": "b1",
+    "title": "Word formation: -heid, -ing, -baar, compounds",
+    "explanationMd": "Three productive endings unlock word families. **-heid** turns adjectives into nouns: *vry -> **vryheid*** (freedom), *moontlik -> moontlikheid*. **-ing** turns verbs into nouns: *verander -> **verandering*** (change), *opleiding* (training). **-baar** means -able: ***eetbaar*** (edible), *drinkbaar*, *bruikbaar*. And Afrikaans compounds freely, written as ONE word: *huiswerk* (homework), *koffietafel*, *somervakansie*. Long compounds are normal; read them from right to left: a koffietafel is a kind of tafel.",
+    "patterns": ["adjective + -heid = noun", "verb + -ing = noun", "verb + -baar = -able", "noun + noun = one word"],
+    "prereqIds": ["af-gram-adjectives", "af-gram-plurals"],
+    "examples": [
+      { "text": "Vryheid is belangrik.", "translation": "Freedom is important.", "note": "vry + -heid" },
+      { "text": "Hierdie water is drinkbaar.", "translation": "This water is drinkable." },
+      { "text": "Die verandering was groot.", "translation": "The change was big.", "note": "verander + -ing" }
+    ],
+    "exercises": [
+      { "type": "mc", "prompt": "The noun from \"moontlik\" (possible) is...", "options": ["moontlikheid", "moontliking", "moontlikbaar"], "correctIndex": 0 },
+      { "type": "fillBlank", "textWithBlank": "Hierdie kos is eet___. (-able)", "answers": ["baar"], "hint": "can be eaten" },
+      { "type": "transformation", "instruction": "Make a noun with -heid.", "prompt": "vry", "answers": ["vryheid", "die vryheid"] },
+      { "type": "mc", "prompt": "Afrikaans compounds are written...", "options": ["as one word", "always with hyphens", "as separate words"], "correctIndex": 0 },
+      { "type": "ordering", "tokens": ["Die", "verandering", "was", "baie", "groot"], "answer": "Die verandering was baie groot" },
+      { "type": "fillBlank", "textWithBlank": "huis + werk = ___ (homework)", "answers": ["huiswerk"], "hint": "one word" }
+    ]
+  },
+  {
+    "id": "af-gram-particles",
+    "lang": "af",
+    "cefr": "b1",
+    "title": "Flavour particles: mos, darem, sommer",
+    "explanationMd": "Small words that carry tone, not grammar. **Mos** marks shared knowledge: *Jy ken hom **mos*** (you know him, after all). **Darem** adds *really / at least*: *Dit was **darem** lekker*. **Sommer** means *just, for no particular reason*: *Ek het **sommer** gebel*. **Maar** softens commands: *Kom **maar** in*. You mainly need to RECOGNIZE these; conversation is full of them, and they never change the word order around them.",
+    "patterns": ["mos = as you know", "darem = really / at least", "sommer = just, no reason", "command + maar (softener)"],
+    "prereqIds": ["af-gram-word-order-v2"],
+    "examples": [
+      { "text": "Jy ken hom mos.", "translation": "You know him, after all." },
+      { "text": "Dit was darem 'n lekker dag.", "translation": "It really was a nice day." },
+      { "text": "Ek het sommer kom kuier.", "translation": "I just came to visit, no special reason." }
+    ],
+    "exercises": [
+      { "type": "mc", "prompt": "\"mos\" signals...", "options": ["shared knowledge (as you know)", "negation", "future tense"], "correctIndex": 0 },
+      { "type": "mc", "prompt": "\"Ek het sommer gebel.\" means...", "options": ["I just called, no particular reason", "I called immediately", "I never called"], "correctIndex": 0 },
+      { "type": "fillBlank", "textWithBlank": "Jy ken hom ___. (as you know)", "answers": ["mos"], "hint": "appeals to what you both know" },
+      { "type": "fillBlank", "textWithBlank": "Dit was ___ lekker! (really / at least)", "answers": ["darem"], "hint": "adds warm emphasis" },
+      { "type": "ordering", "tokens": ["Jy", "ken", "hom", "mos"], "answer": "Jy ken hom mos" },
+      { "type": "transformation", "instruction": "Soften the command with maar.", "prompt": "Kom in.", "answers": ["Kom maar in.", "Kom maar in"] }
+    ]
+  },
+  {
+    "id": "af-gram-negation-scope",
+    "lang": "af",
+    "cefr": "b2",
+    "title": "Negation scope in complex clauses",
+    "explanationMd": "All negative words still demand the closing **nie**: **niemand** (nobody), **niks** (nothing), **nooit** (never), **nêrens** (nowhere), **g'n** (colloquial geen): *Niemand het my gesien **nie***. In complex sentences the closing nie moves to the END of the whole sentence: *Ek dink nie dat hy vandag kom **nie***. When two closing nies would collide, they merge into one: *Ek weet dat hy nie kom **nie***. One sentence, one final nie.",
+    "patterns": ["niemand/niks/nooit/nêrens ... nie", "nie ... dat ... nie (scope over the subclause)", "colliding nies merge"],
+    "prereqIds": ["af-gram-double-negative", "af-gram-subordinate-dat"],
+    "examples": [
+      { "text": "Ek dink nie dat hy vandag kom nie.", "translation": "I do not think that he is coming today.", "note": "the closing nie ends the whole sentence" },
+      { "text": "Niemand het my gesien nie.", "translation": "Nobody saw me." },
+      { "text": "Hy sal dit nooit vergeet nie.", "translation": "He will never forget it." }
+    ],
+    "exercises": [
+      { "type": "fillBlank", "textWithBlank": "Ek dink nie dat hy kom ___.", "answers": ["nie"], "hint": "at the very end of the whole sentence" },
+      { "type": "mc", "prompt": "\"Nobody saw me\" =", "options": ["Niemand het my gesien nie.", "Niemand het my gesien.", "Niemand het my nie gesien."], "correctIndex": 0, "feedback": "niemand still needs the closing nie." },
+      { "type": "ordering", "tokens": ["Hy", "sal", "dit", "nooit", "vergeet", "nie"], "answer": "Hy sal dit nooit vergeet nie" },
+      { "type": "transformation", "instruction": "Negate with nooit.", "prompt": "Ek eet vleis.", "answers": ["Ek eet nooit vleis nie.", "Ek eet nooit vleis nie"] },
+      { "type": "mc", "prompt": "How many closing nies does one sentence get?", "options": ["one, at the very end", "one per clause, always", "two"], "correctIndex": 0, "feedback": "Colliding nies merge into a single final one." },
+      { "type": "fillBlank", "textWithBlank": "___ weet waar hy is nie. (nobody)", "answers": ["niemand"], "hint": "negative subject" }
+    ]
+  },
+  {
+    "id": "af-gram-counterfactuals",
+    "lang": "af",
+    "cefr": "b2",
+    "title": "Counterfactuals: sou, moes ... het, hoef nie te",
+    "explanationMd": "**Sou** is the would-machine. Would have: **sou ... ge[verb] het**: *As ek geld gehad het, **sou** ek gereis **het***. Should have: **moes ... het**: *Jy **moes** my gebel **het***. Could have / would be able: **sou kon**: *Ons **sou kon** help*. Softer obligation: **behoort te**: *Jy **behoort** te **rus*** (you ought to rest). Need not: **hoef nie te ... nie**: *Jy **hoef nie** te betaal **nie***. Compare: moet nie = must not; hoef nie te = do not have to.",
+    "patterns": ["As ... gehad het, sou ... het", "moes + ge[verb] + het (should have)", "sou kon (could have)", "behoort te", "hoef nie te ... nie"],
+    "prereqIds": ["af-gram-wees-past", "af-gram-modals"],
+    "examples": [
+      { "text": "As ek geld gehad het, sou ek gereis het.", "translation": "If I had had money, I would have travelled." },
+      { "text": "Jy moes my gebel het.", "translation": "You should have called me." },
+      { "text": "Jy hoef nie te betaal nie.", "translation": "You do not have to pay." }
+    ],
+    "exercises": [
+      { "type": "fillBlank", "textWithBlank": "Jy ___ my gebel het. (should have)", "answers": ["moes"], "hint": "the past of moet" },
+      { "type": "mc", "prompt": "\"You don't have to come\" =", "options": ["Jy hoef nie te kom nie.", "Jy moet nie kom nie.", "Jy hoef kom nie."], "correctIndex": 0, "feedback": "moet nie = must not; hoef nie te = need not." },
+      { "type": "ordering", "tokens": ["Jy", "hoef", "nie", "te", "betaal", "nie"], "answer": "Jy hoef nie te betaal nie" },
+      { "type": "transformation", "instruction": "Turn into \"should have\" with moes ... het.", "prompt": "Jy bel my.", "answers": ["Jy moes my gebel het.", "Jy moes my gebel het"] },
+      { "type": "mc", "prompt": "\"ought to\" (mild advice) =", "options": ["behoort te", "moet", "sal"], "correctIndex": 0 },
+      { "type": "fillBlank", "textWithBlank": "Ek ___ graag wou kom, maar ek was siek. (would)", "answers": ["sou"], "hint": "the past of sal" }
+    ]
+  },
+  {
+    "id": "af-gram-impersonal-passive",
+    "lang": "af",
+    "cefr": "b2",
+    "title": "Impersonal passive: daar word gedans",
+    "explanationMd": "When the activity matters more than the doer, Afrikaans makes a passive out of verbs that have no object: **daar word + ge[verb]**: *Daar word gedans* (there is dancing / people are dancing), *Daar word hard gewerk*. Past: **daar is**: *Daar is gisteraand baie gesing*. Something else can take first position: *Gisteraand is daar gesing*. English has no direct equivalent, so translate loosely with *people* or *there is ...-ing*.",
+    "patterns": ["Daar word + ge[verb]", "Daar is + ge[verb] (past)", "fronted element + is/word + daar + ge[verb]"],
+    "prereqIds": ["af-gram-passive-full", "af-gram-daar-dit"],
+    "examples": [
+      { "text": "Daar word buite gedans.", "translation": "People are dancing outside." },
+      { "text": "Daar word hard gewerk.", "translation": "People are working hard." },
+      { "text": "Daar is gisteraand baie gesing.", "translation": "There was a lot of singing last night." }
+    ],
+    "exercises": [
+      { "type": "fillBlank", "textWithBlank": "Daar ___ buite gedans. (present)", "answers": ["word"], "hint": "the passive helper" },
+      { "type": "mc", "prompt": "\"Daar word geklop.\" means...", "options": ["Someone is knocking.", "The door is broken.", "Nobody knocks."], "correctIndex": 0 },
+      { "type": "ordering", "tokens": ["Daar", "word", "hard", "gewerk"], "answer": "Daar word hard gewerk" },
+      { "type": "transformation", "instruction": "Make it impersonal with \"Daar word\".", "prompt": "Die mense dans.", "answers": ["Daar word gedans.", "Daar word gedans"] },
+      { "type": "mc", "prompt": "The impersonal passive is used when...", "options": ["the doer is unknown or unimportant", "the verb has an object", "talking about the future only"], "correctIndex": 0 },
+      { "type": "fillBlank", "textWithBlank": "Daar is gisteraand baie ___. (sing, participle)", "answers": ["gesing"], "hint": "ge- + sing" }
+    ]
+  },
+  {
+    "id": "af-gram-narrative-toe",
+    "lang": "af",
+    "cefr": "b2",
+    "title": "Storytelling: toe-chains, historic present, sit en lees",
+    "explanationMd": "Afrikaans storytelling has its own engine. The historic present tells past events in the present tense: *Gister stap ek in die straat, **toe** hoor ek my naam*. Narrative **toe** (then) fronts the clause with the verb straight after: ***Toe** sien ek my ou vriend*. And hendiadys paints ongoing activity with **sit/staan/lê/loop + en + verb**: *Hy **sit en lees** die koerant* (he is sitting reading the paper), *Sy **loop en sing*** (she walks along singing).",
+    "patterns": ["historic present for past events", "Toe + verb + subject (then ...)", "sit/staan/lê/loop + en + verb"],
+    "prereqIds": ["af-gram-toe-as-wanneer", "af-gram-past-het-ge"],
+    "examples": [
+      { "text": "Toe sien ek my ou vriend.", "translation": "Then I saw my old friend.", "note": "narrative toe, verb right after" },
+      { "text": "Gister stap ek in die straat, toe hoor ek my naam.", "translation": "Yesterday I was walking in the street when I heard my name.", "note": "historic present tells the past" },
+      { "text": "Hy sit en lees die koerant.", "translation": "He is sitting reading the newspaper." }
+    ],
+    "exercises": [
+      { "type": "mc", "prompt": "\"Hy sit en lees.\" expresses...", "options": ["an ongoing activity (sitting reading)", "two separate finished actions", "a future plan"], "correctIndex": 0 },
+      { "type": "fillBlank", "textWithBlank": "Hy lê en ___ op die bank. (slaap)", "answers": ["slaap"], "hint": "lying asleep" },
+      { "type": "ordering", "tokens": ["Toe", "sien", "ek", "my", "vriend"], "answer": "Toe sien ek my vriend" },
+      { "type": "transformation", "instruction": "Make it an ongoing activity with sit en.", "prompt": "Sy lees.", "answers": ["Sy sit en lees.", "Sy sit en lees"] },
+      { "type": "mc", "prompt": "In a story, Afrikaans often uses which tense for past events?", "options": ["the present (historic present)", "only het + ge-", "sal + infinitive"], "correctIndex": 0 },
+      { "type": "fillBlank", "textWithBlank": "Ek stap in die straat, ___ sien ek my vriend. (then)", "answers": ["toe"], "hint": "chains story events" }
+    ]
+  },
+  {
+    "id": "af-gram-adjective-inflection-full",
+    "lang": "af",
+    "cefr": "b2",
+    "title": "Adjective inflection: 'n arm man vs 'n arme man",
+    "explanationMd": "Beyond the basic -e rule, inflection can change MEANING. *'n **arm** man* has no money; *'n **arme** man* deserves pity. *'n **ou** man*: **oud** always becomes ou before a noun. More sound shifts: *laag -> **lae***, *hoog -> **hoë***, *half -> **halwe*** ('n halwe brood), *dood -> **dooie***, *sag -> **sagte***. Predicative stays bare: *Die brug is laag* but *die lae brug*. When you meet a strange-looking adjective before a noun, un-inflect it to find the dictionary form.",
+    "patterns": ["arm (poor) vs arme (pitiable)", "oud -> ou", "laag -> lae, hoog -> hoë, half -> halwe"],
+    "prereqIds": ["af-gram-adjectives"],
+    "examples": [
+      { "text": "Die ou man woon alleen.", "translation": "The old man lives alone.", "note": "oud becomes ou before a noun" },
+      { "text": "Die arme man het alles verloor.", "translation": "The poor (pitiable) man lost everything.", "note": "the -e adds sympathy; 'n arm man just has no money" },
+      { "text": "Ons stap oor die lae brug.", "translation": "We walk across the low bridge.", "note": "laag -> lae" }
+    ],
+    "exercises": [
+      { "type": "mc", "prompt": "\"'n arme man\" means...", "options": ["a pitiable man", "a man without money", "a strong man"], "correctIndex": 0, "feedback": "'n arm man = poor in money; the -e adds pity." },
+      { "type": "fillBlank", "textWithBlank": "Die ___ man woon alleen. (oud)", "answers": ["ou"], "hint": "oud drops its d before a noun" },
+      { "type": "fillBlank", "textWithBlank": "laag -> die ___ tafel", "answers": ["lae"], "hint": "the g drops, like the plural" },
+      { "type": "transformation", "instruction": "Rewrite as a noun phrase: \"the ... bridge\".", "prompt": "Die brug is hoog.", "answers": ["die hoë brug", "Die hoë brug", "die hoë brug."] },
+      { "type": "mc", "prompt": "\"half\" before a noun becomes...", "options": ["halwe", "halfe", "half"], "correctIndex": 0, "feedback": "'n halwe brood: f softens to w." },
+      { "type": "ordering", "tokens": ["Die", "arme", "man", "het", "alles", "verloor"], "answer": "Die arme man het alles verloor" }
+    ]
+  },
+  {
+    "id": "af-gram-fronting-ellipsis",
+    "lang": "af",
+    "cefr": "b2",
+    "title": "Fronting, extraposition, ellipsis",
+    "explanationMd": "Word order is your spotlight. Fronting: put the emphasized thing first; the verb stays second and the subject moves behind it: ***Daardie boek** het ek gelees* (THAT book I read). Extraposition: heavy om ... te clauses hang at the end, with dummy **dit** up front: ***Dit** is moeilik **om vroeg op te staan***. Ellipsis: repeated parts drop: *Ek drink koffie en sy tee* (and she drinks tea), and short answers like *Ek ook* (me too), *Ek dink so*.",
+    "patterns": ["fronted object + verb + subject", "Dit is + adjective + om ... te + verb", "shared verb dropped in the second clause"],
+    "prereqIds": ["af-gram-word-order-v2", "af-gram-subordinate-dat", "af-gram-om-te"],
+    "examples": [
+      { "text": "Daardie fliek het ek al gesien.", "translation": "That movie I have already seen.", "note": "fronted object, verb stays second" },
+      { "text": "Ek drink koffie en sy tee.", "translation": "I drink coffee and she tea.", "note": "the repeated verb is left out" },
+      { "text": "Dit is lekker om saam te kuier.", "translation": "It is nice to visit together.", "note": "dummy dit, the real subject comes later" }
+    ],
+    "exercises": [
+      { "type": "ordering", "tokens": ["Daardie", "boek", "het", "ek", "gelees"], "answer": "Daardie boek het ek gelees" },
+      { "type": "mc", "prompt": "In \"Daardie boek het ek gelees\", why does ek follow het?", "options": ["the fronted object keeps the verb second, so the subject moves behind it", "it is a question", "het always comes first"], "correctIndex": 0 },
+      { "type": "transformation", "instruction": "Front \"môre\" for emphasis.", "prompt": "Ek gaan môre stad toe.", "answers": ["Môre gaan ek stad toe.", "Môre gaan ek stad toe"] },
+      { "type": "fillBlank", "textWithBlank": "Dit is moeilik ___ vroeg op te staan. (clause opener)", "answers": ["om"], "hint": "the om ... te clause hangs at the end" },
+      { "type": "mc", "prompt": "\"Me too\" as a short answer =", "options": ["Ek ook.", "Ook ek nie.", "My ook nie."], "correctIndex": 0 },
+      { "type": "fillBlank", "textWithBlank": "___ is belangrik om water te drink. (dummy subject)", "answers": ["dit"], "hint": "the empty subject up front" }
+    ]
+  },
+  {
+    "id": "af-gram-register-connectors",
+    "lang": "af",
+    "cefr": "b2",
+    "title": "Register: u vs jy, written connectors",
+    "explanationMd": "Formal Afrikaans addresses people as **u** (also the possessive: *u naam*); friends and most colleagues are jy/jou. When in doubt in writing, start with u. Written argument runs on connectors: **gevolglik** (consequently), **dus** (thus), **nietemin** (nevertheless), **desondanks** (in spite of that), **voorts** (furthermore) and **egter** (however), which sits INSIDE its clause: *Die plan is **egter** te duur*. A fronted connector counts as position one: ***Gevolglik** moet ons die plan verander*.",
+    "patterns": ["u + verb / u naam (formal)", "Gevolglik/Dus + verb + subject", "... is egter ... (egter inside the clause)"],
+    "prereqIds": ["af-gram-pronouns", "af-gram-conjunctions"],
+    "examples": [
+      { "text": "Kan ek u help, Meneer?", "translation": "Can I help you, sir?", "note": "u for formal address" },
+      { "text": "Die plan is egter te duur.", "translation": "The plan is, however, too expensive.", "note": "egter sits inside the clause, not first" },
+      { "text": "Gevolglik moet ons die plan verander.", "translation": "Consequently we must change the plan.", "note": "fronted connector, verb second" }
+    ],
+    "exercises": [
+      { "type": "mc", "prompt": "To a client in a formal letter you write...", "options": ["u", "jy", "julle"], "correctIndex": 0 },
+      { "type": "fillBlank", "textWithBlank": "Kan ek ___ help, Mevrou? (formal you)", "answers": ["u"], "hint": "the formal pronoun" },
+      { "type": "mc", "prompt": "\"nietemin\" means...", "options": ["nevertheless", "consequently", "meanwhile"], "correctIndex": 0 },
+      { "type": "ordering", "tokens": ["Gevolglik", "moet", "ons", "die", "plan", "verander"], "answer": "Gevolglik moet ons die plan verander" },
+      { "type": "transformation", "instruction": "Make it formal: replace jou.", "prompt": "Wat is jou naam?", "answers": ["Wat is u naam?", "Wat is u naam"] },
+      { "type": "fillBlank", "textWithBlank": "Die plan is ___ te duur. (however)", "answers": ["egter"], "hint": "sits inside the clause" }
+    ]
+  },
+  {
+    "id": "af-gram-reduplication-idioms",
+    "lang": "af",
+    "cefr": "b2",
+    "title": "Reduplication and idioms",
+    "explanationMd": "Doubling a word is productive grammar in Afrikaans. It paints repetition, ease, or distribution: *Die gaste kom **een-een** in* (one by one), *Hulle het **lag-lag** gewen* (won laughing, with ease), *Dit reën **plek-plek*** (here and there), *Die kinders het **speel-speel** geleer* (learned through play). Idioms to spot: *jy kan nie **appels met pere vergelyk** nie* (apples and oranges), *iets **onder die knie kry*** (master something), *nou gaan die **poppe dans*** (now there will be trouble).",
+    "patterns": ["word-word (repetition / ease / distribution)", "een-een, lag-lag, plek-plek", "fixed idioms: read them whole"],
+    "prereqIds": ["af-gram-particles"],
+    "examples": [
+      { "text": "Die gaste kom een-een in.", "translation": "The guests come in one by one." },
+      { "text": "Hulle het lag-lag gewen.", "translation": "They won with ease, laughing all the way." },
+      { "text": "Jy kan nie appels met pere vergelyk nie.", "translation": "You cannot compare apples with pears (apples and oranges).", "note": "vergelyk keeps no ge-: it starts with ver-" }
+    ],
+    "exercises": [
+      { "type": "mc", "prompt": "\"een-een\" means...", "options": ["one by one", "eleven", "once"], "correctIndex": 0 },
+      { "type": "mc", "prompt": "\"Hulle het lag-lag gewen.\" suggests they won...", "options": ["easily, with a smile", "unfairly", "after crying"], "correctIndex": 0 },
+      { "type": "fillBlank", "textWithBlank": "Die gaste kom ___ in. (one by one)", "answers": ["een-een"], "hint": "double the number" },
+      { "type": "transformation", "instruction": "Use reduplicated een to say they come in one by one.", "prompt": "Die kinders kom in.", "answers": ["Die kinders kom een-een in.", "Die kinders kom een-een in"] },
+      { "type": "ordering", "tokens": ["Jy", "kan", "nie", "appels", "met", "pere", "vergelyk", "nie"], "answer": "Jy kan nie appels met pere vergelyk nie" },
+      { "type": "mc", "prompt": "\"iets onder die knie kry\" means...", "options": ["to master something", "to hurt your knee", "to hide something"], "correctIndex": 0 }
+    ]
+  }
+]
